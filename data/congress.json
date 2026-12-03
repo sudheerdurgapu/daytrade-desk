@@ -1,6 +1,685 @@
 {
-  "generated_at": "2026-12-02T12:56:13Z",
+  "generated_at": "2026-12-03T15:42:29Z",
   "filings": [
+    {
+      "member": "Hon. William R. Keating",
+      "district": "MA09",
+      "filed": "2026-12-01",
+      "doc_id": "20035340",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf",
+      "trades": [
+        {
+          "ticker": null,
+          "asset": "Abbvie Inc Note MAT 3/15/34",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$15,001 - $50,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "ACN",
+          "asset": "Accenture plc Class A Ordinary Shares",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": null,
+          "asset": "Alphabet Inc Note 4.70000% MAT 11/15/2035",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": null,
+          "asset": "Alphabet Inc Note 4.8000% MAT 2/15/2036",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "GOOGL",
+          "asset": "Alphabet Inc. - Class A Common Stock",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$15,001 - $50,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "AMZN",
+          "asset": "Amazon.com, Inc. - Common Stock",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$15,001 - $50,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "AMH",
+          "asset": "American Homes 4 Rent Common Shares of Beneficial Interest",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "ARMK",
+          "asset": "Aramark Common Stock",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "APHKX",
+          "asset": "Artisan Intl Value Fund Instl",
+          "type_name": "purchase",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$50,001 - $100,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "AZO",
+          "asset": "AutoZone, Inc. Common Stock",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": null,
+          "asset": "Bank of America SER M 3.97000% MAT 3/5/2029",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": null,
+          "asset": "Bank of America Ser N 6.20400% MAT 11/10/2028",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$15,001 - $50,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "BJ",
+          "asset": "BJ's Wholesale Club Holdings, Inc. Common Stock",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "CACI",
+          "asset": "CACI International, Inc. Class A Common Stock",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": null,
+          "asset": "Capital One Finl Corp Note 7.62400% MAT 10/30/30",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$15,001 - $50,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "CDW",
+          "asset": "CDW Corporation - Common Stock",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": null,
+          "asset": "Chubb INA HLDGS Note 5.000% MAT 3/15/2034",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": null,
+          "asset": "Coca Cola Co Note 5.000% MAT 5/13/2034",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$15,001 - $50,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "CSGP",
+          "asset": "CoStar Group, Inc. - Common Stock",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": null,
+          "asset": "Elevance Health Inc. Note MAT 3.65000% 12/01/27",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "FISV",
+          "asset": "Fiserv, Inc. - Common Stock",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": null,
+          "asset": "General MTRS CO Note 5.6000% MAT 10/15/2032",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$15,001 - $50,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": null,
+          "asset": "HCA INC 5.625000% Note MAT 9/1/2028",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$15,001 - $50,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "ICE",
+          "asset": "Intercontinental Exchange Inc. Common Stock",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "INTU",
+          "asset": "Intuit Inc. - Common Stock",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "ISRG",
+          "asset": "Intuitive Surgical, Inc. - Common Stock",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "J",
+          "asset": "Jacobs Solutions Inc. Common Stock",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": null,
+          "asset": "JP Morgan Chase & Co Note 5.572000% MAT 4/22/2036",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "JPM",
+          "asset": "JP Morgan Chase & Co. Common Stock",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$15,001 - $50,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": null,
+          "asset": "JPMorgan Chase & Co Note 5.29900% Mat 7/24/2029",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$15,001 - $50,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "KKR",
+          "asset": "KKR & Co. Inc. Common Stock",
+          "type_name": "partial sale",
+          "owner_name": "spouse",
+          "date": "2025-01-21",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 679,
+          "late": true
+        },
+        {
+          "ticker": "KKR",
+          "asset": "KKR & Co. Inc. Common Stock",
+          "type_name": "sale",
+          "owner_name": "spouse",
+          "date": "2026-11-06",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "KLAC",
+          "asset": "KLA Corporation - Common Stock",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$15,001 - $50,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "LIN",
+          "asset": "Linde plc - Ordinary Shares",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "LOW",
+          "asset": "Lowe's Companies, Inc. Common Stock",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": null,
+          "asset": "Lowes Cos Inc Note 4.5000% MAT 4/15/2030",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "MA",
+          "asset": "Mastercard Incorporated Common Stock",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "MCK",
+          "asset": "McKesson Corporation Common Stock",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "MCK",
+          "asset": "McKesson Corporation Common Stock",
+          "type_name": "partial sale",
+          "owner_name": "self",
+          "date": "2025-04-04",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 606,
+          "late": true
+        },
+        {
+          "ticker": "MRK",
+          "asset": "Merck & Company, Inc. Common Stock",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": null,
+          "asset": "Meta Platforms Inc. Note 4.95000% MAT 5/15/2033",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "MSFT",
+          "asset": "Microsoft Corporation - Common Stock",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$15,001 - $50,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "MCO",
+          "asset": "Moody's Corporation Common Stock",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": null,
+          "asset": "Morgan Stanley Ser I MTN Note 6.342000% MAT 10/18/2033",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$15,001 - $50,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "NOC",
+          "asset": "Northrop Grumman Corporation Common Stock",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": null,
+          "asset": "Northrop Grumman Note 4.4000% Mat 5/1/2030",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": null,
+          "asset": "Otis Worldwide Corp 5.25000% Mat 8/16/2028",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "PANW",
+          "asset": "Palo Alto Networks, Inc.",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "PEP",
+          "asset": "Pepsico, Inc.",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "PNC",
+          "asset": "PNC Financial Services Group, Inc.",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "PG",
+          "asset": "Procter & Gamble Company",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "QCOM",
+          "asset": "QUALCOMM Incorporated - Common Stock",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "NOW",
+          "asset": "ServiceNow, Inc. Common Stock",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": null,
+          "asset": "Simon PPTY Group LP Note 5.12500% MAT 10/1/2035",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": null,
+          "asset": "T Mobile USA Inc Note 5.05000% MAT 7/15/2033",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "TMO",
+          "asset": "Thermo Fisher Scientific Inc Common Stock",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "TMO",
+          "asset": "Thermo Fisher Scientific Inc Common Stock",
+          "type_name": "purchase",
+          "owner_name": "self",
+          "date": "2025-04-04",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 606,
+          "late": true
+        },
+        {
+          "ticker": "TJX",
+          "asset": "TJX Companies, Inc.",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "TDG",
+          "asset": "Transdigm Group Incorporated Common Stock",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": null,
+          "asset": "Union PAC Corp Note 3.9500% MAT 9/10/2028",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "URI",
+          "asset": "United Rentals, Inc. Common Stock",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "UNH",
+          "asset": "UnitedHealth Group Incorporated Common Stock",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": null,
+          "asset": "US Treas Bills MAT 1/06/2026",
+          "type_name": "purchase",
+          "owner_name": "self",
+          "date": "2025-11-14",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 382,
+          "late": true
+        },
+        {
+          "ticker": "VEEV",
+          "asset": "Veeva Systems Inc. Class A Common Stock",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2025-04-04",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 606,
+          "late": true
+        },
+        {
+          "ticker": "VRTX",
+          "asset": "Vertex Pharmaceuticals Incorporated - Common Stock",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": null,
+          "asset": "VMWARE LLC NOTE 4.7000% MAT 5/15/2030",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": null,
+          "asset": "Wells Fargo & Co Ser W 5.24400% MAT 1/24/3031",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$15,001 - $50,000",
+          "days_to_disclose": 25,
+          "late": false
+        }
+      ]
+    },
     {
       "member": "Hon. David J. Taylor",
       "district": "OH02",
@@ -2236,18 +2915,7 @@
       "filed": "2026-11-18",
       "doc_id": "20036849",
       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036849.pdf",
-      "trades": [
-        {
-          "ticker": "WBD",
-          "asset": "Warner Bros. Discovery, Inc. - Series A Common Stock",
-          "type_name": "sale",
-          "owner_name": "self",
-          "date": "2026-10-07",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 42,
-          "late": false
-        }
-      ]
+      "trades": []
     },
     {
       "member": "Hon. Byron Donalds",
@@ -2463,14 +3131,6 @@
       "filed": "2026-10-29",
       "doc_id": "20035727",
       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035727.pdf",
-      "trades": []
-    },
-    {
-      "member": "Hon. Kevin Hern",
-      "district": "OK01",
-      "filed": "2026-10-28",
-      "doc_id": "20035710",
-      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035710.pdf",
       "trades": []
     }
   ],
