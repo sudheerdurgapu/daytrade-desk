@@ -1,6 +1,25 @@
 {
-  "generated_at": "2026-12-03T15:42:29Z",
+  "generated_at": "2026-12-04T08:53:03Z",
   "filings": [
+    {
+      "member": "Hon. Debbie Dingell",
+      "district": "MI06",
+      "filed": "2026-12-02",
+      "doc_id": "20035601",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035601.pdf",
+      "trades": [
+        {
+          "ticker": "KO",
+          "asset": "Coca-Cola Company",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-23",
+          "amount": "$15,001 - $50,000",
+          "days_to_disclose": 9,
+          "late": false
+        }
+      ]
+    },
     {
       "member": "Hon. William R. Keating",
       "district": "MA09",
@@ -2846,68 +2865,7 @@
       "filed": "2026-11-18",
       "doc_id": "20036855",
       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036855.pdf",
-      "trades": [
-        {
-          "ticker": "GOOGL",
-          "asset": "Alphabet Inc. - Class A Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "self",
-          "date": "2026-11-04",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 14,
-          "late": false
-        },
-        {
-          "ticker": "COST",
-          "asset": "Costco Wholesale Corporation - Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "self",
-          "date": "2026-11-12",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 6,
-          "late": false
-        },
-        {
-          "ticker": "LLY",
-          "asset": "Eli Lilly and Company Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "self",
-          "date": "2026-11-04",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 14,
-          "late": false
-        },
-        {
-          "ticker": "LITE",
-          "asset": "Lumentum Holdings Inc. - Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "self",
-          "date": "2026-11-04",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 14,
-          "late": false
-        },
-        {
-          "ticker": "MSFT",
-          "asset": "Microsoft Corporation - Common Stock",
-          "type_name": "purchase",
-          "owner_name": "self",
-          "date": "2026-11-04",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 14,
-          "late": false
-        },
-        {
-          "ticker": "NVDA",
-          "asset": "NVIDIA Corporation - Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "self",
-          "date": "2026-10-28",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 21,
-          "late": false
-        }
-      ]
+      "trades": []
     },
     {
       "member": "Hon. Steve Cohen",
@@ -3123,14 +3081,6 @@
       "filed": "2026-10-30",
       "doc_id": "20035591",
       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035591.pdf",
-      "trades": []
-    },
-    {
-      "member": "Hon. David J. Taylor",
-      "district": "OH02",
-      "filed": "2026-10-29",
-      "doc_id": "20035727",
-      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035727.pdf",
       "trades": []
     }
   ],
