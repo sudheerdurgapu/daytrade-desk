@@ -1,6 +1,261 @@
 {
-  "generated_at": "2026-12-04T17:45:22Z",
+  "generated_at": "2026-12-05T00:42:27Z",
   "filings": [
+    {
+      "member": "Hon. Sam T. Liccardo",
+      "district": "CA16",
+      "filed": "2026-12-03",
+      "doc_id": "20037958",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037958.pdf",
+      "trades": [
+        {
+          "ticker": null,
+          "asset": "Federal Home Loan Bank bonds",
+          "type_name": "purchase",
+          "owner_name": "self",
+          "date": "2026-11-30",
+          "amount": "$15,001 - $50,000",
+          "days_to_disclose": 3,
+          "late": false
+        }
+      ]
+    },
+    {
+      "member": "Hon. Thomas Suozzi",
+      "district": "NY03",
+      "filed": "2026-12-03",
+      "doc_id": "20037956",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037956.pdf",
+      "trades": [
+        {
+          "ticker": null,
+          "asset": "US Treasury Bill",
+          "type_name": "purchase",
+          "owner_name": "self",
+          "date": "2026-11-19",
+          "amount": "$15,001 - $50,000",
+          "days_to_disclose": 14,
+          "late": false
+        }
+      ]
+    },
+    {
+      "member": "Hon. Max Miller",
+      "district": "OH07",
+      "filed": "2026-12-03",
+      "doc_id": "20037954",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037954.pdf",
+      "trades": [
+        {
+          "ticker": null,
+          "asset": "AIX Ventures Fund II, LP (GLAS Funds, LP)",
+          "type_name": "partial sale",
+          "owner_name": "self",
+          "date": "2026-11-05",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 28,
+          "late": false
+        }
+      ]
+    },
+    {
+      "member": "Hon. Harriet Hageman",
+      "district": "WY00",
+      "filed": "2026-12-03",
+      "doc_id": "20037952",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf",
+      "trades": [
+        {
+          "ticker": "CSCO",
+          "asset": "Cisco Systems, Inc. - Common Stock",
+          "type_name": "partial sale",
+          "owner_name": "spouse",
+          "date": "2026-11-24",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 9,
+          "late": false
+        },
+        {
+          "ticker": "CVS",
+          "asset": "CVS Health Corporation Common Stock",
+          "type_name": "sale",
+          "owner_name": "spouse",
+          "date": "2026-11-09",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 24,
+          "late": false
+        },
+        {
+          "ticker": "CVS",
+          "asset": "CVS Health Corporation Common Stock",
+          "type_name": "sale",
+          "owner_name": "spouse",
+          "date": "2026-11-09",
+          "amount": "$15,001 - $50,000",
+          "days_to_disclose": 24,
+          "late": false
+        },
+        {
+          "ticker": "LLY",
+          "asset": "Eli Lilly and Company Common Stock",
+          "type_name": "purchase",
+          "owner_name": "spouse",
+          "date": "2026-11-17",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 16,
+          "late": false
+        },
+        {
+          "ticker": "LYB",
+          "asset": "LyondellBasell Industries NV Ordinary Shares Class A",
+          "type_name": "partial sale",
+          "owner_name": "spouse",
+          "date": "2026-11-24",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 9,
+          "late": false
+        },
+        {
+          "ticker": "MRVL",
+          "asset": "Marvell Technology, Inc. - Common Stock",
+          "type_name": "sale",
+          "owner_name": "spouse",
+          "date": "2026-11-17",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 16,
+          "late": false
+        },
+        {
+          "ticker": "PEP",
+          "asset": "Pepsico, Inc.",
+          "type_name": "purchase",
+          "owner_name": "spouse",
+          "date": "2026-11-09",
+          "amount": "$15,001 - $50,000",
+          "days_to_disclose": 24,
+          "late": false
+        },
+        {
+          "ticker": "PEP",
+          "asset": "Pepsico, Inc.",
+          "type_name": "purchase",
+          "owner_name": "spouse",
+          "date": "2026-11-09",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 24,
+          "late": false
+        },
+        {
+          "ticker": "TGT",
+          "asset": "Target Corporation Common Stock",
+          "type_name": "partial sale",
+          "owner_name": "spouse",
+          "date": "2026-11-24",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 9,
+          "late": false
+        },
+        {
+          "ticker": "UNP",
+          "asset": "Union Pacific Corporation Common Stock",
+          "type_name": "partial sale",
+          "owner_name": "spouse",
+          "date": "2026-11-24",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 9,
+          "late": false
+        }
+      ]
+    },
+    {
+      "member": "Hon. Sheri Biggs",
+      "district": "SC03",
+      "filed": "2026-12-03",
+      "doc_id": "20036879",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036879.pdf",
+      "trades": [
+        {
+          "ticker": null,
+          "asset": "Apollo Debt Solutions BDC Class S",
+          "type_name": "purchase",
+          "owner_name": "spouse",
+          "date": "2026-10-28",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 36,
+          "late": false
+        },
+        {
+          "ticker": null,
+          "asset": "BARCLAYS BANK PLC $1,000,000",
+          "type_name": "purchase",
+          "owner_name": "spouse",
+          "date": "2026-10-26",
+          "amount": "Spouse/DC Over",
+          "days_to_disclose": 38,
+          "late": false
+        },
+        {
+          "ticker": null,
+          "asset": "JP Morgan Chase Finance",
+          "type_name": "sale",
+          "owner_name": "spouse",
+          "date": "2026-10-23",
+          "amount": "$500,001 - $1,000,000",
+          "days_to_disclose": 41,
+          "late": false
+        },
+        {
+          "ticker": null,
+          "asset": "KKR Real Estate Select Trust Class U",
+          "type_name": "sale",
+          "owner_name": "joint",
+          "date": "2026-10-21",
+          "amount": "$100,001 - $250,000",
+          "days_to_disclose": 43,
+          "late": false
+        },
+        {
+          "ticker": null,
+          "asset": "Morgan Stanley Finance $1,000,000",
+          "type_name": "sale",
+          "owner_name": "spouse",
+          "date": "2026-10-23",
+          "amount": "Spouse/DC Over",
+          "days_to_disclose": 41,
+          "late": false
+        },
+        {
+          "ticker": null,
+          "asset": "Morgan Stanley Finance $1,000,000",
+          "type_name": "purchase",
+          "owner_name": "spouse",
+          "date": "2026-10-26",
+          "amount": "Spouse/DC Over",
+          "days_to_disclose": 38,
+          "late": false
+        },
+        {
+          "ticker": null,
+          "asset": "OAKTREE STRATEGIC CREDIT FUND CLASS S",
+          "type_name": "purchase",
+          "owner_name": "spouse",
+          "date": "2026-10-29",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 35,
+          "late": false
+        },
+        {
+          "ticker": null,
+          "asset": "SL Partners VII (ICapital) Fund",
+          "type_name": "purchase",
+          "owner_name": "spouse",
+          "date": "2026-10-22",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 42,
+          "late": false
+        }
+      ]
+    },
     {
       "member": "Hon. Debbie Dingell",
       "district": "MI06",
@@ -1040,1698 +1295,7 @@
       "filed": "2026-11-23",
       "doc_id": "20035776",
       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf",
-      "trades": [
-        {
-          "ticker": "ABT",
-          "asset": "Abbott Laboratories Common Stock",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-09-08",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 76,
-          "late": true
-        },
-        {
-          "ticker": "ACN",
-          "asset": "Accenture plc Class A Ordinary Shares",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-02-17",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 279,
-          "late": true
-        },
-        {
-          "ticker": "ACN",
-          "asset": "Accenture plc Class A Ordinary Shares",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-02-17",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 279,
-          "late": true
-        },
-        {
-          "ticker": "ACN",
-          "asset": "Accenture plc Class A Ordinary Shares",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-02-13",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 283,
-          "late": true
-        },
-        {
-          "ticker": "ACN",
-          "asset": "Accenture plc Class A Ordinary Shares",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-02-13",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 283,
-          "late": true
-        },
-        {
-          "ticker": "ACN",
-          "asset": "Accenture plc Class A Ordinary Shares",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-02-13",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 283,
-          "late": true
-        },
-        {
-          "ticker": "ACN",
-          "asset": "Accenture plc Class A Ordinary Shares",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-02-13",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 283,
-          "late": true
-        },
-        {
-          "ticker": "ACN",
-          "asset": "Accenture plc Class A Ordinary Shares",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-01-21",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 306,
-          "late": true
-        },
-        {
-          "ticker": "ACN",
-          "asset": "Accenture plc Class A Ordinary Shares",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-01-21",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 306,
-          "late": true
-        },
-        {
-          "ticker": "ADBE",
-          "asset": "Adobe Inc. - Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-03-31",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 237,
-          "late": true
-        },
-        {
-          "ticker": "AMD",
-          "asset": "Advanced Micro Devices, Inc.",
-          "type_name": "sale",
-          "owner_name": "spouse",
-          "date": "2026-10-14",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 40,
-          "late": false
-        },
-        {
-          "ticker": "APD",
-          "asset": "Air Products and Chemicals, Inc. Common Stock",
-          "type_name": "sale",
-          "owner_name": "spouse",
-          "date": "2026-10-14",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 40,
-          "late": false
-        },
-        {
-          "ticker": "APD",
-          "asset": "Air Products and Chemicals, Inc. Common Stock",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-04-29",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 208,
-          "late": true
-        },
-        {
-          "ticker": "ABNB",
-          "asset": "Airbnb, Inc. - Class A Common Stock",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-04-29",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 208,
-          "late": true
-        },
-        {
-          "ticker": "ABNB",
-          "asset": "Airbnb, Inc. - Class A Common Stock",
-          "type_name": "sale",
-          "owner_name": "spouse",
-          "date": "2026-07-02",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 144,
-          "late": true
-        },
-        {
-          "ticker": "ABNB",
-          "asset": "Airbnb, Inc. - Class A Common Stock",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-02-24",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 272,
-          "late": true
-        },
-        {
-          "ticker": "GOOGL",
-          "asset": "Alphabet Inc. - Class A Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-04-29",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 208,
-          "late": true
-        },
-        {
-          "ticker": "GOOG",
-          "asset": "Alphabet Inc. - Class C Capital Stock",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-07-02",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 144,
-          "late": true
-        },
-        {
-          "ticker": "AMZN",
-          "asset": "Amazon.com, Inc. - Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-07-02",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 144,
-          "late": true
-        },
-        {
-          "ticker": "AMZN",
-          "asset": "Amazon.com, Inc. - Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-03-31",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 237,
-          "late": true
-        },
-        {
-          "ticker": "AEP",
-          "asset": "American Electric Power Company, Inc.",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-04-29",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 208,
-          "late": true
-        },
-        {
-          "ticker": "AME",
-          "asset": "AMETEK, Inc.",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-06-01",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 175,
-          "late": true
-        },
-        {
-          "ticker": "AMGN",
-          "asset": "Amgen Inc. - Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-10-14",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 40,
-          "late": false
-        },
-        {
-          "ticker": "ADI",
-          "asset": "Analog Devices, Inc. - Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-04-29",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 208,
-          "late": true
-        },
-        {
-          "ticker": "AAPL",
-          "asset": "Apple Inc. - Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-10-14",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 40,
-          "late": false
-        },
-        {
-          "ticker": "ASML",
-          "asset": "ASML Holding N.V. - New York Registry Shares",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-03-31",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 237,
-          "late": true
-        },
-        {
-          "ticker": "AZN",
-          "asset": "AstraZeneca PLC - American Depositary Shares",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-03-31",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 237,
-          "late": true
-        },
-        {
-          "ticker": "AZN",
-          "asset": "AstraZeneca PLC - American Depositary Shares",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-09-16",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 68,
-          "late": true
-        },
-        {
-          "ticker": "T",
-          "asset": "AT&T Inc.",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-04-29",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 208,
-          "late": true
-        },
-        {
-          "ticker": "BAC",
-          "asset": "Bank of America Corporation Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-04-29",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 208,
-          "late": true
-        },
-        {
-          "ticker": "BAC",
-          "asset": "Bank of America Corporation Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-08-27",
-          "amount": "$15,001 - $50,000",
-          "days_to_disclose": 88,
-          "late": true
-        },
-        {
-          "ticker": "BAC",
-          "asset": "Bank of America Corporation Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-08-26",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 89,
-          "late": true
-        },
-        {
-          "ticker": "BAC",
-          "asset": "Bank of America Corporation Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-08-26",
-          "amount": "$15,001 - $50,000",
-          "days_to_disclose": 89,
-          "late": true
-        },
-        {
-          "ticker": "BLK",
-          "asset": "BlackRock, Inc. Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-04-29",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 208,
-          "late": true
-        },
-        {
-          "ticker": "BA",
-          "asset": "Boeing Company",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-06-01",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 175,
-          "late": true
-        },
-        {
-          "ticker": "BSX",
-          "asset": "Boston Scientific Corporation Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-04-21",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 216,
-          "late": true
-        },
-        {
-          "ticker": "AVGO",
-          "asset": "Broadcom Inc. - Common Stock",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-07-02",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 144,
-          "late": true
-        },
-        {
-          "ticker": "AVGO",
-          "asset": "Broadcom Inc. - Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-04-29",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 208,
-          "late": true
-        },
-        {
-          "ticker": "AVGO",
-          "asset": "Broadcom Inc. - Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-09-16",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 68,
-          "late": true
-        },
-        {
-          "ticker": "SCHW",
-          "asset": "Charles Schwab Corporation",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-04-29",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 208,
-          "late": true
-        },
-        {
-          "ticker": "CVX",
-          "asset": "Chevron Corporation Common Stock",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-04-29",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 208,
-          "late": true
-        },
-        {
-          "ticker": "CSCO",
-          "asset": "Cisco Systems, Inc. - Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-04-29",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 208,
-          "late": true
-        },
-        {
-          "ticker": "CSCO",
-          "asset": "Cisco Systems, Inc. - Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-10-14",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 40,
-          "late": false
-        },
-        {
-          "ticker": "C",
-          "asset": "Citigroup, Inc. Common Stock",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-04-29",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 208,
-          "late": true
-        },
-        {
-          "ticker": "C",
-          "asset": "Citigroup, Inc. Common Stock",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-04-21",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 216,
-          "late": true
-        },
-        {
-          "ticker": "CLX",
-          "asset": "Clorox Company",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-05-06",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 201,
-          "late": true
-        },
-        {
-          "ticker": "CLX",
-          "asset": "Clorox Company",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-05-06",
-          "amount": "$15,001 - $50,000",
-          "days_to_disclose": 201,
-          "late": true
-        },
-        {
-          "ticker": "CME",
-          "asset": "CME Group Inc. - Class A Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-04-29",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 208,
-          "late": true
-        },
-        {
-          "ticker": "KO",
-          "asset": "Coca-Cola Company",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-10-14",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 40,
-          "late": false
-        },
-        {
-          "ticker": "KO",
-          "asset": "Coca-Cola Company",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-03-31",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 237,
-          "late": true
-        },
-        {
-          "ticker": "COST",
-          "asset": "Costco Wholesale Corporation - Common Stock",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-01-14",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 313,
-          "late": true
-        },
-        {
-          "ticker": "CRWD",
-          "asset": "CrowdStrike Holdings, Inc. - Class A Common Stock",
-          "type_name": "sale",
-          "owner_name": "spouse",
-          "date": "2026-10-14",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 40,
-          "late": false
-        },
-        {
-          "ticker": "CCI",
-          "asset": "Crown Castle Inc. Common Stock",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-04-29",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 208,
-          "late": true
-        },
-        {
-          "ticker": "CVS",
-          "asset": "CVS Health Corporation Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-04-29",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 208,
-          "late": true
-        },
-        {
-          "ticker": "CVS",
-          "asset": "CVS Health Corporation Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-10-14",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 40,
-          "late": false
-        },
-        {
-          "ticker": "CVS",
-          "asset": "CVS Health Corporation Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-02-13",
-          "amount": "$15,001 - $50,000",
-          "days_to_disclose": 283,
-          "late": true
-        },
-        {
-          "ticker": "CVS",
-          "asset": "CVS Health Corporation Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-02-13",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 283,
-          "late": true
-        },
-        {
-          "ticker": "FANG",
-          "asset": "Diamondback Energy, Inc. - Common Stock",
-          "type_name": "sale",
-          "owner_name": "spouse",
-          "date": "2026-07-02",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 144,
-          "late": true
-        },
-        {
-          "ticker": "DG",
-          "asset": "Dollar General Corporation Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-06-01",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 175,
-          "late": true
-        },
-        {
-          "ticker": "DG",
-          "asset": "Dollar General Corporation Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-06-01",
-          "amount": "$15,001 - $50,000",
-          "days_to_disclose": 175,
-          "late": true
-        },
-        {
-          "ticker": "DG",
-          "asset": "Dollar General Corporation Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-04-29",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 208,
-          "late": true
-        },
-        {
-          "ticker": "LLY",
-          "asset": "Eli Lilly and Company Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-10-14",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 40,
-          "late": false
-        },
-        {
-          "ticker": "EME",
-          "asset": "EMCOR Group, Inc. Common Stock",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-06-01",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 175,
-          "late": true
-        },
-        {
-          "ticker": "XOM",
-          "asset": "ExxonMobil Holdings Corporation Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-10-14",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 40,
-          "late": false
-        },
-        {
-          "ticker": "FLEX",
-          "asset": "Flex Ltd. - Ordinary Shares",
-          "type_name": "sale",
-          "owner_name": "spouse",
-          "date": "2026-10-20",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 34,
-          "late": false
-        },
-        {
-          "ticker": "FLEX",
-          "asset": "Flex Ltd. - Ordinary Shares",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-04-29",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 208,
-          "late": true
-        },
-        {
-          "ticker": "FLEX",
-          "asset": "Flex Ltd. - Ordinary Shares",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-04-21",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 216,
-          "late": true
-        },
-        {
-          "ticker": "GNRC",
-          "asset": "Generac Holdlings Inc. Common Stock",
-          "type_name": "sale",
-          "owner_name": "spouse",
-          "date": "2026-06-01",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 175,
-          "late": true
-        },
-        {
-          "ticker": "GD",
-          "asset": "General Dynamics Corporation Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-04-29",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 208,
-          "late": true
-        },
-        {
-          "ticker": "GIS",
-          "asset": "General Mills, Inc. Common Stock",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-08-27",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 88,
-          "late": true
-        },
-        {
-          "ticker": "GIS",
-          "asset": "General Mills, Inc. Common Stock",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-05-06",
-          "amount": "$15,001 - $50,000",
-          "days_to_disclose": 201,
-          "late": true
-        },
-        {
-          "ticker": "GIS",
-          "asset": "General Mills, Inc. Common Stock",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-05-06",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 201,
-          "late": true
-        },
-        {
-          "ticker": "GIS",
-          "asset": "General Mills, Inc. Common Stock",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-08-26",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 89,
-          "late": true
-        },
-        {
-          "ticker": "GSK",
-          "asset": "GSK plc American Depositary Shares",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-04-29",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 208,
-          "late": true
-        },
-        {
-          "ticker": "HD",
-          "asset": "Home Depot, Inc.",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-04-29",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 208,
-          "late": true
-        },
-        {
-          "ticker": "HONA",
-          "asset": "Honeywell Aerospace Inc. - Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-09-08",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 76,
-          "late": true
-        },
-        {
-          "ticker": "HON",
-          "asset": "Honeywell International Inc.",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-02-24",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 272,
-          "late": true
-        },
-        {
-          "ticker": "IBM",
-          "asset": "International Business Machines Corporation Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-04-29",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 208,
-          "late": true
-        },
-        {
-          "ticker": "INTU",
-          "asset": "Intuit Inc. - Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-04-21",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 216,
-          "late": true
-        },
-        {
-          "ticker": "ISRG",
-          "asset": "Intuitive Surgical, Inc. - Common Stock",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-09-16",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 68,
-          "late": true
-        },
-        {
-          "ticker": "JPM",
-          "asset": "JP Morgan Chase & Co. Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-08-27",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 88,
-          "late": true
-        },
-        {
-          "ticker": "JPM",
-          "asset": "JP Morgan Chase & Co. Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-08-26",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 89,
-          "late": true
-        },
-        {
-          "ticker": "JPM",
-          "asset": "JP Morgan Chase & Co. Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-08-26",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 89,
-          "late": true
-        },
-        {
-          "ticker": "KLAC",
-          "asset": "KLA Corporation - Common Stock",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-04-21",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 216,
-          "late": true
-        },
-        {
-          "ticker": "LMT",
-          "asset": "Lockheed Martin Corporation Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-04-29",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 208,
-          "late": true
-        },
-        {
-          "ticker": "LOW",
-          "asset": "Lowe's Companies, Inc. Common Stock",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-04-29",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 208,
-          "late": true
-        },
-        {
-          "ticker": "LYB",
-          "asset": "LyondellBasell Industries NV Ordinary Shares Class A",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-04-29",
-          "amount": "$15,001 - $50,000",
-          "days_to_disclose": 208,
-          "late": true
-        },
-        {
-          "ticker": "LYB",
-          "asset": "LyondellBasell Industries NV Ordinary Shares Class A",
-          "type_name": "sale",
-          "owner_name": "spouse",
-          "date": "2026-10-14",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 40,
-          "late": false
-        },
-        {
-          "ticker": "MRSH",
-          "asset": "Marsh Common Stock",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-08-27",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 88,
-          "late": true
-        },
-        {
-          "ticker": "MRSH",
-          "asset": "Marsh Common Stock",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-08-26",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 89,
-          "late": true
-        },
-        {
-          "ticker": "MRVL",
-          "asset": "Marvell Technology, Inc. - Common Stock",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-09-16",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 68,
-          "late": true
-        },
-        {
-          "ticker": "MCD",
-          "asset": "McDonald's Corporation Common Stock",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-08-27",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 88,
-          "late": true
-        },
-        {
-          "ticker": "MCD",
-          "asset": "McDonald's Corporation Common Stock",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-08-27",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 88,
-          "late": true
-        },
-        {
-          "ticker": "MCD",
-          "asset": "McDonald's Corporation Common Stock",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-08-26",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 89,
-          "late": true
-        },
-        {
-          "ticker": "MDT",
-          "asset": "Medtronic plc. Ordinary Shares",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-04-29",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 208,
-          "late": true
-        },
-        {
-          "ticker": "MRK",
-          "asset": "Merck & Company, Inc. Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-04-29",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 208,
-          "late": true
-        },
-        {
-          "ticker": "MRK",
-          "asset": "Merck & Company, Inc. Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-10-14",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 40,
-          "late": false
-        },
-        {
-          "ticker": "MU",
-          "asset": "Micron Technology, Inc. - Common Stock",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-07-02",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 144,
-          "late": true
-        },
-        {
-          "ticker": "MSFT",
-          "asset": "Microsoft Corporation - Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-07-02",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 144,
-          "late": true
-        },
-        {
-          "ticker": "MSFT",
-          "asset": "Microsoft Corporation - Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-10-14",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 40,
-          "late": false
-        },
-        {
-          "ticker": "MSFT",
-          "asset": "Microsoft Corporation - Common Stock",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-04-29",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 208,
-          "late": true
-        },
-        {
-          "ticker": "MS",
-          "asset": "Morgan Stanley Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-01-21",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 306,
-          "late": true
-        },
-        {
-          "ticker": "MS",
-          "asset": "Morgan Stanley Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-01-21",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 306,
-          "late": true
-        },
-        {
-          "ticker": "MS",
-          "asset": "Morgan Stanley Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-01-22",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 305,
-          "late": true
-        },
-        {
-          "ticker": "NKE",
-          "asset": "Nike, Inc. Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-03-31",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 237,
-          "late": true
-        },
-        {
-          "ticker": "NKE",
-          "asset": "Nike, Inc. Common Stock",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-04-29",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 208,
-          "late": true
-        },
-        {
-          "ticker": "NVDA",
-          "asset": "NVIDIA Corporation - Common Stock",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-04-29",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 208,
-          "late": true
-        },
-        {
-          "ticker": "NVDA",
-          "asset": "NVIDIA Corporation - Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-10-14",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 40,
-          "late": false
-        },
-        {
-          "ticker": "ORCL",
-          "asset": "Oracle Corporation Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-09-16",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 68,
-          "late": true
-        },
-        {
-          "ticker": "ORCL",
-          "asset": "Oracle Corporation Common Stock",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-04-29",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 208,
-          "late": true
-        },
-        {
-          "ticker": "PLTR",
-          "asset": "Palantir Technologies Inc. - Class A Common Stock",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-03-31",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 237,
-          "late": true
-        },
-        {
-          "ticker": "PANW",
-          "asset": "Palo Alto Networks, Inc.",
-          "type_name": "sale",
-          "owner_name": "spouse",
-          "date": "2026-10-14",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 40,
-          "late": false
-        },
-        {
-          "ticker": "PEP",
-          "asset": "Pepsico, Inc.",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-04-29",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 208,
-          "late": true
-        },
-        {
-          "ticker": "PFE",
-          "asset": "Pfizer, Inc. Common Stock",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-04-29",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 208,
-          "late": true
-        },
-        {
-          "ticker": "PNC",
-          "asset": "PNC Financial Services Group, Inc.",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-04-29",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 208,
-          "late": true
-        },
-        {
-          "ticker": "PG",
-          "asset": "Procter & Gamble Company",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-04-29",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 208,
-          "late": true
-        },
-        {
-          "ticker": "PG",
-          "asset": "Procter & Gamble Company",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-02-17",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 279,
-          "late": true
-        },
-        {
-          "ticker": "PG",
-          "asset": "Procter & Gamble Company",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-02-17",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 279,
-          "late": true
-        },
-        {
-          "ticker": "PG",
-          "asset": "Procter & Gamble Company",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-02-13",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 283,
-          "late": true
-        },
-        {
-          "ticker": "PLD",
-          "asset": "Prologis, Inc. Common Stock",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-08-26",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 89,
-          "late": true
-        },
-        {
-          "ticker": "PLD",
-          "asset": "Prologis, Inc. Common Stock",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-08-26",
-          "amount": "$15,001 - $50,000",
-          "days_to_disclose": 89,
-          "late": true
-        },
-        {
-          "ticker": "PLD",
-          "asset": "Prologis, Inc. Common Stock",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-05-18",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 189,
-          "late": true
-        },
-        {
-          "ticker": "PLD",
-          "asset": "Prologis, Inc. Common Stock",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-05-18",
-          "amount": "$15,001 - $50,000",
-          "days_to_disclose": 189,
-          "late": true
-        },
-        {
-          "ticker": "PLD",
-          "asset": "Prologis, Inc. Common Stock",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-08-27",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 88,
-          "late": true
-        },
-        {
-          "ticker": "PLD",
-          "asset": "Prologis, Inc. Common Stock",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-08-27",
-          "amount": "$15,001 - $50,000",
-          "days_to_disclose": 88,
-          "late": true
-        },
-        {
-          "ticker": "PSA",
-          "asset": "Public Storage Common Stock",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-04-29",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 208,
-          "late": true
-        },
-        {
-          "ticker": "QSR",
-          "asset": "Restaurant Brands International Inc. Common Shares",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-04-29",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 208,
-          "late": true
-        },
-        {
-          "ticker": "R",
-          "asset": "Ryder System, Inc. Common Stock",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-06-01",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 175,
-          "late": true
-        },
-        {
-          "ticker": "CRM",
-          "asset": "Salesforce, Inc. Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-03-31",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 237,
-          "late": true
-        },
-        {
-          "ticker": "NOW",
-          "asset": "ServiceNow, Inc. Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-04-21",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 216,
-          "late": true
-        },
-        {
-          "ticker": "NOW",
-          "asset": "ServiceNow, Inc. Common Stock",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-10-20",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 34,
-          "late": false
-        },
-        {
-          "ticker": "NOW",
-          "asset": "ServiceNow, Inc. Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-01-14",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 313,
-          "late": true
-        },
-        {
-          "ticker": "SHOP",
-          "asset": "Shopify Inc. - Class A Subordinate Voting Shares",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-09-16",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 68,
-          "late": true
-        },
-        {
-          "ticker": "SNOW",
-          "asset": "Snowflake Inc. Common Stock",
-          "type_name": "sale",
-          "owner_name": "spouse",
-          "date": "2026-10-14",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 40,
-          "late": false
-        },
-        {
-          "ticker": "SNOW",
-          "asset": "Snowflake Inc. Common Stock",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-04-26",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 211,
-          "late": true
-        },
-        {
-          "ticker": "SO",
-          "asset": "Southern Company",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-04-29",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 208,
-          "late": true
-        },
-        {
-          "ticker": "SBUX",
-          "asset": "Starbucks Corporation - Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-03-31",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 237,
-          "late": true
-        },
-        {
-          "ticker": "TSM",
-          "asset": "Taiwan Semiconductor Manufacturing Company Ltd.",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-03-31",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 237,
-          "late": true
-        },
-        {
-          "ticker": "TSM",
-          "asset": "Taiwan Semiconductor Manufacturing Company Ltd.",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-07-02",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 144,
-          "late": true
-        },
-        {
-          "ticker": "TGT",
-          "asset": "Target Corporation Common Stock",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-04-29",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 208,
-          "late": true
-        },
-        {
-          "ticker": "TGT",
-          "asset": "Target Corporation Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-10-14",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 40,
-          "late": false
-        },
-        {
-          "ticker": "TSLA",
-          "asset": "Tesla, Inc. - Common Stock",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-03-31",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 237,
-          "late": true
-        },
-        {
-          "ticker": "TXN",
-          "asset": "Texas Instruments Incorporated - Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-10-14",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 40,
-          "late": false
-        },
-        {
-          "ticker": "TXN",
-          "asset": "Texas Instruments Incorporated - Common Stock",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-10-14",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 40,
-          "late": false
-        },
-        {
-          "ticker": "USB",
-          "asset": "U.S. Bancorp Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-04-29",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 208,
-          "late": true
-        },
-        {
-          "ticker": "UBER",
-          "asset": "Uber Technologies, Inc. Common Stock",
-          "type_name": "sale",
-          "owner_name": "spouse",
-          "date": "2026-07-02",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 144,
-          "late": true
-        },
-        {
-          "ticker": "UNP",
-          "asset": "Union Pacific Corporation Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-10-14",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 40,
-          "late": false
-        },
-        {
-          "ticker": "UNP",
-          "asset": "Union Pacific Corporation Common Stock",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-04-29",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 208,
-          "late": true
-        },
-        {
-          "ticker": "UPS",
-          "asset": "United Parcel Service, Inc. Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-04-29",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 208,
-          "late": true
-        },
-        {
-          "ticker": "UPS",
-          "asset": "United Parcel Service, Inc. Common Stock",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-02-13",
-          "amount": "$15,001 - $50,000",
-          "days_to_disclose": 283,
-          "late": true
-        },
-        {
-          "ticker": "UPS",
-          "asset": "United Parcel Service, Inc. Common Stock",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-02-13",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 283,
-          "late": true
-        },
-        {
-          "ticker": "VZ",
-          "asset": "Verizon Communications Inc. Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-08-26",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 89,
-          "late": true
-        },
-        {
-          "ticker": "VZ",
-          "asset": "Verizon Communications Inc. Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-08-26",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 89,
-          "late": true
-        },
-        {
-          "ticker": "VZ",
-          "asset": "Verizon Communications Inc. Common Stock",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-04-29",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 208,
-          "late": true
-        },
-        {
-          "ticker": "VZ",
-          "asset": "Verizon Communications Inc. Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-08-27",
-          "amount": "$15,001 - $50,000",
-          "days_to_disclose": 88,
-          "late": true
-        },
-        {
-          "ticker": "V",
-          "asset": "Visa Inc.",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-04-29",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 208,
-          "late": true
-        },
-        {
-          "ticker": "WMT",
-          "asset": "Walmart Inc. - Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-08-26",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 89,
-          "late": true
-        },
-        {
-          "ticker": "WMT",
-          "asset": "Walmart Inc. - Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-01-21",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 306,
-          "late": true
-        },
-        {
-          "ticker": "WMT",
-          "asset": "Walmart Inc. - Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-01-21",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 306,
-          "late": true
-        },
-        {
-          "ticker": "WMT",
-          "asset": "Walmart Inc. - Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-01-21",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 306,
-          "late": true
-        },
-        {
-          "ticker": "WMT",
-          "asset": "Walmart Inc. - Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-08-27",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 88,
-          "late": true
-        },
-        {
-          "ticker": "DIS",
-          "asset": "Walt Disney Company",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-03-31",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 237,
-          "late": true
-        },
-        {
-          "ticker": "WM",
-          "asset": "Waste Management, Inc. Common Stock",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-02-17",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 279,
-          "late": true
-        },
-        {
-          "ticker": "WM",
-          "asset": "Waste Management, Inc. Common Stock",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-01-21",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 306,
-          "late": true
-        },
-        {
-          "ticker": "WM",
-          "asset": "Waste Management, Inc. Common Stock",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-01-21",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 306,
-          "late": true
-        },
-        {
-          "ticker": "WM",
-          "asset": "Waste Management, Inc. Common Stock",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-02-13",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 283,
-          "late": true
-        },
-        {
-          "ticker": "WMB",
-          "asset": "Williams Companies, Inc.",
-          "type_name": "sale",
-          "owner_name": "spouse",
-          "date": "2026-04-29",
-          "amount": "$15,001 - $50,000",
-          "days_to_disclose": 208,
-          "late": true
-        },
-        {
-          "ticker": "WDAY",
-          "asset": "Workday, Inc. - Class A Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-02-24",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 272,
-          "late": true
-        },
-        {
-          "ticker": "XYL",
-          "asset": "Xylem Inc. Common Stock New",
-          "type_name": "sale",
-          "owner_name": "spouse",
-          "date": "2026-06-01",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 175,
-          "late": true
-        }
-      ]
+      "trades": []
     },
     {
       "member": "Hon. Ed Case",
@@ -2739,18 +1303,7 @@
       "filed": "2026-11-21",
       "doc_id": "20036891",
       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036891.pdf",
-      "trades": [
-        {
-          "ticker": "AAPL",
-          "asset": "Apple Inc. - Common Stock",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-11-16",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 5,
-          "late": false
-        }
-      ]
+      "trades": []
     },
     {
       "member": "Hon. Jennifer McClellan",
@@ -2758,18 +1311,7 @@
       "filed": "2026-11-20",
       "doc_id": "20036883",
       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036883.pdf",
-      "trades": [
-        {
-          "ticker": "VZ",
-          "asset": "Verizon Communications Inc. Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "self",
-          "date": "2026-11-19",
-          "amount": "$50,001 - $100,000",
-          "days_to_disclose": 1,
-          "late": false
-        }
-      ]
+      "trades": []
     },
     {
       "member": "Hon. Thomas H. Kean Jr",
@@ -2777,68 +1319,7 @@
       "filed": "2026-11-19",
       "doc_id": "20036844",
       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036844.pdf",
-      "trades": [
-        {
-          "ticker": "JNJ",
-          "asset": "Johnson & Johnson Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "self",
-          "date": "2026-10-27",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 23,
-          "late": false
-        },
-        {
-          "ticker": "MSFT",
-          "asset": "Microsoft Corporation - Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "self",
-          "date": "2026-10-27",
-          "amount": "$15,001 - $50,000",
-          "days_to_disclose": 23,
-          "late": false
-        },
-        {
-          "ticker": "SYK",
-          "asset": "Stryker Corporation Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "self",
-          "date": "2026-10-27",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 23,
-          "late": false
-        },
-        {
-          "ticker": null,
-          "asset": "U.S. Treasury Note",
-          "type_name": "purchase",
-          "owner_name": "self",
-          "date": "2026-10-20",
-          "amount": "$50,001 - $100,000",
-          "days_to_disclose": 30,
-          "late": false
-        },
-        {
-          "ticker": "WBD",
-          "asset": "Warner Bros. Discovery, Inc. - Series A Common Stock",
-          "type_name": "sale",
-          "owner_name": "self",
-          "date": "2026-10-07",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 43,
-          "late": false
-        },
-        {
-          "ticker": "WBD",
-          "asset": "Warner Bros. Discovery, Inc. - Series A Common Stock",
-          "type_name": "sale",
-          "owner_name": "spouse",
-          "date": "2026-10-07",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 43,
-          "late": false
-        }
-      ]
+      "trades": []
     },
     {
       "member": "Hon. Terri A. Sewell",
@@ -2846,18 +1327,7 @@
       "filed": "2026-11-18",
       "doc_id": "20036864",
       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036864.pdf",
-      "trades": [
-        {
-          "ticker": "TPR",
-          "asset": "Tapestry, Inc. Common Stock",
-          "type_name": "sale",
-          "owner_name": "self",
-          "date": "2026-11-05",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 13,
-          "late": false
-        }
-      ]
+      "trades": []
     },
     {
       "member": "Hon. Michael Rulli",
@@ -3041,46 +1511,6 @@
       "filed": "2026-11-03",
       "doc_id": "20035763",
       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035763.pdf",
-      "trades": []
-    },
-    {
-      "member": "Hon. Ann Wagner",
-      "district": "MO02",
-      "filed": "2026-11-02",
-      "doc_id": "20035751",
-      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035751.pdf",
-      "trades": []
-    },
-    {
-      "member": "Hon. Donald Sternoff Beyer Jr",
-      "district": "VA08",
-      "filed": "2026-11-01",
-      "doc_id": "20035743",
-      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035743.pdf",
-      "trades": []
-    },
-    {
-      "member": "Hon. John J Mr McGuire III",
-      "district": "VA05",
-      "filed": "2026-11-01",
-      "doc_id": "20035484",
-      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035484.pdf",
-      "trades": []
-    },
-    {
-      "member": "Hon. Carol Devine Miller",
-      "district": "WV01",
-      "filed": "2026-10-30",
-      "doc_id": "20035734",
-      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035734.pdf",
-      "trades": []
-    },
-    {
-      "member": "Hon. Thomas H. Kean Jr",
-      "district": "NJ07",
-      "filed": "2026-10-30",
-      "doc_id": "20035591",
-      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035591.pdf",
       "trades": []
     }
   ],
