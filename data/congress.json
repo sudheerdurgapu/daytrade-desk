@@ -1,6 +1,64 @@
 {
-  "generated_at": "2026-12-08T16:20:12Z",
+  "generated_at": "2026-12-09T02:00:51Z",
   "filings": [
+    {
+      "member": "Hon. Carol Devine Miller",
+      "district": "WV01",
+      "filed": "2026-12-07",
+      "doc_id": "20037987",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037987.pdf",
+      "trades": [
+        {
+          "ticker": "CVX",
+          "asset": "Chevron Corporation Common Stock",
+          "type_name": "partial sale",
+          "owner_name": "spouse",
+          "date": "2026-11-02",
+          "amount": "$15,001 - $50,000",
+          "days_to_disclose": 35,
+          "late": false
+        },
+        {
+          "ticker": "EOG",
+          "asset": "EOG Resources, Inc. Common Stock",
+          "type_name": "partial sale",
+          "owner_name": "spouse",
+          "date": "2026-11-02",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 35,
+          "late": false
+        },
+        {
+          "ticker": "SPGI",
+          "asset": "S&P Global Inc. Common Stock",
+          "type_name": "purchase",
+          "owner_name": "spouse",
+          "date": "2026-11-02",
+          "amount": "$15,001 - $50,000",
+          "days_to_disclose": 35,
+          "late": false
+        }
+      ]
+    },
+    {
+      "member": "Hon. Daniel Goldman",
+      "district": "NY10",
+      "filed": "2026-12-07",
+      "doc_id": "20037942",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037942.pdf",
+      "trades": [
+        {
+          "ticker": "TBLA",
+          "asset": "Taboola.com Ltd. - Ordinary Shares",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-16",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 21,
+          "late": false
+        }
+      ]
+    },
     {
       "member": "Hon. Mike Kelly",
       "district": "PA16",
@@ -1027,38 +1085,7 @@
       "filed": "2026-11-29",
       "doc_id": "20037919",
       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037919.pdf",
-      "trades": [
-        {
-          "ticker": "HD",
-          "asset": "Home Depot, Inc.",
-          "type_name": "sale",
-          "owner_name": "self",
-          "date": "2026-11-24",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 5,
-          "late": false
-        },
-        {
-          "ticker": "LRCX",
-          "asset": "Lam Research Corporation - Common Stock",
-          "type_name": "purchase",
-          "owner_name": "self",
-          "date": "2026-11-24",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 5,
-          "late": false
-        },
-        {
-          "ticker": "PG",
-          "asset": "Procter & Gamble Company",
-          "type_name": "sale",
-          "owner_name": "self",
-          "date": "2026-11-24",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 5,
-          "late": false
-        }
-      ]
+      "trades": []
     },
     {
       "member": "Hon. Suzan K. DelBene",
@@ -1066,18 +1093,7 @@
       "filed": "2026-11-27",
       "doc_id": "20036857",
       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036857.pdf",
-      "trades": [
-        {
-          "ticker": null,
-          "asset": "Black Belt Energy Gas Dist Ala Gas 05.00% 10/01/2032 Proj Rev BDS Ser. 2026 M-1",
-          "type_name": "purchase",
-          "owner_name": "joint",
-          "date": "2026-11-04",
-          "amount": "$15,001 - $50,000",
-          "days_to_disclose": 23,
-          "late": false
-        }
-      ]
+      "trades": []
     },
     {
       "member": "Hon. Robert For Onder",
@@ -1285,22 +1301,6 @@
       "filed": "2026-11-05",
       "doc_id": "9116399",
       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
-      "trades": []
-    },
-    {
-      "member": "Hon. Maria Elvira Salazar",
-      "district": "FL27",
-      "filed": "2026-11-05",
-      "doc_id": "20035778",
-      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035778.pdf",
-      "trades": []
-    },
-    {
-      "member": "Hon. Josh Gottheimer",
-      "district": "NJ05",
-      "filed": "2026-11-05",
-      "doc_id": "20035770",
-      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035770.pdf",
       "trades": []
     }
   ],
