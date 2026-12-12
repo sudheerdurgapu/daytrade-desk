@@ -1,6 +1,82 @@
 {
-  "generated_at": "2026-12-11T11:41:48Z",
+  "generated_at": "2026-12-12T05:17:33Z",
   "filings": [
+    {
+      "member": "Hon. Rohit Khanna",
+      "district": "CA17",
+      "filed": "2026-12-10",
+      "doc_id": "9116437",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116437.pdf",
+      "trades": []
+    },
+    {
+      "member": "Hon. David J. Taylor",
+      "district": "OH02",
+      "filed": "2026-12-10",
+      "doc_id": "20038015",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038015.pdf",
+      "trades": [
+        {
+          "ticker": "T",
+          "asset": "AT&T Inc.",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-12-09",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 1,
+          "late": false
+        },
+        {
+          "ticker": "T",
+          "asset": "AT&T Inc.",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-12-09",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 1,
+          "late": false
+        },
+        {
+          "ticker": "JPM",
+          "asset": "JP Morgan Chase & Co. Common Stock",
+          "type_name": "purchase",
+          "owner_name": "self",
+          "date": "2026-12-09",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 1,
+          "late": false
+        },
+        {
+          "ticker": "JPM",
+          "asset": "JP Morgan Chase & Co. Common Stock",
+          "type_name": "purchase",
+          "owner_name": "self",
+          "date": "2026-12-09",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 1,
+          "late": false
+        }
+      ]
+    },
+    {
+      "member": "Hon. Jake Auchincloss",
+      "district": "MA04",
+      "filed": "2026-12-10",
+      "doc_id": "20036867",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036867.pdf",
+      "trades": [
+        {
+          "ticker": "STT",
+          "asset": "State Street Corporation Common Stock",
+          "type_name": "partial sale",
+          "owner_name": "spouse",
+          "date": "2026-11-17",
+          "amount": "$50,001 - $100,000",
+          "days_to_disclose": 23,
+          "late": false
+        }
+      ]
+    },
     {
       "member": "Hon. Steve Cohen",
       "district": "TN09",
@@ -643,30 +719,6 @@
       "filed": "2026-11-16",
       "doc_id": "20035811",
       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035811.pdf",
-      "trades": []
-    },
-    {
-      "member": "Hon. James French Hill",
-      "district": "AR02",
-      "filed": "2026-11-13",
-      "doc_id": "20035807",
-      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035807.pdf",
-      "trades": []
-    },
-    {
-      "member": "Hon. Scott H. Peters",
-      "district": "CA50",
-      "filed": "2026-11-13",
-      "doc_id": "20035786",
-      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035786.pdf",
-      "trades": []
-    },
-    {
-      "member": "Hon. Suzan K. DelBene",
-      "district": "WA01",
-      "filed": "2026-11-13",
-      "doc_id": "20035779",
-      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035779.pdf",
       "trades": []
     }
   ],
