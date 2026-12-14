@@ -1,6 +1,25 @@
 {
-  "generated_at": "2026-12-14T01:15:29Z",
+  "generated_at": "2026-12-14T16:07:50Z",
   "filings": [
+    {
+      "member": "Hon. Nancy Pelosi",
+      "district": "CA11",
+      "filed": "2026-12-11",
+      "doc_id": "20037991",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037991.pdf",
+      "trades": [
+        {
+          "ticker": null,
+          "asset": "1635 Chestnut Street",
+          "type_name": "purchase",
+          "owner_name": "spouse",
+          "date": "2026-11-16",
+          "amount": "$1,000,001 - $5,000,000",
+          "days_to_disclose": 25,
+          "late": false
+        }
+      ]
+    },
     {
       "member": "Hon. Rohit Khanna",
       "district": "CA17",
@@ -484,18 +503,7 @@
       "filed": "2026-12-04",
       "doc_id": "20035057",
       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035057.pdf",
-      "trades": [
-        {
-          "ticker": "PNFP",
-          "asset": "Pinnacle Financial Partners, Inc. - Common Stock",
-          "type_name": "sale",
-          "owner_name": "spouse",
-          "date": "2026-10-29",
-          "amount": "$15,001 - $50,000",
-          "days_to_disclose": 36,
-          "late": false
-        }
-      ]
+      "trades": []
     },
     {
       "member": "Hon. Harold Dallas Rogers",
@@ -711,14 +719,6 @@
       "filed": "2026-11-18",
       "doc_id": "20036849",
       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036849.pdf",
-      "trades": []
-    },
-    {
-      "member": "Hon. Byron Donalds",
-      "district": "FL19",
-      "filed": "2026-11-16",
-      "doc_id": "20035811",
-      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035811.pdf",
       "trades": []
     }
   ],
