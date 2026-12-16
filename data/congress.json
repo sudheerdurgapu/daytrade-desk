@@ -1,6 +1,153 @@
 {
-  "generated_at": "2026-12-15T12:56:27Z",
+  "generated_at": "2026-12-16T06:23:33Z",
   "filings": [
+    {
+      "member": "Hon. Rudy C. Yakym III",
+      "district": "IN02",
+      "filed": "2026-12-14",
+      "doc_id": "20038041",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038041.pdf",
+      "trades": [
+        {
+          "ticker": null,
+          "asset": "Treasury Bill (17-Week, Matures 3/30/2027)",
+          "type_name": "purchase",
+          "owner_name": "self",
+          "date": "2026-12-14",
+          "amount": "$15,001 - $50,000",
+          "days_to_disclose": 0,
+          "late": false
+        }
+      ]
+    },
+    {
+      "member": "Hon. Suzan K. DelBene",
+      "district": "WA01",
+      "filed": "2026-12-14",
+      "doc_id": "20037982",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037982.pdf",
+      "trades": [
+        {
+          "ticker": null,
+          "asset": "Black Belt Energy Gas Dist Ala Gas 05.00% 10/01/2032 Proj Rev BDS Ser. 2026 M-1",
+          "type_name": "purchase",
+          "owner_name": "joint",
+          "date": "2026-11-20",
+          "amount": "$15,001 - $50,000",
+          "days_to_disclose": 24,
+          "late": false
+        },
+        {
+          "ticker": null,
+          "asset": "Charlotte NC WTR & SWR Sys Rev BDS Ser. 05.00% Due 07/01/2038",
+          "type_name": "purchase",
+          "owner_name": "joint",
+          "date": "2026-11-16",
+          "amount": "$250,001 - $500,000",
+          "days_to_disclose": 28,
+          "late": false
+        },
+        {
+          "ticker": null,
+          "asset": "Tarrant CNTY Tex Cultural Ed Facs Fin 5.00% Due Nov 15, 2051",
+          "type_name": "sale",
+          "owner_name": "joint",
+          "date": "2026-11-16",
+          "amount": "$250,001 - $500,000",
+          "days_to_disclose": 28,
+          "late": false
+        }
+      ]
+    },
+    {
+      "member": "Hon. Jonathan Jackson",
+      "district": "IL01",
+      "filed": "2026-12-14",
+      "doc_id": "20037936",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf",
+      "trades": [
+        {
+          "ticker": "C",
+          "asset": "Citigroup, Inc. Common Stock",
+          "type_name": "sale",
+          "owner_name": "spouse",
+          "date": "2026-11-30",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 14,
+          "late": false
+        },
+        {
+          "ticker": "DDOG",
+          "asset": "Datadog, Inc. - Class A Common Stock",
+          "type_name": "sale",
+          "owner_name": "joint",
+          "date": "2026-11-17",
+          "amount": "$15,001 - $50,000",
+          "days_to_disclose": 27,
+          "late": false
+        },
+        {
+          "ticker": "ELF",
+          "asset": "e.l.f. Beauty, Inc. Common Stock",
+          "type_name": "purchase",
+          "owner_name": "spouse",
+          "date": "2026-11-30",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 14,
+          "late": false
+        },
+        {
+          "ticker": "GH",
+          "asset": "Guardant Health, Inc. - Common Stock",
+          "type_name": "sale",
+          "owner_name": "joint",
+          "date": "2026-11-17",
+          "amount": "$15,001 - $50,000",
+          "days_to_disclose": 27,
+          "late": false
+        },
+        {
+          "ticker": "NVDA",
+          "asset": "NVIDIA Corporation - Common Stock",
+          "type_name": "partial sale",
+          "owner_name": "joint",
+          "date": "2026-11-02",
+          "amount": "$15,001 - $50,000",
+          "days_to_disclose": 42,
+          "late": false
+        },
+        {
+          "ticker": "PANW",
+          "asset": "Palo Alto Networks, Inc.",
+          "type_name": "purchase",
+          "owner_name": "joint",
+          "date": "2026-11-17",
+          "amount": "$50,001 - $100,000",
+          "days_to_disclose": 27,
+          "late": false
+        },
+        {
+          "ticker": "PANW",
+          "asset": "Palo Alto Networks, Inc.",
+          "type_name": "purchase",
+          "owner_name": "spouse",
+          "date": "2026-11-19",
+          "amount": "$15,001 - $50,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "WMB",
+          "asset": "Williams Companies, Inc.",
+          "type_name": "sale",
+          "owner_name": "spouse",
+          "date": "2026-11-30",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 14,
+          "late": false
+        }
+      ]
+    },
     {
       "member": "Hon. Nancy Pelosi",
       "district": "CA11",
@@ -455,28 +602,7 @@
       "filed": "2026-12-04",
       "doc_id": "20037961",
       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037961.pdf",
-      "trades": [
-        {
-          "ticker": null,
-          "asset": "Massachusetts St Ser Go 5% due 12/1/33",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-11-18",
-          "amount": "$50,001 - $100,000",
-          "days_to_disclose": 16,
-          "late": false
-        },
-        {
-          "ticker": "MCD",
-          "asset": "McDonald's Corporation Common Stock",
-          "type_name": "sale",
-          "owner_name": "spouse",
-          "date": "2026-11-12",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 22,
-          "late": false
-        }
-      ]
+      "trades": []
     },
     {
       "member": "Hon. Lloyd Doggett",
@@ -484,18 +610,7 @@
       "filed": "2026-12-04",
       "doc_id": "20037960",
       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037960.pdf",
-      "trades": [
-        {
-          "ticker": "PG",
-          "asset": "Procter & Gamble Company",
-          "type_name": "purchase",
-          "owner_name": "self",
-          "date": "2026-11-16",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 18,
-          "late": false
-        }
-      ]
+      "trades": []
     },
     {
       "member": "Hon. Greg Steube",
@@ -695,30 +810,6 @@
       "filed": "2026-11-19",
       "doc_id": "20036844",
       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036844.pdf",
-      "trades": []
-    },
-    {
-      "member": "Hon. Terri A. Sewell",
-      "district": "AL07",
-      "filed": "2026-11-18",
-      "doc_id": "20036864",
-      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036864.pdf",
-      "trades": []
-    },
-    {
-      "member": "Hon. Michael Rulli",
-      "district": "OH06",
-      "filed": "2026-11-18",
-      "doc_id": "20036855",
-      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036855.pdf",
-      "trades": []
-    },
-    {
-      "member": "Hon. Steve Cohen",
-      "district": "TN09",
-      "filed": "2026-11-18",
-      "doc_id": "20036849",
-      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036849.pdf",
       "trades": []
     }
   ],
