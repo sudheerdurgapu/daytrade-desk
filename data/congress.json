@@ -1,6 +1,953 @@
 {
-  "generated_at": "2026-12-16T06:23:33Z",
+  "generated_at": "2026-12-16T17:29:04Z",
   "filings": [
+    {
+      "member": "Hon. William R. Timmons IV",
+      "district": "SC04",
+      "filed": "2026-12-15",
+      "doc_id": "20038054",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038054.pdf",
+      "trades": [
+        {
+          "ticker": "SPCX",
+          "asset": "Space Exploration Technologies Corp. - Class A Common Stock",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-17",
+          "amount": "$50,001 - $100,000",
+          "days_to_disclose": 28,
+          "late": false
+        }
+      ]
+    },
+    {
+      "member": "Hon. Gilbert Cisneros",
+      "district": "CA31",
+      "filed": "2026-12-15",
+      "doc_id": "20038026",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "trades": [
+        {
+          "ticker": "ACN",
+          "asset": "Accenture plc Class A Ordinary Shares",
+          "type_name": "purchase",
+          "owner_name": "self",
+          "date": "2026-11-20",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "ADBE",
+          "asset": "Adobe Inc. - Common Stock",
+          "type_name": "partial sale",
+          "owner_name": "self",
+          "date": "2026-11-12",
+          "amount": "$15,001 - $50,000",
+          "days_to_disclose": 33,
+          "late": false
+        },
+        {
+          "ticker": "AEIS",
+          "asset": "Advanced Energy Industries, Inc. - Common Stock",
+          "type_name": "partial sale",
+          "owner_name": "self",
+          "date": "2026-11-12",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 33,
+          "late": false
+        },
+        {
+          "ticker": "AMD",
+          "asset": "Advanced Micro Devices, Inc.",
+          "type_name": "purchase",
+          "owner_name": "self",
+          "date": "2026-11-20",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "ARE",
+          "asset": "Alexandria Real Estate Equities, Inc. Common Stock",
+          "type_name": "partial sale",
+          "owner_name": "self",
+          "date": "2026-11-20",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "ALKT",
+          "asset": "Alkami Technology, Inc. - Common Stock",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-05",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 40,
+          "late": false
+        },
+        {
+          "ticker": "APP",
+          "asset": "Applovin Corporation - Class A Common Stock",
+          "type_name": "purchase",
+          "owner_name": "self",
+          "date": "2026-11-20",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "ANET",
+          "asset": "Arista Networks, Inc. Common Stock",
+          "type_name": "partial sale",
+          "owner_name": "self",
+          "date": "2026-11-12",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 33,
+          "late": false
+        },
+        {
+          "ticker": "ANET",
+          "asset": "Arista Networks, Inc. Common Stock",
+          "type_name": "partial sale",
+          "owner_name": "self",
+          "date": "2026-11-20",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "AZTA",
+          "asset": "Azenta, Inc. - Common Stock",
+          "type_name": "purchase",
+          "owner_name": "self",
+          "date": "2026-12-01",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 14,
+          "late": false
+        },
+        {
+          "ticker": "BNS",
+          "asset": "Bank Nova Scotia Halifax Pfd 3 Ordinary Shares",
+          "type_name": "purchase",
+          "owner_name": "self",
+          "date": "2026-12-01",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 14,
+          "late": false
+        },
+        {
+          "ticker": "BE",
+          "asset": "Bloom Energy Corporation Class A Common Stock",
+          "type_name": "purchase",
+          "owner_name": "self",
+          "date": "2026-11-20",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "BE",
+          "asset": "Bloom Energy Corporation Class A Common Stock",
+          "type_name": "partial sale",
+          "owner_name": "self",
+          "date": "2026-11-09",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 36,
+          "late": false
+        },
+        {
+          "ticker": "BOOT",
+          "asset": "Boot Barn Holdings, Inc. Common Stock",
+          "type_name": "purchase",
+          "owner_name": "self",
+          "date": "2026-12-01",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 14,
+          "late": false
+        },
+        {
+          "ticker": "HZN",
+          "asset": "Bright Horizon Energy Corporation Common Stock",
+          "type_name": "exchange",
+          "owner_name": "self",
+          "date": "2026-11-16",
+          "amount": "$15,001 - $50,000",
+          "days_to_disclose": 29,
+          "late": false
+        },
+        {
+          "ticker": null,
+          "asset": "California Community Choice Financing Authority Rev Bonds",
+          "type_name": "purchase",
+          "owner_name": "self",
+          "date": "2026-11-18",
+          "amount": "$250,001 - $500,000",
+          "days_to_disclose": 27,
+          "late": false
+        },
+        {
+          "ticker": null,
+          "asset": "California Community Choice Financing Authority Rev Bonds",
+          "type_name": "partial sale",
+          "owner_name": "self",
+          "date": "2026-11-09",
+          "amount": "$250,001 - $500,000",
+          "days_to_disclose": 36,
+          "late": false
+        },
+        {
+          "ticker": "KMX",
+          "asset": "CarMax Inc",
+          "type_name": "purchase",
+          "owner_name": "self",
+          "date": "2026-11-17",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 28,
+          "late": false
+        },
+        {
+          "ticker": "CECO",
+          "asset": "CECO Environmental Corp. - Common Stock",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-12",
+          "amount": "$15,001 - $50,000",
+          "days_to_disclose": 33,
+          "late": false
+        },
+        {
+          "ticker": "CF",
+          "asset": "CF Industries Holdings, Inc. Common Stock",
+          "type_name": "partial sale",
+          "owner_name": "self",
+          "date": "2026-11-20",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "CHGCF",
+          "asset": "Chugai Pharmaceutical Co Ltd Ordinary Shares",
+          "type_name": "purchase",
+          "owner_name": "self",
+          "date": "2026-11-13",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 32,
+          "late": false
+        },
+        {
+          "ticker": "CSCO",
+          "asset": "Cisco Systems, Inc. - Common Stock",
+          "type_name": "partial sale",
+          "owner_name": "self",
+          "date": "2026-11-20",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "COHR",
+          "asset": "Coherent Corp.",
+          "type_name": "purchase",
+          "owner_name": "self",
+          "date": "2026-11-20",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "COIN",
+          "asset": "Coinbase Global, Inc. - Class A Common Stock",
+          "type_name": "purchase",
+          "owner_name": "self",
+          "date": "2026-11-20",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "CMCSA",
+          "asset": "Comcast Corporation - Class A Common Stock",
+          "type_name": "purchase",
+          "owner_name": "self",
+          "date": "2026-11-20",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "COMP",
+          "asset": "Compass, Inc. Class A Common Stock",
+          "type_name": "purchase",
+          "owner_name": "self",
+          "date": "2026-12-01",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 14,
+          "late": false
+        },
+        {
+          "ticker": "COST",
+          "asset": "Costco Wholesale Corporation - Common Stock",
+          "type_name": "purchase",
+          "owner_name": "self",
+          "date": "2026-11-09",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 36,
+          "late": false
+        },
+        {
+          "ticker": "CRWD",
+          "asset": "CrowdStrike Holdings, Inc. - Class A Common Stock",
+          "type_name": "purchase",
+          "owner_name": "self",
+          "date": "2026-11-20",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "CYTK",
+          "asset": "Cytokinetics, Incorporated - Common Stock",
+          "type_name": "purchase",
+          "owner_name": "self",
+          "date": "2026-12-01",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 14,
+          "late": false
+        },
+        {
+          "ticker": "DELL",
+          "asset": "Dell Technologies Inc. Class C Common Stock",
+          "type_name": "purchase",
+          "owner_name": "self",
+          "date": "2026-11-20",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "DB",
+          "asset": "Deutsche Bank AG Common Stock",
+          "type_name": "purchase",
+          "owner_name": "self",
+          "date": "2026-11-17",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 28,
+          "late": false
+        },
+        {
+          "ticker": "ETN",
+          "asset": "Eaton Corporation, PLC Ordinary Shares",
+          "type_name": "partial sale",
+          "owner_name": "self",
+          "date": "2026-12-01",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 14,
+          "late": false
+        },
+        {
+          "ticker": "EIX",
+          "asset": "Edison International Common Stock",
+          "type_name": "purchase",
+          "owner_name": "self",
+          "date": "2026-11-20",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "ENPH",
+          "asset": "Enphase Energy, Inc. - Common Stock",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-12",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 33,
+          "late": false
+        },
+        {
+          "ticker": "FDS",
+          "asset": "FactSet Research Systems Inc. Common Stock",
+          "type_name": "purchase",
+          "owner_name": "self",
+          "date": "2026-11-20",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "FIS",
+          "asset": "Fidelity National Information Services, Inc. Common Stock",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-20",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "FOXA",
+          "asset": "Fox Corporation - Class A Common Stock",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-20",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "GIS",
+          "asset": "General Mills, Inc. Common Stock",
+          "type_name": "purchase",
+          "owner_name": "self",
+          "date": "2026-11-20",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "PODD",
+          "asset": "Insulet Corporation - Common Stock",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-20",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "IBM",
+          "asset": "International Business Machines Corporation Common Stock",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-20",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "IP",
+          "asset": "International Paper Company Common Stock",
+          "type_name": "purchase",
+          "owner_name": "self",
+          "date": "2026-11-20",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "KLAC",
+          "asset": "KLA Corporation - Common Stock",
+          "type_name": "purchase",
+          "owner_name": "self",
+          "date": "2026-11-20",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "FINMF",
+          "asset": "LEONARDO SPA ORD",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-27",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 18,
+          "late": false
+        },
+        {
+          "ticker": "LITE",
+          "asset": "Lumentum Holdings Inc. - Common Stock",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-20",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "MRVL",
+          "asset": "Marvell Technology, Inc. - Common Stock",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-20",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "MRNA",
+          "asset": "Moderna, Inc. - Common Stock",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-20",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "MOG.A",
+          "asset": "Moog Inc. Class A Common Stock",
+          "type_name": "partial sale",
+          "owner_name": "self",
+          "date": "2026-11-12",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 33,
+          "late": false
+        },
+        {
+          "ticker": "MOS",
+          "asset": "Mosaic Company",
+          "type_name": "purchase",
+          "owner_name": "self",
+          "date": "2026-11-20",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "MRAAF",
+          "asset": "Murata Manufacturing Ordinary Shares",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-13",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 32,
+          "late": false
+        },
+        {
+          "ticker": "NHI",
+          "asset": "National Health Investors, Inc. Common Stock",
+          "type_name": "purchase",
+          "owner_name": "self",
+          "date": "2026-11-12",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 33,
+          "late": false
+        },
+        {
+          "ticker": "NEO",
+          "asset": "NeoGenomics, Inc. - Common Stock",
+          "type_name": "purchase",
+          "owner_name": "self",
+          "date": "2026-11-12",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 33,
+          "late": false
+        },
+        {
+          "ticker": "NWS",
+          "asset": "News Corporation - Class B Common Stock",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-20",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "NVS",
+          "asset": "Novartis AG Common Stock",
+          "type_name": "purchase",
+          "owner_name": "self",
+          "date": "2026-11-23",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 22,
+          "late": false
+        },
+        {
+          "ticker": "NVDA",
+          "asset": "NVIDIA Corporation - Common Stock",
+          "type_name": "partial sale",
+          "owner_name": "self",
+          "date": "2026-11-20",
+          "amount": "$15,001 - $50,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "NVDA",
+          "asset": "NVIDIA Corporation - Common Stock",
+          "type_name": "partial sale",
+          "owner_name": "self",
+          "date": "2026-11-13",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 32,
+          "late": false
+        },
+        {
+          "ticker": "NVDA",
+          "asset": "NVIDIA Corporation - Common Stock",
+          "type_name": "partial sale",
+          "owner_name": "self",
+          "date": "2026-11-20",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "OKTA",
+          "asset": "Okta, Inc. - Class A Common Stock",
+          "type_name": "purchase",
+          "owner_name": "self",
+          "date": "2026-11-20",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "PBT",
+          "asset": "PBT Land and Minerals, Inc. Class A Common Stock",
+          "type_name": "purchase",
+          "owner_name": "self",
+          "date": "2026-11-23",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 22,
+          "late": false
+        },
+        {
+          "ticker": "PWR",
+          "asset": "Quanta Services, Inc. Common Stock",
+          "type_name": "partial sale",
+          "owner_name": "self",
+          "date": "2026-11-20",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "RVTY",
+          "asset": "Revvity, Inc. Common Stock",
+          "type_name": "partial sale",
+          "owner_name": "self",
+          "date": "2026-11-17",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 28,
+          "late": false
+        },
+        {
+          "ticker": "HOOD",
+          "asset": "Robinhood Markets, Inc. - Class A Common Stock",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-20",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "SHAK",
+          "asset": "Shake Shack, Inc. Class A Common Stock",
+          "type_name": "purchase",
+          "owner_name": "self",
+          "date": "2026-12-01",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 14,
+          "late": false
+        },
+        {
+          "ticker": "SKYD",
+          "asset": "Skydance Corporation Class B Common Stock",
+          "type_name": "purchase",
+          "owner_name": "self",
+          "date": "2026-11-20",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "SUPN",
+          "asset": "Supernus, Inc. - Common Stock",
+          "type_name": "exchange",
+          "owner_name": "self",
+          "date": "2026-11-02",
+          "amount": "$15,001 - $50,000",
+          "days_to_disclose": 43,
+          "late": false
+        },
+        {
+          "ticker": "TTWO",
+          "asset": "Take-Two Interactive Software, Inc. - Common Stock",
+          "type_name": "purchase",
+          "owner_name": "self",
+          "date": "2026-11-20",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "TDY",
+          "asset": "Teledyne Technologies Incorporated Common Stock",
+          "type_name": "partial sale",
+          "owner_name": "self",
+          "date": "2026-11-23",
+          "amount": "$15,001 - $50,000",
+          "days_to_disclose": 22,
+          "late": false
+        },
+        {
+          "ticker": "TSLA",
+          "asset": "Tesla, Inc. - Common Stock",
+          "type_name": "purchase",
+          "owner_name": "self",
+          "date": "2026-11-20",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "COO",
+          "asset": "The Cooper Companies, Inc.",
+          "type_name": "purchase",
+          "owner_name": "self",
+          "date": "2026-11-17",
+          "amount": "$15,001 - $50,000",
+          "days_to_disclose": 28,
+          "late": false
+        },
+        {
+          "ticker": "DSGX",
+          "asset": "The Descartes Systems Group Inc. - Common Stock",
+          "type_name": "purchase",
+          "owner_name": "self",
+          "date": "2026-12-01",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 14,
+          "late": false
+        },
+        {
+          "ticker": "DSGX",
+          "asset": "The Descartes Systems Group Inc. - Common Stock",
+          "type_name": "purchase",
+          "owner_name": "self",
+          "date": "2026-11-12",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 33,
+          "late": false
+        },
+        {
+          "ticker": "UFPI",
+          "asset": "UFP Industries, Inc. - Common Stock",
+          "type_name": "purchase",
+          "owner_name": "self",
+          "date": "2026-12-01",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 14,
+          "late": false
+        },
+        {
+          "ticker": "UTZ",
+          "asset": "Utz Brands Inc Class A Common Stock",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-23",
+          "amount": "$15,001 - $50,000",
+          "days_to_disclose": 22,
+          "late": false
+        },
+        {
+          "ticker": "VLTO",
+          "asset": "Veralto Corp Common Stock",
+          "type_name": "partial sale",
+          "owner_name": "self",
+          "date": "2026-11-17",
+          "amount": "$15,001 - $50,000",
+          "days_to_disclose": 28,
+          "late": false
+        },
+        {
+          "ticker": "VZ",
+          "asset": "Verizon Communications Inc. Common Stock",
+          "type_name": "partial sale",
+          "owner_name": "self",
+          "date": "2026-11-20",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "VRT",
+          "asset": "Vertiv Holdings, LLC Class A Common Stock",
+          "type_name": "partial sale",
+          "owner_name": "self",
+          "date": "2026-11-09",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 36,
+          "late": false
+        },
+        {
+          "ticker": "WFC",
+          "asset": "Wells Fargo & Company Common Stock",
+          "type_name": "partial sale",
+          "owner_name": "self",
+          "date": "2026-11-20",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "WDC",
+          "asset": "Western Digital Corporation - Common Stock",
+          "type_name": "purchase",
+          "owner_name": "self",
+          "date": "2026-11-20",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "WDAY",
+          "asset": "Workday, Inc. - Class A Common Stock",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-20",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 25,
+          "late": false
+        },
+        {
+          "ticker": "WUXIF",
+          "asset": "WUXI APPTEC CO REG SHS H",
+          "type_name": "purchase",
+          "owner_name": "self",
+          "date": "2026-11-13",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 32,
+          "late": false
+        },
+        {
+          "ticker": "YETI",
+          "asset": "YETI Holdings, Inc. Common Stock",
+          "type_name": "purchase",
+          "owner_name": "self",
+          "date": "2026-11-12",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 33,
+          "late": false
+        }
+      ]
+    },
+    {
+      "member": "Hon. Josh Gottheimer",
+      "district": "NJ05",
+      "filed": "2026-12-15",
+      "doc_id": "20037978",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037978.pdf",
+      "trades": [
+        {
+          "ticker": "CBZ",
+          "asset": "CBIZ, Inc. Common Stock",
+          "type_name": "sale",
+          "owner_name": "joint",
+          "date": "2026-11-03",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 42,
+          "late": false
+        },
+        {
+          "ticker": "MSFT",
+          "asset": "Microsoft Corporation - Common Stock",
+          "type_name": "purchase",
+          "owner_name": "joint",
+          "date": "2026-11-11",
+          "amount": "$50,001 - $100,000",
+          "days_to_disclose": 34,
+          "late": false
+        },
+        {
+          "ticker": "MSFT",
+          "asset": "Microsoft Corporation - Common Stock",
+          "type_name": "sale",
+          "owner_name": "joint",
+          "date": "2026-11-11",
+          "amount": "$250,001 - $500,000",
+          "days_to_disclose": 34,
+          "late": false
+        },
+        {
+          "ticker": "MSFT",
+          "asset": "Microsoft Corporation - Common Stock",
+          "type_name": "sale",
+          "owner_name": "joint",
+          "date": "2026-11-11",
+          "amount": "$100,001 - $250,000",
+          "days_to_disclose": 34,
+          "late": false
+        },
+        {
+          "ticker": "MSFT",
+          "asset": "Microsoft Corporation - Common Stock",
+          "type_name": "sale",
+          "owner_name": "joint",
+          "date": "2026-11-11",
+          "amount": "$15,001 - $50,000",
+          "days_to_disclose": 34,
+          "late": false
+        },
+        {
+          "ticker": "MSFT",
+          "asset": "Microsoft Corporation - Common Stock",
+          "type_name": "sale",
+          "owner_name": "joint",
+          "date": "2026-11-11",
+          "amount": "$500,001 - $1,000,000",
+          "days_to_disclose": 34,
+          "late": false
+        },
+        {
+          "ticker": "MSFT",
+          "asset": "Microsoft Corporation - Common Stock",
+          "type_name": "purchase",
+          "owner_name": "joint",
+          "date": "2026-11-11",
+          "amount": "$250,001 - $500,000",
+          "days_to_disclose": 34,
+          "late": false
+        },
+        {
+          "ticker": "MSFT",
+          "asset": "Microsoft Corporation - Common Stock",
+          "type_name": "purchase",
+          "owner_name": "joint",
+          "date": "2026-11-11",
+          "amount": "$100,001 - $250,000",
+          "days_to_disclose": 34,
+          "late": false
+        },
+        {
+          "ticker": "MSFT",
+          "asset": "Microsoft Corporation - Common Stock",
+          "type_name": "purchase",
+          "owner_name": "joint",
+          "date": "2026-11-11",
+          "amount": "$500,001 - $1,000,000",
+          "days_to_disclose": 34,
+          "late": false
+        },
+        {
+          "ticker": "MSFT",
+          "asset": "Microsoft Corporation - Common Stock",
+          "type_name": "sale",
+          "owner_name": "joint",
+          "date": "2026-11-11",
+          "amount": "$15,001 - $50,000",
+          "days_to_disclose": 34,
+          "late": false
+        },
+        {
+          "ticker": "UTZ",
+          "asset": "Utz Brands Inc Class A Common Stock",
+          "type_name": "sale",
+          "owner_name": "joint",
+          "date": "2026-11-23",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 22,
+          "late": false
+        }
+      ]
+    },
     {
       "member": "Hon. Rudy C. Yakym III",
       "district": "IN02",
@@ -327,208 +1274,7 @@
       "filed": "2026-12-08",
       "doc_id": "20037940",
       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf",
-      "trades": [
-        {
-          "ticker": "MMM",
-          "asset": "3M Company Common Stock",
-          "type_name": "purchase",
-          "owner_name": "self",
-          "date": "2026-11-05",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 33,
-          "late": false
-        },
-        {
-          "ticker": "MMM",
-          "asset": "3M Company Common Stock",
-          "type_name": "purchase",
-          "owner_name": "self",
-          "date": "2026-11-05",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 33,
-          "late": false
-        },
-        {
-          "ticker": "AMZN",
-          "asset": "Amazon.com, Inc. - Common Stock",
-          "type_name": "purchase",
-          "owner_name": "self",
-          "date": "2026-11-05",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 33,
-          "late": false
-        },
-        {
-          "ticker": "AMZN",
-          "asset": "Amazon.com, Inc. - Common Stock",
-          "type_name": "purchase",
-          "owner_name": "self",
-          "date": "2026-11-05",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 33,
-          "late": false
-        },
-        {
-          "ticker": "AAPL",
-          "asset": "Apple Inc. - Common Stock",
-          "type_name": "purchase",
-          "owner_name": "self",
-          "date": "2026-11-05",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 33,
-          "late": false
-        },
-        {
-          "ticker": "AAPL",
-          "asset": "Apple Inc. - Common Stock",
-          "type_name": "purchase",
-          "owner_name": "self",
-          "date": "2026-11-05",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 33,
-          "late": false
-        },
-        {
-          "ticker": "BEP",
-          "asset": "Brookfield Renewable Partners L.P. Limited Partnership Units",
-          "type_name": "purchase",
-          "owner_name": "self",
-          "date": "2026-11-30",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 8,
-          "late": false
-        },
-        {
-          "ticker": "GLW",
-          "asset": "Corning Incorporated Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "self",
-          "date": "2026-11-30",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 8,
-          "late": false
-        },
-        {
-          "ticker": "GEHC",
-          "asset": "GE HealthCare Technologies Inc. - Common Stock",
-          "type_name": "purchase",
-          "owner_name": "self",
-          "date": "2026-11-05",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 33,
-          "late": false
-        },
-        {
-          "ticker": "GEHC",
-          "asset": "GE HealthCare Technologies Inc. - Common Stock",
-          "type_name": "purchase",
-          "owner_name": "self",
-          "date": "2026-11-05",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 33,
-          "late": false
-        },
-        {
-          "ticker": "MRVL",
-          "asset": "Marvell Technology, Inc. - Common Stock",
-          "type_name": "purchase",
-          "owner_name": "self",
-          "date": "2026-11-11",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 27,
-          "late": false
-        },
-        {
-          "ticker": "META",
-          "asset": "Meta Platforms, Inc. - Class A Common Stock",
-          "type_name": "purchase",
-          "owner_name": "self",
-          "date": "2026-11-05",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 33,
-          "late": false
-        },
-        {
-          "ticker": "META",
-          "asset": "Meta Platforms, Inc. - Class A Common Stock",
-          "type_name": "purchase",
-          "owner_name": "self",
-          "date": "2026-11-30",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 8,
-          "late": false
-        },
-        {
-          "ticker": "MSFT",
-          "asset": "Microsoft Corporation - Common Stock",
-          "type_name": "purchase",
-          "owner_name": "self",
-          "date": "2026-11-05",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 33,
-          "late": false
-        },
-        {
-          "ticker": "NVDA",
-          "asset": "NVIDIA Corporation - Common Stock",
-          "type_name": "purchase",
-          "owner_name": "self",
-          "date": "2026-11-10",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 28,
-          "late": false
-        },
-        {
-          "ticker": "NVDA",
-          "asset": "NVIDIA Corporation - Common Stock",
-          "type_name": "purchase",
-          "owner_name": "self",
-          "date": "2026-11-10",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 28,
-          "late": false
-        },
-        {
-          "ticker": "NVDA",
-          "asset": "NVIDIA Corporation - Common Stock",
-          "type_name": "purchase",
-          "owner_name": "self",
-          "date": "2026-11-30",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 8,
-          "late": false
-        },
-        {
-          "ticker": "PFE",
-          "asset": "Pfizer, Inc. Common Stock",
-          "type_name": "purchase",
-          "owner_name": "self",
-          "date": "2026-11-05",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 33,
-          "late": false
-        },
-        {
-          "ticker": "PFE",
-          "asset": "Pfizer, Inc. Common Stock",
-          "type_name": "purchase",
-          "owner_name": "self",
-          "date": "2026-11-05",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 33,
-          "late": false
-        },
-        {
-          "ticker": "GWW",
-          "asset": "W.W. Grainger, Inc. Common Stock",
-          "type_name": "purchase",
-          "owner_name": "self",
-          "date": "2026-11-05",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 33,
-          "late": false
-        }
-      ]
+      "trades": []
     },
     {
       "member": "Hon. Carol Devine Miller",
@@ -536,38 +1282,7 @@
       "filed": "2026-12-07",
       "doc_id": "20037987",
       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037987.pdf",
-      "trades": [
-        {
-          "ticker": "CVX",
-          "asset": "Chevron Corporation Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-11-02",
-          "amount": "$15,001 - $50,000",
-          "days_to_disclose": 35,
-          "late": false
-        },
-        {
-          "ticker": "EOG",
-          "asset": "EOG Resources, Inc. Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "spouse",
-          "date": "2026-11-02",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 35,
-          "late": false
-        },
-        {
-          "ticker": "SPGI",
-          "asset": "S&P Global Inc. Common Stock",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-11-02",
-          "amount": "$15,001 - $50,000",
-          "days_to_disclose": 35,
-          "late": false
-        }
-      ]
+      "trades": []
     },
     {
       "member": "Hon. Daniel Goldman",
@@ -575,18 +1290,7 @@
       "filed": "2026-12-07",
       "doc_id": "20037942",
       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037942.pdf",
-      "trades": [
-        {
-          "ticker": "TBLA",
-          "asset": "Taboola.com Ltd. - Ordinary Shares",
-          "type_name": "sale",
-          "owner_name": "self",
-          "date": "2026-11-16",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 21,
-          "late": false
-        }
-      ]
+      "trades": []
     },
     {
       "member": "Tony Wied",
@@ -786,30 +1490,6 @@
       "filed": "2026-11-23",
       "doc_id": "20035776",
       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf",
-      "trades": []
-    },
-    {
-      "member": "Hon. Ed Case",
-      "district": "HI01",
-      "filed": "2026-11-21",
-      "doc_id": "20036891",
-      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036891.pdf",
-      "trades": []
-    },
-    {
-      "member": "Hon. Jennifer McClellan",
-      "district": "VA04",
-      "filed": "2026-11-20",
-      "doc_id": "20036883",
-      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036883.pdf",
-      "trades": []
-    },
-    {
-      "member": "Hon. Thomas H. Kean Jr",
-      "district": "NJ07",
-      "filed": "2026-11-19",
-      "doc_id": "20036844",
-      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036844.pdf",
       "trades": []
     }
   ],
