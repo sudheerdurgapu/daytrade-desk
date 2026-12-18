@@ -1,6 +1,104 @@
 {
-  "generated_at": "2026-12-18T18:17:36Z",
+  "generated_at": "2026-12-18T22:18:33Z",
   "filings": [
+    {
+      "member": "Hon. Thomas H. Kean Jr",
+      "district": "NJ07",
+      "filed": "2026-12-17",
+      "doc_id": "20038047",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038047.pdf",
+      "trades": [
+        {
+          "ticker": "AKAM",
+          "asset": "Akamai Technologies, Inc. - Common Stock",
+          "type_name": "purchase",
+          "owner_name": "self",
+          "date": "2026-11-25",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 22,
+          "late": false
+        },
+        {
+          "ticker": "ESAB",
+          "asset": "ESAB Corporation Common Stock",
+          "type_name": "partial sale",
+          "owner_name": "self",
+          "date": "2026-11-12",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 35,
+          "late": false
+        },
+        {
+          "ticker": "FIS",
+          "asset": "Fidelity National Information Services, Inc. Common Stock",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-10",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 37,
+          "late": false
+        },
+        {
+          "ticker": "MTZ",
+          "asset": "MasTec, Inc. Common Stock",
+          "type_name": "purchase",
+          "owner_name": "self",
+          "date": "2026-11-03",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 44,
+          "late": false
+        },
+        {
+          "ticker": "NVT",
+          "asset": "nVent Electric plc Ordinary Shares",
+          "type_name": "partial sale",
+          "owner_name": "self",
+          "date": "2026-11-03",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 44,
+          "late": false
+        },
+        {
+          "ticker": "SYK",
+          "asset": "Stryker Corporation Common Stock",
+          "type_name": "partial sale",
+          "owner_name": "self",
+          "date": "2026-11-30",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 17,
+          "late": false
+        },
+        {
+          "ticker": "TLN",
+          "asset": "Talen Energy Corporation",
+          "type_name": "purchase",
+          "owner_name": "self",
+          "date": "2026-11-10",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 37,
+          "late": false
+        }
+      ]
+    },
+    {
+      "member": "Hon. Steve Cohen",
+      "district": "TN09",
+      "filed": "2026-12-17",
+      "doc_id": "20038013",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038013.pdf",
+      "trades": [
+        {
+          "ticker": null,
+          "asset": "US Tres Bill Int 0.000% mat 11/26/2027 dtd 11/27/2026",
+          "type_name": "purchase",
+          "owner_name": "self",
+          "date": "2026-11-27",
+          "amount": "$250,001 - $500,000",
+          "days_to_disclose": 20,
+          "late": false
+        }
+      ]
+    },
     {
       "member": "Hon. Scott H. Peters",
       "district": "CA50",
@@ -1255,48 +1353,7 @@
       "filed": "2026-12-10",
       "doc_id": "20038015",
       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038015.pdf",
-      "trades": [
-        {
-          "ticker": "T",
-          "asset": "AT&T Inc.",
-          "type_name": "sale",
-          "owner_name": "self",
-          "date": "2026-12-09",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 1,
-          "late": false
-        },
-        {
-          "ticker": "T",
-          "asset": "AT&T Inc.",
-          "type_name": "sale",
-          "owner_name": "self",
-          "date": "2026-12-09",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 1,
-          "late": false
-        },
-        {
-          "ticker": "JPM",
-          "asset": "JP Morgan Chase & Co. Common Stock",
-          "type_name": "purchase",
-          "owner_name": "self",
-          "date": "2026-12-09",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 1,
-          "late": false
-        },
-        {
-          "ticker": "JPM",
-          "asset": "JP Morgan Chase & Co. Common Stock",
-          "type_name": "purchase",
-          "owner_name": "self",
-          "date": "2026-12-09",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 1,
-          "late": false
-        }
-      ]
+      "trades": []
     },
     {
       "member": "Hon. Jake Auchincloss",
@@ -1504,22 +1561,6 @@
       "filed": "2026-11-24",
       "doc_id": "20036848",
       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036848.pdf",
-      "trades": []
-    },
-    {
-      "member": "Hon. Diana Harshbarger",
-      "district": "TN01",
-      "filed": "2026-11-23",
-      "doc_id": "9116430",
-      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116430.pdf",
-      "trades": []
-    },
-    {
-      "member": "Hon. Diana Harshbarger",
-      "district": "TN01",
-      "filed": "2026-11-23",
-      "doc_id": "9116429",
-      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116429.pdf",
       "trades": []
     }
   ],
