@@ -1,6 +1,304 @@
 {
-  "generated_at": "2026-12-21T19:41:48Z",
+  "generated_at": "2026-12-22T01:58:56Z",
   "filings": [
+    {
+      "member": "Hon. Dan Newhouse",
+      "district": "WA04",
+      "filed": "2026-12-18",
+      "doc_id": "20038037",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf",
+      "trades": [
+        {
+          "ticker": "ACN",
+          "asset": "Accenture plc Class A Ordinary Shares",
+          "type_name": "partial sale",
+          "owner_name": "spouse",
+          "date": "2026-12-11",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 7,
+          "late": false
+        },
+        {
+          "ticker": "AEIS",
+          "asset": "Advanced Energy Industries, Inc. - Common Stock",
+          "type_name": "purchase",
+          "owner_name": "spouse",
+          "date": "2026-12-11",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 7,
+          "late": false
+        },
+        {
+          "ticker": "AMD",
+          "asset": "Advanced Micro Devices, Inc.",
+          "type_name": "purchase",
+          "owner_name": "spouse",
+          "date": "2026-12-11",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 7,
+          "late": false
+        },
+        {
+          "ticker": "ALB",
+          "asset": "Albemarle Corporation Common Stock",
+          "type_name": "purchase",
+          "owner_name": "spouse",
+          "date": "2026-12-11",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 7,
+          "late": false
+        },
+        {
+          "ticker": "AEE",
+          "asset": "Ameren Corporation Common Stock",
+          "type_name": "purchase",
+          "owner_name": "spouse",
+          "date": "2026-12-11",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 7,
+          "late": false
+        },
+        {
+          "ticker": "AXP",
+          "asset": "American Express Company Common Stock",
+          "type_name": "purchase",
+          "owner_name": "spouse",
+          "date": "2026-12-11",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 7,
+          "late": false
+        },
+        {
+          "ticker": "AAPL",
+          "asset": "Apple Inc. - Common Stock",
+          "type_name": "partial sale",
+          "owner_name": "spouse",
+          "date": "2026-12-11",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 7,
+          "late": false
+        },
+        {
+          "ticker": "AMAT",
+          "asset": "Applied Materials, Inc. - Common Stock",
+          "type_name": "purchase",
+          "owner_name": "spouse",
+          "date": "2026-12-11",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 7,
+          "late": false
+        },
+        {
+          "ticker": "ADSK",
+          "asset": "Autodesk, Inc. - Common Stock",
+          "type_name": "purchase",
+          "owner_name": "spouse",
+          "date": "2026-12-11",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 7,
+          "late": false
+        },
+        {
+          "ticker": "BKR",
+          "asset": "Baker Hughes Company - Common Stock",
+          "type_name": "purchase",
+          "owner_name": "spouse",
+          "date": "2026-12-11",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 7,
+          "late": false
+        },
+        {
+          "ticker": "BKNG",
+          "asset": "Booking Holdings Inc. - Common Stock",
+          "type_name": "purchase",
+          "owner_name": "spouse",
+          "date": "2026-12-11",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 7,
+          "late": false
+        },
+        {
+          "ticker": "AVGO",
+          "asset": "Broadcom Inc. - Common Stock",
+          "type_name": "purchase",
+          "owner_name": "spouse",
+          "date": "2026-12-11",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 7,
+          "late": false
+        },
+        {
+          "ticker": "CAT",
+          "asset": "Caterpillar, Inc. Common Stock",
+          "type_name": "purchase",
+          "owner_name": "spouse",
+          "date": "2026-12-11",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 7,
+          "late": false
+        },
+        {
+          "ticker": "CEG",
+          "asset": "Constellation Energy Corporation - Common Stock When-Issued",
+          "type_name": "purchase",
+          "owner_name": "spouse",
+          "date": "2026-12-11",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 7,
+          "late": false
+        },
+        {
+          "ticker": "DHR",
+          "asset": "Danaher Corporation Common Stock",
+          "type_name": "sale",
+          "owner_name": "spouse",
+          "date": "2026-12-11",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 7,
+          "late": false
+        },
+        {
+          "ticker": "DECK",
+          "asset": "Deckers Outdoor Corporation",
+          "type_name": "purchase",
+          "owner_name": "spouse",
+          "date": "2026-12-11",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 7,
+          "late": false
+        },
+        {
+          "ticker": "DELL",
+          "asset": "Dell Technologies Inc. Class C Common Stock",
+          "type_name": "purchase",
+          "owner_name": "spouse",
+          "date": "2026-12-11",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 7,
+          "late": false
+        },
+        {
+          "ticker": "ETN",
+          "asset": "Eaton Corporation, PLC Ordinary Shares",
+          "type_name": "purchase",
+          "owner_name": "spouse",
+          "date": "2026-12-11",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 7,
+          "late": false
+        },
+        {
+          "ticker": "EVRG",
+          "asset": "Evergy, Inc.",
+          "type_name": "sale",
+          "owner_name": "spouse",
+          "date": "2026-12-11",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 7,
+          "late": false
+        },
+        {
+          "ticker": "GEV",
+          "asset": "GE Vernova Inc. Common Stock",
+          "type_name": "purchase",
+          "owner_name": "spouse",
+          "date": "2026-12-11",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 7,
+          "late": false
+        },
+        {
+          "ticker": "MPC",
+          "asset": "Marathon Petroleum Corporation Common Stock",
+          "type_name": "partial sale",
+          "owner_name": "spouse",
+          "date": "2026-12-11",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 7,
+          "late": false
+        },
+        {
+          "ticker": "NKE",
+          "asset": "Nike, Inc. Common Stock",
+          "type_name": "sale",
+          "owner_name": "spouse",
+          "date": "2026-12-11",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 7,
+          "late": false
+        },
+        {
+          "ticker": "NVDA",
+          "asset": "NVIDIA Corporation - Common Stock",
+          "type_name": "purchase",
+          "owner_name": "spouse",
+          "date": "2026-12-11",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 7,
+          "late": false
+        },
+        {
+          "ticker": "PANW",
+          "asset": "Palo Alto Networks, Inc.",
+          "type_name": "partial sale",
+          "owner_name": "spouse",
+          "date": "2026-12-11",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 7,
+          "late": false
+        },
+        {
+          "ticker": "QCOM",
+          "asset": "QUALCOMM Incorporated - Common Stock",
+          "type_name": "purchase",
+          "owner_name": "spouse",
+          "date": "2026-12-11",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 7,
+          "late": false
+        },
+        {
+          "ticker": "VRT",
+          "asset": "Vertiv Holdings, LLC Class A Common Stock",
+          "type_name": "purchase",
+          "owner_name": "spouse",
+          "date": "2026-12-11",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 7,
+          "late": false
+        },
+        {
+          "ticker": "VMRK",
+          "asset": "Vivmark Residential Common Shares of Beneficial Interest",
+          "type_name": "sale",
+          "owner_name": "spouse",
+          "date": "2026-12-11",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 7,
+          "late": false
+        }
+      ]
+    },
+    {
+      "member": "Hon. John James",
+      "district": "MI10",
+      "filed": "2026-12-18",
+      "doc_id": "20036884",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036884.pdf",
+      "trades": [
+        {
+          "ticker": "ANT",
+          "asset": "Anthropic, PBC - Class A Common Stock",
+          "type_name": "purchase",
+          "owner_name": "spouse",
+          "date": "2026-11-19",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 29,
+          "late": false
+        }
+      ]
+    },
     {
       "member": "Hon. Thomas H. Kean Jr",
       "district": "NJ07",
@@ -98,6 +396,14 @@
           "late": false
         }
       ]
+    },
+    {
+      "member": "Hon. David Kustoff",
+      "district": "TN08",
+      "filed": "2026-12-16",
+      "doc_id": "9116452",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116452.pdf",
+      "trades": []
     },
     {
       "member": "Hon. Scott H. Peters",
@@ -1174,23 +1480,44 @@
       ]
     },
     {
+      "member": "Hon. Nicole Malliotakis",
+      "district": "NY11",
+      "filed": "2026-12-14",
+      "doc_id": "9116449",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116449.pdf",
+      "trades": []
+    },
+    {
+      "member": "Hon. Diana Harshbarger",
+      "district": "TN01",
+      "filed": "2026-12-14",
+      "doc_id": "9116448",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116448.pdf",
+      "trades": []
+    },
+    {
+      "member": "Hon. Diana Harshbarger",
+      "district": "TN01",
+      "filed": "2026-12-14",
+      "doc_id": "9116447",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116447.pdf",
+      "trades": []
+    },
+    {
+      "member": "Hon. Diana Harshbarger",
+      "district": "TN01",
+      "filed": "2026-12-14",
+      "doc_id": "9116446",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116446.pdf",
+      "trades": []
+    },
+    {
       "member": "Hon. Rudy C. Yakym III",
       "district": "IN02",
       "filed": "2026-12-14",
       "doc_id": "20038041",
       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038041.pdf",
-      "trades": [
-        {
-          "ticker": null,
-          "asset": "Treasury Bill (17-Week, Matures 3/30/2027)",
-          "type_name": "purchase",
-          "owner_name": "self",
-          "date": "2026-12-14",
-          "amount": "$15,001 - $50,000",
-          "days_to_disclose": 0,
-          "late": false
-        }
-      ]
+      "trades": []
     },
     {
       "member": "Hon. Suzan K. DelBene",
@@ -1198,38 +1525,7 @@
       "filed": "2026-12-14",
       "doc_id": "20037982",
       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037982.pdf",
-      "trades": [
-        {
-          "ticker": null,
-          "asset": "Black Belt Energy Gas Dist Ala Gas 05.00% 10/01/2032 Proj Rev BDS Ser. 2026 M-1",
-          "type_name": "purchase",
-          "owner_name": "joint",
-          "date": "2026-11-20",
-          "amount": "$15,001 - $50,000",
-          "days_to_disclose": 24,
-          "late": false
-        },
-        {
-          "ticker": null,
-          "asset": "Charlotte NC WTR & SWR Sys Rev BDS Ser. 05.00% Due 07/01/2038",
-          "type_name": "purchase",
-          "owner_name": "joint",
-          "date": "2026-11-16",
-          "amount": "$250,001 - $500,000",
-          "days_to_disclose": 28,
-          "late": false
-        },
-        {
-          "ticker": null,
-          "asset": "Tarrant CNTY Tex Cultural Ed Facs Fin 5.00% Due Nov 15, 2051",
-          "type_name": "sale",
-          "owner_name": "joint",
-          "date": "2026-11-16",
-          "amount": "$250,001 - $500,000",
-          "days_to_disclose": 28,
-          "late": false
-        }
-      ]
+      "trades": []
     },
     {
       "member": "Hon. Jonathan Jackson",
@@ -1237,88 +1533,7 @@
       "filed": "2026-12-14",
       "doc_id": "20037936",
       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf",
-      "trades": [
-        {
-          "ticker": "C",
-          "asset": "Citigroup, Inc. Common Stock",
-          "type_name": "sale",
-          "owner_name": "spouse",
-          "date": "2026-11-30",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 14,
-          "late": false
-        },
-        {
-          "ticker": "DDOG",
-          "asset": "Datadog, Inc. - Class A Common Stock",
-          "type_name": "sale",
-          "owner_name": "joint",
-          "date": "2026-11-17",
-          "amount": "$15,001 - $50,000",
-          "days_to_disclose": 27,
-          "late": false
-        },
-        {
-          "ticker": "ELF",
-          "asset": "e.l.f. Beauty, Inc. Common Stock",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-11-30",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 14,
-          "late": false
-        },
-        {
-          "ticker": "GH",
-          "asset": "Guardant Health, Inc. - Common Stock",
-          "type_name": "sale",
-          "owner_name": "joint",
-          "date": "2026-11-17",
-          "amount": "$15,001 - $50,000",
-          "days_to_disclose": 27,
-          "late": false
-        },
-        {
-          "ticker": "NVDA",
-          "asset": "NVIDIA Corporation - Common Stock",
-          "type_name": "partial sale",
-          "owner_name": "joint",
-          "date": "2026-11-02",
-          "amount": "$15,001 - $50,000",
-          "days_to_disclose": 42,
-          "late": false
-        },
-        {
-          "ticker": "PANW",
-          "asset": "Palo Alto Networks, Inc.",
-          "type_name": "purchase",
-          "owner_name": "joint",
-          "date": "2026-11-17",
-          "amount": "$50,001 - $100,000",
-          "days_to_disclose": 27,
-          "late": false
-        },
-        {
-          "ticker": "PANW",
-          "asset": "Palo Alto Networks, Inc.",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-11-19",
-          "amount": "$15,001 - $50,000",
-          "days_to_disclose": 25,
-          "late": false
-        },
-        {
-          "ticker": "WMB",
-          "asset": "Williams Companies, Inc.",
-          "type_name": "sale",
-          "owner_name": "spouse",
-          "date": "2026-11-30",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 14,
-          "late": false
-        }
-      ]
+      "trades": []
     },
     {
       "member": "Hon. Nancy Pelosi",
@@ -1326,18 +1541,7 @@
       "filed": "2026-12-11",
       "doc_id": "20037991",
       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037991.pdf",
-      "trades": [
-        {
-          "ticker": null,
-          "asset": "1635 Chestnut Street",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-11-16",
-          "amount": "$1,000,001 - $5,000,000",
-          "days_to_disclose": 25,
-          "late": false
-        }
-      ]
+      "trades": []
     },
     {
       "member": "Hon. Rohit Khanna",
@@ -1505,62 +1709,6 @@
       "filed": "2026-12-02",
       "doc_id": "20035601",
       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035601.pdf",
-      "trades": []
-    },
-    {
-      "member": "Hon. William R. Keating",
-      "district": "MA09",
-      "filed": "2026-12-01",
-      "doc_id": "20035340",
-      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf",
-      "trades": []
-    },
-    {
-      "member": "Hon. Sam T. Liccardo",
-      "district": "CA16",
-      "filed": "2026-11-30",
-      "doc_id": "9116426",
-      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116426.pdf",
-      "trades": []
-    },
-    {
-      "member": "Hon. David J. Taylor",
-      "district": "OH02",
-      "filed": "2026-11-29",
-      "doc_id": "20037919",
-      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037919.pdf",
-      "trades": []
-    },
-    {
-      "member": "Hon. Suzan K. DelBene",
-      "district": "WA01",
-      "filed": "2026-11-27",
-      "doc_id": "20036857",
-      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036857.pdf",
-      "trades": []
-    },
-    {
-      "member": "Hon. Robert For Onder",
-      "district": "MO03",
-      "filed": "2026-11-24",
-      "doc_id": "20036908",
-      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036908.pdf",
-      "trades": []
-    },
-    {
-      "member": "Hon. Kevin Hern",
-      "district": "OK01",
-      "filed": "2026-11-24",
-      "doc_id": "20036875",
-      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036875.pdf",
-      "trades": []
-    },
-    {
-      "member": "Hon. Daniel Meuser",
-      "district": "PA09",
-      "filed": "2026-11-24",
-      "doc_id": "20036848",
-      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036848.pdf",
       "trades": []
     }
   ],
