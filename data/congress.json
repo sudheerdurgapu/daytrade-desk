@@ -1,6 +1,385 @@
 {
-  "generated_at": "2026-12-22T16:30:40Z",
+  "generated_at": "2026-12-22T21:50:14Z",
   "filings": [
+    {
+      "member": "Hon. Jared Moskowitz",
+      "district": "FL23",
+      "filed": "2026-12-21",
+      "doc_id": "20037985",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf",
+      "trades": [
+        {
+          "ticker": "GOOG",
+          "asset": "Alphabet Inc. - Class C Capital Stock",
+          "type_name": "purchase",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 45,
+          "late": false
+        },
+        {
+          "ticker": "AMZN",
+          "asset": "Amazon.com, Inc. - Common Stock",
+          "type_name": "partial sale",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$100,001 - $250,000",
+          "days_to_disclose": 45,
+          "late": false
+        },
+        {
+          "ticker": "AMZN",
+          "asset": "Amazon.com, Inc. - Common Stock",
+          "type_name": "partial sale",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 45,
+          "late": false
+        },
+        {
+          "ticker": "AXP",
+          "asset": "American Express Company Common Stock",
+          "type_name": "purchase",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 45,
+          "late": false
+        },
+        {
+          "ticker": "ANT",
+          "asset": "Anthropic, PBC - Class A Common Stock",
+          "type_name": "purchase",
+          "owner_name": "dependent child",
+          "date": "2026-11-27",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 24,
+          "late": false
+        },
+        {
+          "ticker": "ANT",
+          "asset": "Anthropic, PBC - Class A Common Stock",
+          "type_name": "purchase",
+          "owner_name": "dependent child",
+          "date": "2026-11-27",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 24,
+          "late": false
+        },
+        {
+          "ticker": "ANT",
+          "asset": "Anthropic, PBC - Class A Common Stock",
+          "type_name": "purchase",
+          "owner_name": "self",
+          "date": "2026-11-25",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 26,
+          "late": false
+        },
+        {
+          "ticker": "AMAT",
+          "asset": "Applied Materials, Inc. - Common Stock",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 45,
+          "late": false
+        },
+        {
+          "ticker": "AMAT",
+          "asset": "Applied Materials, Inc. - Common Stock",
+          "type_name": "sale",
+          "owner_name": "dependent child",
+          "date": "2026-11-20",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 31,
+          "late": false
+        },
+        {
+          "ticker": "BRK.B",
+          "asset": "Berkshire Hathaway Inc. New Common Stock",
+          "type_name": "purchase",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 45,
+          "late": false
+        },
+        {
+          "ticker": "AVGO",
+          "asset": "Broadcom Inc. - Common Stock",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$15,001 - $50,000",
+          "days_to_disclose": 45,
+          "late": false
+        },
+        {
+          "ticker": "CASY",
+          "asset": "Caseys General Stores, Inc. - Common Stock",
+          "type_name": "purchase",
+          "owner_name": "dependent child",
+          "date": "2026-11-20",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 31,
+          "late": false
+        },
+        {
+          "ticker": "CASY",
+          "asset": "Caseys General Stores, Inc. - Common Stock",
+          "type_name": "purchase",
+          "owner_name": "self",
+          "date": "2026-11-25",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 26,
+          "late": false
+        },
+        {
+          "ticker": "CASY",
+          "asset": "Caseys General Stores, Inc. - Common Stock",
+          "type_name": "purchase",
+          "owner_name": "dependent child",
+          "date": "2026-11-27",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 24,
+          "late": false
+        },
+        {
+          "ticker": "CTAS",
+          "asset": "Cintas Corporation - Common Stock",
+          "type_name": "purchase",
+          "owner_name": "self",
+          "date": "2026-11-25",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 26,
+          "late": false
+        },
+        {
+          "ticker": "KO",
+          "asset": "Coca-Cola Company",
+          "type_name": "purchase",
+          "owner_name": "dependent child",
+          "date": "2026-11-20",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 31,
+          "late": false
+        },
+        {
+          "ticker": "KO",
+          "asset": "Coca-Cola Company",
+          "type_name": "purchase",
+          "owner_name": "dependent child",
+          "date": "2026-11-27",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 24,
+          "late": false
+        },
+        {
+          "ticker": "HCA",
+          "asset": "HCA Healthcare, Inc. Common Stock",
+          "type_name": "purchase",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 45,
+          "late": false
+        },
+        {
+          "ticker": "HONA",
+          "asset": "Honeywell Aerospace Inc. - Common Stock",
+          "type_name": "partial sale",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 45,
+          "late": false
+        },
+        {
+          "ticker": "HONA",
+          "asset": "Honeywell Aerospace Inc. - Common Stock",
+          "type_name": "partial sale",
+          "owner_name": "dependent child",
+          "date": "2026-11-20",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 31,
+          "late": false
+        },
+        {
+          "ticker": "HONA",
+          "asset": "Honeywell Aerospace Inc. - Common Stock",
+          "type_name": "partial sale",
+          "owner_name": "dependent child",
+          "date": "2026-11-20",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 31,
+          "late": false
+        },
+        {
+          "ticker": "LUMN",
+          "asset": "Lumen Technologies, Inc. - Common Stock",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 45,
+          "late": false
+        },
+        {
+          "ticker": "MNST",
+          "asset": "Monster Beverage Corporation - Common Stock",
+          "type_name": "purchase",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 45,
+          "late": false
+        },
+        {
+          "ticker": "PANW",
+          "asset": "Palo Alto Networks, Inc.",
+          "type_name": "purchase",
+          "owner_name": "dependent child",
+          "date": "2026-11-27",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 24,
+          "late": false
+        },
+        {
+          "ticker": "PANW",
+          "asset": "Palo Alto Networks, Inc.",
+          "type_name": "purchase",
+          "owner_name": "dependent child",
+          "date": "2026-11-27",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 24,
+          "late": false
+        },
+        {
+          "ticker": "CRM",
+          "asset": "Salesforce, Inc. Common Stock",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 45,
+          "late": false
+        },
+        {
+          "ticker": "SEIC",
+          "asset": "SEI Investments Company - Common Stock",
+          "type_name": "purchase",
+          "owner_name": "dependent child",
+          "date": "2026-11-27",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 24,
+          "late": false
+        },
+        {
+          "ticker": "SEIC",
+          "asset": "SEI Investments Company - Common Stock",
+          "type_name": "purchase",
+          "owner_name": "dependent child",
+          "date": "2026-11-20",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 31,
+          "late": false
+        },
+        {
+          "ticker": "SEIC",
+          "asset": "SEI Investments Company - Common Stock",
+          "type_name": "purchase",
+          "owner_name": "self",
+          "date": "2026-11-25",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 26,
+          "late": false
+        },
+        {
+          "ticker": "SPCX",
+          "asset": "Space Exploration Technologies Corp. - Class A Common Stock",
+          "type_name": "purchase",
+          "owner_name": "self",
+          "date": "2026-11-25",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 26,
+          "late": false
+        },
+        {
+          "ticker": "SPCX",
+          "asset": "Space Exploration Technologies Corp. - Class A Common Stock",
+          "type_name": "purchase",
+          "owner_name": "dependent child",
+          "date": "2026-11-25",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 26,
+          "late": false
+        },
+        {
+          "ticker": "SPCX",
+          "asset": "Space Exploration Technologies Corp. - Class A Common Stock",
+          "type_name": "purchase",
+          "owner_name": "dependent child",
+          "date": "2026-11-27",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 24,
+          "late": false
+        },
+        {
+          "ticker": "TRV",
+          "asset": "The Travelers Companies, Inc. Common Stock",
+          "type_name": "purchase",
+          "owner_name": "dependent child",
+          "date": "2026-11-27",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 24,
+          "late": false
+        },
+        {
+          "ticker": "TRV",
+          "asset": "The Travelers Companies, Inc. Common Stock",
+          "type_name": "purchase",
+          "owner_name": "self",
+          "date": "2026-11-25",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 26,
+          "late": false
+        },
+        {
+          "ticker": "TRV",
+          "asset": "The Travelers Companies, Inc. Common Stock",
+          "type_name": "purchase",
+          "owner_name": "dependent child",
+          "date": "2026-11-20",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 31,
+          "late": false
+        },
+        {
+          "ticker": "TRV",
+          "asset": "The Travelers Companies, Inc. Common Stock",
+          "type_name": "purchase",
+          "owner_name": "dependent child",
+          "date": "2026-11-20",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 31,
+          "late": false
+        },
+        {
+          "ticker": "UNH",
+          "asset": "UnitedHealth Group Incorporated Common Stock",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-11-06",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 45,
+          "late": false
+        }
+      ]
+    },
     {
       "member": "Hon. Dan Newhouse",
       "district": "WA04",
@@ -1701,14 +2080,6 @@
       "filed": "2026-12-03",
       "doc_id": "20036879",
       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036879.pdf",
-      "trades": []
-    },
-    {
-      "member": "Hon. Debbie Dingell",
-      "district": "MI06",
-      "filed": "2026-12-02",
-      "doc_id": "20035601",
-      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035601.pdf",
       "trades": []
     }
   ],
