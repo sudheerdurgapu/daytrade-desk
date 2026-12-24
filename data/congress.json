@@ -1,6 +1,25 @@
 {
-  "generated_at": "2026-12-24T15:51:04Z",
+  "generated_at": "2026-12-24T21:04:26Z",
   "filings": [
+    {
+      "member": "Hon. Dwight Evans",
+      "district": "PA03",
+      "filed": "2026-12-23",
+      "doc_id": "20038106",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038106.pdf",
+      "trades": [
+        {
+          "ticker": "NVDA",
+          "asset": "NVIDIA Corporation - Common Stock",
+          "type_name": "sale",
+          "owner_name": "self",
+          "date": "2026-12-11",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 12,
+          "late": false
+        }
+      ]
+    },
     {
       "member": "Hon. Kevin Hern",
       "district": "OK01",
@@ -31535,38 +31554,7 @@
       "filed": "2026-12-16",
       "doc_id": "20021826",
       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20021826.pdf",
-      "trades": [
-        {
-          "ticker": "GOOGL",
-          "asset": "Alphabet Inc. - Class A Common Stock",
-          "type_name": "purchase",
-          "owner_name": "dependent child",
-          "date": "2026-11-20",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 26,
-          "late": false
-        },
-        {
-          "ticker": "GOOGL",
-          "asset": "Alphabet Inc. - Class A Common Stock",
-          "type_name": "purchase",
-          "owner_name": "joint",
-          "date": "2026-11-20",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 26,
-          "late": false
-        },
-        {
-          "ticker": "LHX",
-          "asset": "L3Harris Technologies, Inc. Common Stock",
-          "type_name": "sale",
-          "owner_name": "spouse",
-          "date": "2026-11-16",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 30,
-          "late": false
-        }
-      ]
+      "trades": []
     },
     {
       "member": "Hon. William R. Timmons IV",
@@ -31782,14 +31770,6 @@
       "filed": "2026-12-03",
       "doc_id": "20037958",
       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037958.pdf",
-      "trades": []
-    },
-    {
-      "member": "Hon. Thomas Suozzi",
-      "district": "NY03",
-      "filed": "2026-12-03",
-      "doc_id": "20037956",
-      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037956.pdf",
       "trades": []
     }
   ],
