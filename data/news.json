@@ -1,12 +1,670 @@
 {
-  "generated_at": "2026-12-26T19:34:59Z",
+  "generated_at": "2026-12-26T23:25:30Z",
   "items": [
+    {
+      "title": "What Investors Got Wrong About Gold Royalty (GROY) Before The Drop - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcVAtVUxTNHlnVVk0d2NDWXV4MHNvZmpJQjEwUjc2azBId1gwdzBBbC13d245a2xKNkplOXI1eW1NbnBpYkVmYkV0by1sLWdZbjk2TkM2MWJjN1dWUG1WVTNuX01nUXoyU1pGTnljSE5ZT2lQbUllcUlNUzlBOF9NSUVaSWttUUZuTC1ETGpaT0ZHY1RQdjEyclhKT3E1Zw?oc=5",
+      "source": "Yahoo Finance",
+      "time": 1798326461,
+      "asset": "GOLD",
+      "tags": []
+    },
+    {
+      "title": "From $10K to $1.33 Million: The Wildest Bitcoin Price Predictions of 2026 - Bitcoin News",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQS01MDZSa3JlNGI4dmFWdmFFQm1zaGJxSU84TnNYYm9IUE9SRDF3R0lrQ1gtYU56Vno2Z2w1SDdNY0F3Y3RmUW1zZldTQkVxeHhWMTJxN1k2NHJwTHRiTFdjb3JCQmxZR054VXUyaEhTeFIzZ0hlazlNQnhQcnZ3QVNXRE9JOHVpZHN0UjE3b2E5R1kzaW1WRU9jSTZjSzZmYUVNcjVaYw?oc=5",
+      "source": "Bitcoin News",
+      "time": 1798326386,
+      "asset": "BTC",
+      "tags": []
+    },
+    {
+      "title": "Ripple processing $1 trillion in annual payment... - Pluang",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdDh3SEFiV1Zwci1GTkxQdzBvb2xvY3AyR2dyaEx6MERGRVJKOTk3QlBHdjhzQ21lYkRHX2tVY2xnZEZtZy1NMl9pTGZDRjdxZXZEUWpkQlE2Qm50S3Zab2dfbU9kUGFmODctc1hKdHh2ZjVEMVRNOHJLNFhJVUN4T2RUX3NBNkNBM1h5RHZB?oc=5",
+      "source": "Pluang",
+      "time": 1798326218,
+      "asset": "XRP",
+      "tags": []
+    },
+    {
+      "title": "China Drafts Rules to Extend Crypto Mining Ban Across Rig and Pool Supply Chain - PrimeXBT",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX2lOS1YwTWp5VmFDVzJLMTBsSUNUdy1fR1VycUcxQjJWQnhtQUk2TGRCdDhNMlNqeFNLckxES3U1U2FqZnc5U1JDaTA1WDBfYUlLbDBaVDFXc2lmY3V3cUhqU19IYXZLd2FWNEQ5a1BMODVmZHVJdTVaYlhxNnV1TjlZc3JISWxnTXVfSGMxRFNRN3BLMWNRNFhqbFp1d1Ewb2I2bEkweGxIZw?oc=5",
+      "source": "PrimeXBT",
+      "time": 1798326111,
+      "asset": "BTC",
+      "tags": [
+        "regulation"
+      ]
+    },
+    {
+      "title": "Bitcoin missed a $50,000 close by $93 and buyers thinned out the next day - Startup Fortune",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdVZwa1hIb2FGTGtLMGFWaDB4dFJSaEFDa1h6cVFPS0w0VENHdFJHakFtVFNVTW0zY2FRQVhXM3I2R0J1UEluTjRRSDRQUkNkY2tlUTc3LXV5WG5CRlBJZ0N6bERReVlvY1hud1lOY2ZTZ2Y2OVl4VWwzcXB2T1ExQTFoVWJLWmpyWUdqNEtZXy1VdVNTSEJ0b01pQ1NoM1E?oc=5",
+      "source": "Startup Fortune",
+      "time": 1798325795,
+      "asset": "BTC",
+      "tags": []
+    },
+    {
+      "title": "How Much XRP Would Banks Actually Need to Hold? - CryptoRank",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNel82dmllR21ndnJjenN4NHVtMVhCbERJeU1KVDhLNkl3NW1kZFlrM1RaV2pZX0R6TGFnUEkzYnhaR3BMYlRrQUl6QVdqVHFlQ1FPV3FkR3lieE1WY2RPZGFEM1c5U0dEMEpETmV5eHUxU1lINkFyT2NCUEJMQ0hELWwxTTNVWUk1dFcwUw?oc=5",
+      "source": "CryptoRank",
+      "time": 1798325688,
+      "asset": "BTC",
+      "tags": []
+    },
+    {
+      "title": "Meet the Unstoppable Vanguard ETF With 56.9% of Its Portfolio Parked in the \"Magnificent Seven\" Stocks - The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNTGlZaE9kUE1tTXIyVXllbkMzYzROOXdrQ2VYYjRjT0toTWhTa3VNSjhxeGw4VVByb3ROZXBYTU8wTGthU0hzZWFIbmFBd1hpYi1uMF9XTllCUDFnejBfb3QxS3A2dHQ2bTlMcFM3Ums5Vi16R3ZBQlBOSHBZckFFZTVfLTFJX0FhT1FLZFNQUDdmMEZyNF8zTDVoOXNjcXdNUEJGcEFReUMwSUZoUVhmWG1zWkdSVWhDWDdHU2hzR2Rqd3RsRGpHNDQ1RnF4RHVnOWtVcnB4d0EzRDVqZzczQ0Nid28tM1F6VjQyR2RwdkJjZ2ZkblV0dkw0blp2dEZ5ejFyQ1kwNXg4OEw5bS1CSEZIdmY?oc=5",
+      "source": "The Globe and Mail",
+      "time": 1798325127,
+      "asset": "GOOGL",
+      "tags": [
+        "etf"
+      ]
+    },
+    {
+      "title": "What Would Happen to XRP If Ripple Processed $1 Trillion in Payments? - Coinpaper",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVTJCdmd0RVp3UlFPSVN4NHI5TFBpYWRGU2lQTnRWYUpGV1FndkVXUWNDT3dtSTVLQmZUV1VEZE9WR3FITmg0N0RPX0QwNzJKVlVRUFJiaHk4azdubmNIVW84S2x6R285clRLZll0N20zV3dWODZOdElyLWxDM281QnFBaWpZN1UzaFpkaHhwTER6bWZuVnN1REJMYw?oc=5",
+      "source": "Coinpaper",
+      "time": 1798325049,
+      "asset": "XRP",
+      "tags": []
+    },
+    {
+      "title": "Nvidia Lost a Notch on Its Credit Rating and Faces New China Limits. Why NVDA Stock Investors Shouldn\u2019t Ignore Either - Barchart.com",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOSktla0F3SEp1bU95ZEdPdGNpOENsVUFOQkhwYzVBcG9LbVJkU2wtRGg2a0lhOEJwV05qU2txUDExZkJnN0JvbDg2NndWbWd6c09RUXFCaGxpRGRjZ2tmVU1Zc1VwRV9mSG1oU1p2dXFSOG12SWFvR0pxOU16dzZXaEd3VjJkV2hHZlRiUTRBcWZfRnVLdmdHUkxJckRBLURjQ3N3anVobl9RemNuYlZsVnhkcExEREJyX1BEOGxzNGV0czFIaEtTbGxvT0V0SlByX2dzb1NoQ1VzbEJHekVKXzR3UXRQU1k3bzQ1RUVEM0o?oc=5",
+      "source": "Barchart.com",
+      "time": 1798324835,
+      "asset": "NVDA",
+      "tags": []
+    },
+    {
+      "title": "Mark Cuban\u2019s old baseball card rule meets Amazon stock investors - TheStreet",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaTRFV3dKT3hIOWJpdWNtR1MxVUdjTnRMT19HOUZKWVZIWmJjUzdLMXNNRTdYT2c1RGRTLUNVUmZFVTBsS05mYmhXUGZVSWpYVnZ1dHVLalVsc3didlpqeE1obkpVSEZHSGthNms4Qk5UUGNkcWQ3SFhLSXVzMkpRWE1WUmY2OFpNWDVzQVFENVNrRVdheWhERU16Rjd3aDViNU5ZeFFFTDBzQQ?oc=5",
+      "source": "TheStreet",
+      "time": 1798324620,
+      "asset": "AMZN",
+      "tags": []
+    },
+    {
+      "title": "Nvidia vs. Apple: How Much Must NVDA Rise to Become the World's Largest Company Again? - Coinpaper",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObkxvX3ZHZzlmdUEtUUE3ZkNKeGlFaVJmT19FdUNoaW4xVDlKclF4UkczTDhFVU5xZlF6SDZVZXlFbE5HelVTNkNJdW9vNXhITV9sUjJQV29GQzRrYmREQXhJTGdpVGV2MVZCdTRwZ3NHc0g3akxOeUdrQW53cHh3MW1HVG9sVU5RXzFlazkyUkplaTZReFpLSC1xOEVMcnI2SkkyVUt4RFN0QWVsbEU5cA?oc=5",
+      "source": "Coinpaper",
+      "time": 1798324178,
+      "asset": "NVDA",
+      "tags": []
+    },
+    {
+      "title": "How Safe Is Ethereum Staking? Security Breach Affects 259,596 ETH - Coinpaper",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZVBZdHFGeEpneGR2OEN4UmZtNlN2Q1UtZnZqcDVqcWtmeTNaSUptcFhUMlBnVXpOeEpMcm52R05NaGF1ZlMtSl8yNGZKNVNGYzNhZzdFVm5QbU1HUmxjaV9aQV9icFNxX1hZQ1ZxSFdJQVNvUXBpWFdRSUdUOGpMbzZKNDA1Q0l5RzZic2dNcnVEOEM5eFlv?oc=5",
+      "source": "Coinpaper",
+      "time": 1798324148,
+      "asset": "ETH",
+      "tags": [
+        "hack"
+      ]
+    },
+    {
+      "title": "Bitcoin's Tax-Loss Sellers Haven't Shown Up - CryptoQuant",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPanZ6ekFpUlVTNnBUSGI4QXByMUJYWE9oVDVfZ0l3RDZtekd3Z2N6STktQ0djMElrbGVGQUx0clB3bzk5dlQwUGpiTk8xMXdYandCTXpyTDczVUsyUGppQ3NZZFhwd3hPT1Q1QVhNckJxWWxkZ2ljYnlabkFRcGxNRDRjSlA2X3BHVmpWMXEzTDZUWTN1U09DZldkQVVGRlZyTGNWSDB3YkZTZ29yZXc?oc=5",
+      "source": "CryptoQuant",
+      "time": 1798323880,
+      "asset": "BTC",
+      "tags": []
+    },
+    {
+      "title": "Crypto Market Today, Dec. 26: Crypto Markets Show Signs of Life as Bitcoin Holds Near $50,000 Heading Into 2027 - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObzVvX0luOUl3QlBZVnBzazhPUWVRMDUyRTN0anFLYzBnX1RjQzZaWVN2Q1RfM0pHWjBnQmtTZFBUU1Btci1aS2c2ZXFmejlvb0xadTYzcm05TXhqd3ZMc1ZpUzRkSy12NF9aQW5yRmpWSGM3UVh2TFNpUWhJR1NOTktIX2tmb0xiWHhNb295dzktMDF5YVE?oc=5",
+      "source": "Yahoo Finance",
+      "time": 1798323363,
+      "asset": "ETH",
+      "tags": []
+    },
+    {
+      "title": "Crypto Market Today, Dec. 26: Crypto Markets Show Signs of Life as Bitcoin Holds Near $50,000 Heading Into 2027 - Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMkoxNWx0bDBkNHU3R2dOY0hfWjF5YUV2MlJPODQ1NFJldlVUMTB2dk95UkF6TzZHVVNPZGtpOFpxUEUwaWFCQTd2X25JeWVOd29OTVRWMV9wNk5OOWlEZEhFX3VaT0pQaWtDQ1gzTXE1Vm5UTWZXX0JaSWxKcmx6d29wUEtqYnZQYTVEbHZoLVFHSEowWHpodm4tT0RBdDFjSE0yV0pLVy1DTkE3eGhCTzZaajM2eEptcTNYSDkxaw?oc=5",
+      "source": "Nasdaq",
+      "time": 1798323360,
+      "asset": "BTC",
+      "tags": []
+    },
+    {
+      "title": "Meet the Unstoppable Vanguard ETF With 56.9% of Its Portfolio Parked in the \"Magnificent Seven\" Stocks - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNa3dlcVFSV2tmbG54Ri1SbHVfNDA3MVh3NnY1YlY5enZMalg0dktPeWt6S21UVDZwU3pIUDgwd3U0amRoaXpDT2taNWhzdV9ibHAyWkFLWVc3dm1jMDFuQmJ5ZUNBNDBudmM1dzFxN1B6UXlteFcxZm9FV2xyTGc0YWFYNkE1WWdOWndZMnVVM2Fabl9FbVFUcFQyT00tZllwdDBBVlpUWGt3NjZhRlh2aUhtOVlSekt6Z2JoRE00V2NiUQ?oc=5",
+      "source": "The Motley Fool",
+      "time": 1798323302,
+      "asset": "MSFT",
+      "tags": [
+        "etf"
+      ]
+    },
+    {
+      "title": "Tesla Stock And 2 Power Plays For The Home Electricity Shift - Simply Wall St",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNejRZRHREOUpIcWozc2gwYkU1emZwREkzZDZwM0puVHZRT21oZ0FSeTU2cThaQXJ6UTNFZ1pFYWxjZzhEUXRZMFdCV0FpTzJqckNkUVVrX2ZqUHlwTHJ4TkE0VFlCdjBaSmdWMmJVUmQ4bmpTRlNmTDJ1LTJ4N05SekhjcklMNkIxX01yNVVPRTZfZEkzaWZLMGNFclpnOXlzeWd6cXNEa2hPQ3QzWmVfS0ltcFBMU0pZQVhhbGw5b3FnMzRialHSAcsBQVVfeXFMTjF6TE5CVmcxekFsa1FwUkRVN3l5OFBVSkRtZ3ItbnJqeFYwdUllNGhacU84NGwxMnpja1k0U2R0SUhGWmxXNFdWeUhOWDBKcGpBQ0dKajhwMml5dUMxMU1xb2RvUm1FQlVrVGFOTFQ3Snd5dWh4QWwwc01Bb3V3bmVlZWZ2SmozbHpNRlh",
+      "source": "Simply Wall St",
+      "time": 1798323050,
+      "asset": "TSLA",
+      "tags": []
+    },
+    {
+      "title": "Bitcoin was calmer than chip stocks on 46% of trading days this year, Coinbase says - Crypto Briefing",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9wS1k1QTRXLWxrcjVPeGM4aTNuTUlTWGJHY1hsVGpyYUMzZ2JhdUtwRHZURGVmd0xobW1UZVVLZmFwRF85X3h2U3FjOXZ1WFU2U1R5bjhxa1hPSm5hRXZZcF9Id3VqZG93X3J0eC1RTFhSN0VI?oc=5",
+      "source": "Crypto Briefing",
+      "time": 1798322918,
+      "asset": "BTC",
+      "tags": []
+    },
+    {
+      "title": "Adam Back urges Strategy to spend $3 billion on about 50,000 Bitcoin - Crypto Briefing",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBiTEw1RThIMlN5R2tyM09CeGR2REs2Nkwxa2dyQ2xLelRra0MzVXBUeVJXZDQ3WWFTUllsZzlRM0dzYko2akZTMERyZm9NSjVyS1dEcXFqUlo5dU5VOWZsRGVyaVBSbTNrVVpjY2hRU3NTUVNk?oc=5",
+      "source": "Crypto Briefing",
+      "time": 1798322856,
+      "asset": "BTC",
+      "tags": []
+    },
+    {
+      "title": "Prediction: What Could Investing $100 a Month in These 3 Cryptos Be Worth by the End of 2027? - 24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOa0dxcjhkcDFZZ3VHVUkzazNnZzlVelVpc1B1QXZ3STQ4cFJNY3FmYUU3RldVRGdOb3Y5ZUs4R0R4WkR5b0VuYl9CYVkxTTFjcFBtZWd3enJycHJjaXJfZzlWU2lMVER0UW1CUzdZOU5GQmM0SjZpaEVLaGFOdEYtSDNxRk1sVVBRdWw4eDh4TS1JSFdXMVNKWXA2QXlpWEtnQ3lpTmJmbFhtdUcyVFJiMndiOHRXeHJzRGs0c0F5YUdFUXp0UFExZmZjcUhnQ1RzaHN0Tk0zNlFqeE8tSTRqYVpSaw?oc=5",
+      "source": "24/7 Wall St.",
+      "time": 1798322820,
+      "asset": "BTC",
+      "tags": []
+    },
+    {
+      "title": "Tony G and Hellmuth Face Off Again: This Time, Nvidia Decides a $100,000 Bet - Spadepoker",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPR2FybEczVUlMd0NmTXNGNmZHdXZvNVhFODhzdU5WckVjdkpGVVNnMGJDSzM2QWpNZWE5cGttS2UxUGxMWlhvbG5sdTA3WVlBUGI0eVNPQjUyQTNSMGw4aXZ1dzllczBhR0RTY3pXUG42UnEtVDJVTTFJVVZERUdfb3Zjb2ItaXdtdDZhLWRXZHEwWEVlcWs2ZXV5TThzcEx5Tm5taWRlWVpuR21f?oc=5",
+      "source": "Spadepoker",
+      "time": 1798322789,
+      "asset": "NVDA",
+      "tags": []
+    },
+    {
+      "title": "BTC price range on Dec 26, 2026 at 6pm EST Crypto Prediction Market - Robinhood",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdUdtLTVtbXBudzdRbTZnRmtzTWhUcmg5MHA3NG9kcnVkcXNKZ0p6ZjhNTmFrSTNZTFNhaTBZX2NIc3pLMTJVZVNXQ0RYdHFLdWNGcHNJZGZnQ3Jlb29tUjNkaG1heVpmNzA2aUl6cGprYURoblhhd1dQeXJvcWNIc3B1dlR3QzN3cndQY0I0NDJtcXBKb0ZxWFlrSDhHcG9JU3MtdlVSZ3VrVU9STEpRWGZWSHlLQQ?oc=5",
+      "source": "Robinhood",
+      "time": 1798322599,
+      "asset": "BTC",
+      "tags": []
+    },
+    {
+      "title": "Gas prices fall across Saskatchewan as seasonal demand and oil markets shift - WestCentralOnline",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZHR0a1VPYmUzTlFaZFZEVHZmbDlsSTYwM2JNUXVsWGJDazhkMUJCU2IzVGw4OFNybmpfTG5NbkRkaGJUVU01S3I5eWJQWkVqbmxIX2Y5UEQzUjhpSzJjdnRPTHFFdWlBeGMwcWZNaUpWYkJ0MVI3WVV2OEJQSFl6bXRYZS1tTkNwNjN2dHJiMFlSNVp3WmZ2MS1FaEVtbXF1OXU4S05rQkFoQ1NsemxGeVFycnMzaXU1TVBF?oc=5",
+      "source": "WestCentralOnline",
+      "time": 1798322573,
+      "asset": "NATGAS",
+      "tags": []
+    },
+    {
+      "title": "Bitcoin hovers near $50,000 after brief holiday push above the mark - Crypto Briefing",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZN19xUVUzVVg1QXd1NkV4VlhxeDNIcldXc2djQVA0M21rejV3SXJwNkpUYmk5SU41YXpvOTBhZ2VOOG9pN08wV2xkdzBhbzhaV1Backk2UWlUWlU2N3Q3bVJvZTZ4cHNuQkZnQUg2MFhSd3YxOFpqdzFCQlc0UQ?oc=5",
+      "source": "Crypto Briefing",
+      "time": 1798322442,
+      "asset": "SOL",
+      "tags": []
+    },
+    {
+      "title": "$104M in Bitcoin Liberated From 761 Casascius Pieces in 2026 - Bitcoin News",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQnpic2JqS0dZc0tqcDBHb0NrVGlhNnV6eDRlcG94YzNfRFFrWVotNldJU29aY0NISGtKbU5McHczbV9rb200SDFEMThuamFBRUlJQkZDR01pVzBlb2stZHpuU0xodnZCRXBqbVAtUXV4SVRaNFlyWElkekdDeDA2NXVQYTRLTk14bnVJ?oc=5",
+      "source": "Bitcoin News",
+      "time": 1798322400,
+      "asset": "BTC",
+      "tags": []
+    },
+    {
+      "title": "Crypto Market Today, Dec. 26: Crypto Markets Show Signs of Life as Bitcoin Holds Near $50,000 Heading Into 2027 - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQbk5IN2NHQVVBeHBPYndzWVl5YWtHa2pVX1lXSmZWVXFHWkZEMWIxNmdhRk1Wd1pwa1BLVnJzQ2M2Q2FwQmFEYlI5eXVuMGpBeVpMblVOY0Nfb0NGZVVCZlpzbEZneGJ6ZFdoaE5tU3FwODM5c0RZcWxNVENmWk5xN1NmTnZBQ0w2Zk9ZQmxxRHkwVnAzekt1VVI3LUE2TEw2WEpWS2JSSjhPS1d0TVhMckpOb1dqSXdSV2hsSS1oWGJ0cFlpYk5MV0RTbjdYTWxfMlhEYnU0aGo1YldDYzZfUW8wWEQxTzc5NEplOFBiMHhSR3VTVG04UjlrSXljMEl6?oc=5",
+      "source": "The Motley Fool",
+      "time": 1798322163,
+      "asset": "BTC",
+      "tags": []
+    },
+    {
+      "title": "AMD Spent $2.1B on Staff Stock Taxes, $221M on Buybacks - FourWeekMBA",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBPZTN5VmFodU5BdmFHQnRTY3pQd0RORVVobGhlUnUtR1dwQlJvbW5fcnpSVENYSFpVUmMtWTJtd2k1cVNtU2pfVnEyRjR5bURST1pOOHlqRjl2VXI2cFVtbE42OWJoZXVOOENRcnpBR0Y0dw?oc=5",
+      "source": "FourWeekMBA",
+      "time": 1798322023,
+      "asset": "AMD",
+      "tags": []
+    },
+    {
+      "title": "Gold Rate Today in Agartala (27 Dec 2026) - Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ITWNQTGMxYjh2TEpJU3ltOUpfMnZlQXRlNGxsbE1QanlmUnhYa1lwZXNKR3prd3FUcEhET0EzM3BtVEVCTHAyTmxIMno3U2tma0xFNTZhNXFFU3N1MmthVDFlaFlIeHRLZTAxeDFKVFBlQQ?oc=5",
+      "source": "Kotak Neo",
+      "time": 1798321299,
+      "asset": "GOLD",
+      "tags": []
+    },
+    {
+      "title": "Silver Rate Today in Nagpur (26 Dec 2026) - Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5pb3Flem9VZXB4TzVzdU13SUVHd25lVjRub2FycU5RaklSOXByV1NNM1VfVG8yX2N4N2JsZUtKMnVxazdPY21XZVdmQndxZlZnTlE0VncxQmYwRDR2bUIwODhQTUgtZkJOYVp0eVljcHp0c1Jq?oc=5",
+      "source": "Kotak Neo",
+      "time": 1798321280,
+      "asset": "SILVER",
+      "tags": []
+    },
+    {
+      "title": "Has Litecoin Ever Kept Up With Bitcoin Over an Entire Market Cycle? - 24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaXlWUnRwMHhIeXhGbGpVT2JDZ3dueVJEcTZ2TEV6emlKejYweVlOdDMzd2xhanFMZ2w0SEJBYWxmWU5haE9ZWnJyWWo1MGJiUjdUWGpOX2lDaWU0RnVZUk5fbEtuS0MtdmVJa0k2ZE9GOXQxRU9iZDBYOW12MlpfODBjTzNBWl9UYnNCZ3cxOGxhanpUY3VfZ2pPZmZkUVlGRXZmRXlkTXVDamZXUmY5a3BsQ2hMVjRfQXJ3eFBDbzQ4Vkk?oc=5",
+      "source": "24/7 Wall St.",
+      "time": 1798320780,
+      "asset": "BTC",
+      "tags": []
+    },
+    {
+      "title": "WSJ Uncovers Undisclosed Binance Breaches Before $6.3B Heist - Bitcoin News",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTUt1T2NTZWh0TGxlRVVnNEU0SzFEOThJREg1Ri0xN282WWdqN0tmdlBMRmo0c0xSMERCVUhDSTg5RExkNmU0Z0p2LWNDanhRcHIxX01NLVMya3NnbTh5UXRtdVN1bWZBRV9mcEdOUWF5ck5Hc3pfNUJfWjZZR25iZHFoeXJ4WEYtS3V3RUx4RGxPZUpZeFBXMUhR?oc=5",
+      "source": "Bitcoin News",
+      "time": 1798320706,
+      "asset": "BTC",
+      "tags": []
+    },
+    {
+      "title": "Warren Buffett Said Elon Musk Was Dedicated to \u2018Solving the Impossible\u2019 but Never Bought Tesla Stock and Wound Up with a Sliver of SpaceX Anyway - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWk1iSlhsaWhDTWtLYlZhbnBQUDc4VVdyM3hkTUZsVGpNMnlCNWN6NFlBUWhmVjNTd1U4VjYxdF9ibG5kYXNCeHNpSG9WVkVsTnk5alRvRjRvczBtUTZ0UE5yTGpnSnNDRjZ0eHlYaUFPQ1k4LXktMEFhbE8yZVZ1Sk9KRWh4c2gtRi1rdHVuVjRfY1FOYk1HR1F3?oc=5",
+      "source": "Yahoo Finance",
+      "time": 1798320605,
+      "asset": "TSLA",
+      "tags": []
+    },
+    {
+      "title": "Solana\u2019s average block time fell 46% in 2026 as tokenized-stock holders rose to 2.4 million. - Pluang",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdWFSb3E2d05jclpNNkNhV3dLU1FJeVZiR0pDSUZXN0hLbTBnWUN6RHBueFFiOW9BMzJ5N1QxZ0l6TUlGbU83X01wd0gzcTdZUFNmTkNkWTNNd2t5VTNGM2dWZlJiNEF1UnlSVlRtVzM5ZzdUM21pUHRWaVB3VE5fVzBRcGFDcVRyUjBOeHc2N3ZOQjU3U2FNSUlHVm1FSWJacTlj?oc=5",
+      "source": "Pluang",
+      "time": 1798320509,
+      "asset": "SOL",
+      "tags": []
+    },
+    {
+      "title": "Ethereum faces its third-worst year, down about 47% in 2026 - Crypto Briefing",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE10b1hNN0U1dnlNUTBpWjMyRmxaUUxPTXlZN21GMEpCUndBakozMkNWVlhNOS1ZejN3TkVTcFhYeUNRakpXSVJ6UHJkYV93LWNPY0FVeHJvMGpDal95a2NsbUhhdDNmQm1oZGVDS28zeEJjb1RMLXFzQg?oc=5",
+      "source": "Crypto Briefing",
+      "time": 1798319889,
+      "asset": "ETH",
+      "tags": []
+    },
+    {
+      "title": "S&P Global Just Lowered Nvidia\u2019s Credit Rating. What That Actually Means for NVDA Stock - Barchart.com",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRnpXZDdleXdTZnhlb1EzY0pIdWZGTkxtWjV6a3VmRDNGRm1DaEludHA3X1VzUkxFeHdDU2pINHdTeDlSX0ZPVnM1b055SGtWdEg5UVI2S1hxZmppY1JpV0h6eXBSS3pkZE5IMkVOLVpNNFVBUDk1cDlzakxmeHp4ekRacXpjWGJmaGd1TFNZUk5wdWNCVzNQYXJmYk96VDJhNWxSQzlsd1pmZk9kd0NKcXNld1cxX1R0aE9ubDBUbm1NdHZxcmtfRw?oc=5",
+      "source": "Barchart.com",
+      "time": 1798319776,
+      "asset": "NVDA",
+      "tags": []
+    },
+    {
+      "title": "Gold prices higher - Business Recorder",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1paGM5S25NLXlYY01FTjRzNGZRTlQtRkppRl9LeFdKb2hkUlJ1X0lWN1lTNU5CaExiSE5QeTdHd1laNEs0MVR0dEhPekVUeHNPTWJ4SGJvR2YwTDNrb19jT1F1VHRfMFhXQ3fSAVZBVV95cUxOTHlsY2k1Y3JxRU4xVFdXSkJYbnltVWtoUVRiTE9mZGJkR0pET2RXLThDblRBMkN2eVZwZndtM3BkYzRHbFlVQXZkV09QMU41eVVaOHc5UQ?oc=5",
+      "source": "Business Recorder",
+      "time": 1798319316,
+      "asset": "GOLD",
+      "tags": []
+    },
+    {
+      "title": "US natural gas drops on mild weather outlook - Business Recorder",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE42TnpONWM1LVhjQW1qY2pudDY5Qk9DSHJqYmxROUg4cEs4U0tocW5BMC1vdGxhV3ctWWdWMWgtbkN1NGl2MXBvZ25xQXlzRHlMWDlTV0RB0gFWQVVfeXFMTjZOek41YzUtWGNBbWpjam50NjlCT0NIcmpibFE5SDhwSzhTS2hxbkEwLW90bGFXdy1ZZ1YxaC1uQ3U0aXYxcG9nbnFBeXNEeUxYOVNXREE?oc=5",
+      "source": "Business Recorder",
+      "time": 1798319316,
+      "asset": "NATGAS",
+      "tags": []
+    },
+    {
+      "title": "Crypto Market 2026 Scoreboard: Bitcoin Down 43%, Ether 47%, XRP 56% With Five Days Left - FinanceFeeds",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONVZ4cF9Xci04UnFoLXZsRE9yRVBSSkdIY2ZqNGFMeDYzU1VaTnphWWNhVHNZeHl0QzdiZDhKLVRaTVNidlRZRk9PaHNKdjc5b0dPZDR4eVRYQ19BQ0dNS3Y4QmRiZE1mSkhWSUNMWUhvNFdmaHlkWjhCOVdUMnFtbkhKYTJTOENTbWhTRE16WkpPS0c4eXdPejhaZ2Mxejc3dHZheGVONmp0TEU?oc=5",
+      "source": "FinanceFeeds",
+      "time": 1798319295,
+      "asset": "BTC",
+      "tags": []
+    },
+    {
+      "title": "ETH price range on Dec 27, 2026 at 5pm EST Crypto Prediction Market - Robinhood",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOEFXTGd0V0xfc0hMU0dJRmFXVnJ0LUJRQk9KNDhxa29tdzd4WUxyTmE3VnVsb2VPdkJnOWZIaEhLQW5YN2JOQ1A4NFFpblRHcGljRklYYnJzV1FNejdKTkpVYmlYWlZvUjRXRExrWDgySHNwSnlzdl8yTi1VVXFsaXhvMHc3MlVibW9HMzF5c2lEdFNBd1JQcGRTM0xyS3Z5WHdFNFN5el9BeGd5dGFfanFSUUhtUQ?oc=5",
+      "source": "Robinhood",
+      "time": 1798319108,
+      "asset": "ETH",
+      "tags": []
+    },
+    {
+      "title": "XRP $10 Call by Alpha Whale Draws Fire Over Supply and Timeline - BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5hOExPc1pEenFlT2loLUtGT25uSjBocXVTRWdPcUxrcGNnSWtmRWpDc3RTOU0yS2xqdkw5Snh3R1h0RVU4dFlKejJFMGFxTFJiYUs3X0VkcndmOEdYTG9yRW40Vl9NYVg4RXo1dkoxcFlLMnZ1TEE?oc=5",
+      "source": "BigGo Finance",
+      "time": 1798319100,
+      "asset": "XRP",
+      "tags": [
+        "flows"
+      ]
+    },
+    {
+      "title": "Bitmax Plans to Sell Its Entire Bitcoin Treasury at a Loss of Just Over 50% - PrimeXBT",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPczZkQWFPLUI1X2dyUjgtOEZpTzE4UE1QYTJkd0lXVU0td011aS1VVWw1WEl5clhrSzluOURGSDl0THJsSFpXejh2UTJHOGxNZ3dQN19JZDZ5WW00WWt1YUFVRDNESXV0OVp0VTRLUEV0X1BqOUFFUThZeTdkczlKazB6N21Zb0Z2YVBqLVJ2WDVqcGc1Uk9PMkNrN3F1QWxvbi00?oc=5",
+      "source": "PrimeXBT",
+      "time": 1798318903,
+      "asset": "BTC",
+      "tags": []
+    },
+    {
+      "title": "How Much of XRP\u2019s $51 Billion Market Value Could Holders Actually Cash Out? - 24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYnJJeFhqbGtPVEM2cU13Rl9qRm9wb3pIVWQxQUNXTi1RUkVzcm5Kb1NER0xDUlFLRVlSQXBpZGNGbXJHellNcUUtSldiQ3UzV3pPVEJhaHVNckxwV3dyNUpsaWlZU2tpNUJ0c3NabUp3OXhiVUJ3aGpBZjhQQnpoTUxxUUJUUkFIbWZEc21xY1pjT2lhMzdZcXIyMnNrSmI5NVZ5dFFUdnNSYl85TWtpTlgzT3ppczgxVF90VGF4aGJIdk9NTm9PbnBBWQ?oc=5",
+      "source": "24/7 Wall St.",
+      "time": 1798318860,
+      "asset": "BTC",
+      "tags": []
+    },
+    {
+      "title": "HOOD, COIN, MSTR Vs. Bitcoin, ETH, XRP: Which Bets Paid in 2026? - Benzinga",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeW1EcVFlUTRrdVVEV2hFaTcybWpvWVo2MjhROTh5d3hONjRyLVd6MjFaekZlbk9lYndvTVNzTDUwd01PeVFrbFI5LXRCTGh2RFJ1dm9FQWNwVVJzLXRwQ3B6blFkYk1fcExBa1Y4SXNyb3ZfSlZYdnJyeWcwYWNZc245MzNBem83Y2k5VERDSjB1TUx2aGtLWEQtS0IzeXRraFFxeVM0YUFTOHVkN05PZVZ1MnpSNkkxNy1F?oc=5",
+      "source": "Benzinga",
+      "time": 1798318805,
+      "asset": "BTC",
+      "tags": []
+    },
+    {
+      "title": "HOOD, COIN, MSTR Vs. Bitcoin, ETH, XRP: Which Bets Paid in 2026? - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeU1oVGQyQkFvclplMTFTd2hSbC1mdm5KSmVzMVk3Ui05MzZ5OEdORDlnNjJsMDFUQ0dFZUdNTEtBV1hMMUkybGlQSmxJX25UeTJIQTBPU2VmVE15WGNvd3I0dXh0ZXNtaXFFalFCUGpQamZLTzB3R24wOWFrWjdWczlOaERlY0k2LXAzd3pYb2dfYmNQZVVzQjNVS0UxX25lckN2bzVHSmZ6S0t3dTdxTzZZS2FaMUk?oc=5",
+      "source": "TradingView",
+      "time": 1798318805,
+      "asset": "BTC",
+      "tags": []
+    },
+    {
+      "title": "Solana Near $61.1: Is the $98.1 Roadmap Real? - Cryptonews.net",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HVnRpUGl3dlFDSFN1TnByREN5cFk0QXFuYVVBcXRaWjZPLTFOQ3NXRGpTa09qWXFDeTJKQkxYakFWNnF5QjFCYzJSOWF6SGRFbFM5Umx1c2xMOFE?oc=5",
+      "source": "Cryptonews.net",
+      "time": 1798318204,
+      "asset": "SOL",
+      "tags": []
+    },
+    {
+      "title": "Gold Rate Today in Sikkim, 27 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HMjh6cThtQ0FqWERWRW5IdHNvd0M5YURiVTNHVS1MSTNmN1h3THJhaFBRVFg1SkpsVXdmV1haRkpVa1BUb0VvQUc5blNDaDk2ZGFaWm5ZNUR5Q0h3WnFfVzJYeWJhMEduYlZLdkpsbw?oc=5",
+      "source": "Kotak Neo",
+      "time": 1798317847,
+      "asset": "GOLD",
+      "tags": []
+    },
+    {
+      "title": "Gold Rate Today in Kokrajhar, 27 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE53S21FWVJzeGhHVlI0T3Q5cm1CM3FfZDVwaHNUb1A1emdCcmxtTHJ1N056aHNYY3FkRjZsTmJDODZfU1pobDNISTBvZ1g3TmNnVkktU3RESkUycHBleHR0aGkxVEllUUt3d016OVM1RXhTTEk?oc=5",
+      "source": "Kotak Neo",
+      "time": 1798317801,
+      "asset": "GOLD",
+      "tags": []
+    },
+    {
+      "title": "Ethereum\u2019s Teku v26.12.1 Goes Live - Cryptonews.net",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XVnhHRHNSekNMWTlDWHpTY3R5N3o4eC1TRGNLdkxMUlRmWmJLN3k4R3VJampBcmF3NXkzSGg2cFlmal91OHdBdnktVzY2N0hVN3pPcDdRdFdlUQ?oc=5",
+      "source": "Cryptonews.net",
+      "time": 1798317450,
+      "asset": "ETH",
+      "tags": []
+    },
+    {
+      "title": "Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower. - The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQZWpFQTdGWDlpZDY4SlJPMzBhV1lIOHlfcVZINk84dXdKNUdsemVWR2lRd2ZNcDdkM2VUWG1QYzg1UFlvUEJ1RDFWRmpncGs4Ry0wZDM5dHJjWUhqS0RtaXdKUEF6MVJXczhuWlpwZ0Z1S1ZjenNIMDlLcWtiWDg2Wjc2cHYxMThCbndEU2RRclVNTnBtWnhhVVBvdzNVdUloNXlETTF5LVBNNzVUNXNjLWJ3ZFFSa1puVmhKNDVMYU40eXVRNURrMktRWVFZQmMxR3Q2TS13WHZjeXJDYll1bHJZS0N3c1dTaW9EZUhLT3l1Y1NJODNjbWJQMllwOHNIMEh4a0lBNWZSUVgzbnZuX0lQOA?oc=5",
+      "source": "The Globe and Mail",
+      "time": 1798317447,
+      "asset": "AMD",
+      "tags": []
+    },
+    {
+      "title": "Does Trump\u2019s Meme Coin Move Differently From Dogecoin and Pepe? - 24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMTVoX2p1NDF0ZEZiT0ZlTzJvcWNSU1Q4djZpdEpXVnZCZGY2UEt0bkFIQmczV3FoOVdFSVBQTnF6SENRWHNzYVJCZ3NIcURCN2RvYjgteFFhRGdoblNHS3F6R1U4NGNpZmtYZTRBZ1NTY3BjSHZUSVVCbXJ0bHltcW9QR1dHRWNtbGJieWlraDdPUzNfOXV5dU1ndVc4STVBZ1A1V2dHOHl0aUlENENidFRvLTY2YmU3QUQ0bg?oc=5",
+      "source": "24/7 Wall St.",
+      "time": 1798317420,
+      "asset": "BTC",
+      "tags": []
+    },
+    {
+      "title": "Ethereum Price Prediction as Exchange Balances Fall Ahead of January 26 Upgrade - Cryptonews.net",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnYTR2X3VZQTFndDVYOUJRR0xvREFnVEF5RTV1WjdvSVVHQnN2blVNUHdTWHNtc1ViUnhCT2I0Y3pIamFrTURXY3ZDd1dCRG9oN0xEWThzV2o2Zw?oc=5",
+      "source": "Cryptonews.net",
+      "time": 1798317062,
+      "asset": "ETH",
+      "tags": []
+    },
+    {
+      "title": "XRP News: New Proposal Seeks to Burn Ripple\u2019s $25 Billion XRP Escrow - Cryptonews.net",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4yVWt2TWlCYTBhcXNQMUFjOTNUcDRILU51RkYzVy1JRHc3TEpPNmpaUkw4TWZHbUQ2cVN2Sm1uTGNIVzNiUU82MGtzR1ZxOURaT05JQjJLVHNkZw?oc=5",
+      "source": "Cryptonews.net",
+      "time": 1798317038,
+      "asset": "XRP",
+      "tags": []
+    },
+    {
+      "title": "Crypto\u2019s biggest buyback tokens all beat Bitcoin in 2026 but most still lost money - Cryptonews.net",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFMHRtZ25PWDVmc1AyUHJPZ2paOUJPQm9MNzBGaFZpdW1hemdNa1l3MDVRUUkxVkNUYTJVRDd5RTFLNFV5VlVnNl92UDliSGlWOFlMT1dKQk5VdWM?oc=5",
+      "source": "Cryptonews.net",
+      "time": 1798317004,
+      "asset": "BTC",
+      "tags": []
+    },
+    {
+      "title": "ChatGPT builds a $1,000 crypto portfolio for 2027 - Cryptonews.net",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB5TlVBeDVHMHJNb2VDUndab2s4ZmtDOTBtWDhfTkltSmkwODZXRGR0ZmlmUVVBUHktdGEwQlFXaElqZ0lYcnpXYi1HWk5zQUIzcERYT0gwN0EwdTg?oc=5",
+      "source": "Cryptonews.net",
+      "time": 1798317004,
+      "asset": "ETH",
+      "tags": []
+    },
+    {
+      "title": "Michael Burry Sold His Nvidia Stake Within a Week, and He\u2019s Building a New Position in This AI Chip Stock Instead - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSEJfQW9XeEpIbTJseHlBMVp0ZW9fWHNqX1VNRENGMHdfSkx3UXYzTjA2Y2NXcWV1c2dlVzJVallnVHBOMlJ1WFVXS25kQ1hjczJ0cFRqRVNKUlRFeDM3b2QxbTN4ODE5WlhMVk9TNzB3M2VZQnFoRzI5cjUxYkxwZzFCYkJad1huc1VfMl9ZcV9vSG9iRC1KZmVaTlJOaldNa2dNQW93SV8wY1UzVE9namdVOTBCQUEyRGQzc3NQQWk1elU3UTNLemt6cWM2MWtWYUFjaUV6VDdWbTZWbkE?oc=5",
+      "source": "The Motley Fool",
+      "time": 1798317002,
+      "asset": "NVDA",
+      "tags": []
+    },
+    {
+      "title": "Crude Oil Prices: Brent at $90.80, Petrol Prices Unchanged - HDFC Sky",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUHNnZ2g2c05mU2J1YlZuVVdXYnhxdEdHeGJQSzZISDJQWTJPUjA0M2ViS1Ixb0E1S2pMQlZldUdDOTF1R0JXNTBxRENWVDhDUlQxbUFnY2xnNEx5SU9ZRDdlNnc3emFwSlBPeG9uTG5xTWRVLUNHalJYVGZ4T21BWUpOYjJMU3JsQnVwVmZqX1dUN1k1VHJrN1Jhb2V3YnRzTXVKeEo1TWpSNzJjaHZENW1JQnBXd2dJc3FYY2JRdUVvLW1JeDFnem9NNS00SWZ1SG9ESzJUdw?oc=5",
+      "source": "HDFC Sky",
+      "time": 1798316693,
+      "asset": "BRENT",
+      "tags": []
+    },
+    {
+      "title": "Bitcoin\u2019s 19.35% monthly drop leaves its recovery under pressure - Cryptonews.net",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBZYjhEN3FkS09rOWZtS1ZFRWRLNWpJcmtHMnJRNUp2VUx0bnRoX216OE91RVhoNVlobzdQbUxIZkVlb2JxanZ2TmdSeGl5U25VbGZPcVUzck8?oc=5",
+      "source": "Cryptonews.net",
+      "time": 1798316449,
+      "asset": "BTC",
+      "tags": []
+    },
+    {
+      "title": "Ethereum\u2019s recovery faces hourly pressure as the Fear & Greed Index sits at 15 - Cryptonews.net",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56X0tRdV9kYTA4elZScmRxYnRsZGY1VVFMYWFlSDNoZE9ieFhGZ3dpOFVsZlJuZnUxUWtlbHdxOXkzYkRyYkdoZGN5MTNJY192MzVlTW9QR2dQZw?oc=5",
+      "source": "Cryptonews.net",
+      "time": 1798316404,
+      "asset": "ETH",
+      "tags": []
+    },
+    {
+      "title": "Solana drops 3% as bearish daily trend outweighs recovery signals - Cryptonews.net",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXZHNYeDF0TVpoM2J2S3Nod1RtUTZwelZNTnd0S01uemEwYTNUNFNQdHRZdWVkQ0wtU08wQkpZNXlyTkxzdVd4V2dFYkQ3SXp5a2M5Mm9yZ1FYUmc?oc=5",
+      "source": "Cryptonews.net",
+      "time": 1798316404,
+      "asset": "SOL",
+      "tags": []
+    },
+    {
+      "title": "Could Validators Burn 30.8 Billion of Ripple\u2019s Escrowed XRP Soon? - Cryptonews.net",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14WW9WNGxSbVJZQ2ZkRjctc0V0enJGSnUtTUJfOUVqX1FIMDByNW9Bd1B6ZGdlNFNXSmtpbVJyUDg1SWV2V0dTNGxQMGp4dUxhM2hfU290WklCQQ?oc=5",
+      "source": "Cryptonews.net",
+      "time": 1798316404,
+      "asset": "XRP",
+      "tags": []
+    },
+    {
+      "title": "Large Cap Stocks To Watch Today - December 26th - MarketBeat",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVE80SU1uNlRURXVKRXE0Qk0xS0UtWFEzcWREZ01mSWEyWmZFQ191QWsyRXdtNFhfLU82YkVnN2FOUlVmTlhjV2pOeDZ4bU9ETjZkT041NlQ5MUxyYVlUamxrUzVCbEQ1TU5sTmFSMHN5Z3YtSk5mNFZWQzJBVk1mN0ZmeFQySUNQZUFXV2dhT19xaWVBbEZDUGM2RFlORWFROGxtejNvdw?oc=5",
+      "source": "MarketBeat",
+      "time": 1798316245,
+      "asset": "AAPL",
+      "tags": []
+    },
+    {
+      "title": "Deal of the Year 2026: Mastercard's $1.8B BVNK Acquisition Takes the Crown - Bitcoin News",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbmpDSEN6UzBzeUpILVFoY2o5ME1wNWtBbjVudHRIc2N2RGhiOGVWNlRXMDJHTXVPWW1fZnpNMFgySGtnWnVEYS1yWURkaHJROWx6cEg4aU5rWG55SXdLckk2cEs1V1RJUlpQekIwX0l0UzlES3lfdFFfdmFjSWNGMzRQVC1iOHRHQkg2MDFseXVoclUyazJCbW1rRy04ckNiSEE?oc=5",
+      "source": "Bitcoin News",
+      "time": 1798316160,
+      "asset": "BTC",
+      "tags": []
+    },
+    {
+      "title": "Is Meta Platforms (META) A Bargain Or Fully Priced On Earnings? - Simply Wall St",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMkpCX3UtaElkdl80OWpWam9tYVBjdFR5MzllZHZpQ05IdXQyX1drcUxvZ2V4emxtRTVxUzl1WW96ZDJEVFA1T0k4UFQwWXRaaktBR2JJNWxrUmRsbFNabFp6MnFyM2JjUnJ2aV9nbDluRG9Mc3FwaTYtb0VDNGEzZ2xIYnNKTkxLM3JBUDhOZWd6djVCWjBET3JDVU5EalE2MWIzd0dHc2FEazJQLW5rWm5KRmNtT0E0RFVWQlJSVHZveVpHREFYbTJ30gHPAUFVX3lxTE1LN2VpcUFsMDBMUTI0dVlaZXFIb3JMaHhHMWdQeDhqSDVwZWRLcGlPRm94clF6R2o0N2xHS2VPa19YNEN4WEkyWUZKVDh1MXUwY1ZDUnc5aktmVFlSUV9JcGN1eEVCUFlZSjNmR0R0X05YeWNndkJ5OU9ySmJLcWNnN2NzMWtvNUJ",
+      "source": "Simply Wall St",
+      "time": 1798315894,
+      "asset": "META",
+      "tags": []
+    },
+    {
+      "title": "Newmont (NEM) Could Be 63% Overvalued As Gold Rebounds And Earnings Near - Simply Wall St",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPV01PbXdKdUxic0hCRV9ib1JOblBKcjBMdUU5NGtVdFpxVGo1d3Q4NGtCLUwtaEtLUDBMRUNadlBGWDJiNjI4WnFza0Nka0p6cmJ3Yi1ITVFhQkFQeEVOamxqUERySl9YY3l3YWUtRFlRdW9QaE5mRkF5b2tiMFppZGRJRldOSGxMSUJ2VGlXMXlQSmZkLW8yMHVIZ2tMZWYtUkNVMHlVeDV1TzRrMU1ObXVSZVNhRUc2OUhTV1dfU2VHQdIBxwFBVV95cUxPMm9QVWpHSWdIV1RVclNUdGsxNnJBanFYSDVFZC1vU2lWa1AyNDBlX3QxdTNoMU1CQ0tlVFpheUctWDlrMkJuUUhkbVcwbFpUVXBfMTJlNV80Z2xmekt2anBnLV96UkJwWkNVeTFfanlVWC1aQ29GX0Fwb3lCXzR3bnp4TG0zR1JYY3RoblN3dlh",
+      "source": "Simply Wall St",
+      "time": 1798315890,
+      "asset": "GOLD",
+      "tags": []
+    },
+    {
+      "title": "Solana or Sui: Which Faces the Bigger Supply Challenge During a Recovery? - 24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbmM3cGFlb0xHa2hhZktNemxkakpkbFJRQzdJcDRfZTJHbDRWWjRDWHY4cU5JTTl1Z3pCSzFNMnZTa3B5TlYzT21Sd2xKM2RONkRDa1l2QjRiYlo0WXJiNDFVa3BSWjBENlFyUjRvZ0lacEpRb0FkVUNlQ256dzQxSU5XX092Rl9uTUtUTDRLY1c2MWNKUk5BOHlYb2h1dmk0dFNRSE1qbW02SG85eTRfS1IwemprRVFSaDR2VVZ6dEI4MWpHY1ZrTXln?oc=5",
+      "source": "24/7 Wall St.",
+      "time": 1798315860,
+      "asset": "SOL",
+      "tags": []
+    },
+    {
+      "title": "Gold Rate Today in Jaunpur (27 Dec 2026) - Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA5MFBUa1VEOEJEbF95bEg5V2RQUmNNbkxnZDhWU1YtLXRPSmJMOU5BVW5MUFJhZjJfN1I4RnczRHNiUV9QWEhoR29uZVZMNllMc2RWZF9laWtZWTJBczVRQ1l6N2hJbVIzMXpjNUVUVW0?oc=5",
+      "source": "Kotak Neo",
+      "time": 1798315824,
+      "asset": "GOLD",
+      "tags": []
+    },
+    {
+      "title": "Gold Rate Today in Kullu, 26 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9PdEdiRThsTVN2aHJabkR0Y0RNeG1pY3FXZXVnS2hYbHpEbkpHLXBWZlFxTllUR0Jvd1dmYmxCSkRoR1NDaWoxYVA3dk5qYUkxVHNLWU9JSEdxR05xUUZZWXRnRENGU0hNdVlNZ1Rn?oc=5",
+      "source": "Kotak Neo",
+      "time": 1798315623,
+      "asset": "GOLD",
+      "tags": []
+    },
+    {
+      "title": "Nvidia Price Targets of $151 and $350 Show a Wide Split Between Two Analysts - PrimeXBT",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWW4zZHVHSFZ5WDNCSGFsc0JKUmNyMTh0cXBVLXRPSVJ6R0VpUGdCeFVtZXZMb0wzSDRaWW9QQWludnBkOXlZT05lZVV3YjV4c21NUUtMMjlXMXJJZkVFNG5zTFV2QjJRUDNnSU9MTVpXRnVpNlZJRlBPREZ2bWZmaXowUzdWX21GVkF0Sl9PZ3VLNHA3clJYa3pHYzgxdHBhSHAw?oc=5",
+      "source": "PrimeXBT",
+      "time": 1798315334,
+      "asset": "NVDA",
+      "tags": []
+    },
+    {
+      "title": "North Korean hackers breached computers of two Binance executives, WSJ reports - PrimeXBT",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQWhjaXUza3JSdThfeV9aMjZkTTlWNjZUZERzZVd5YXMxQktWMkFCb0FILWhHZWFjaVNmOUlxNXh1SzYwVk5aeTQ0aDdySVI0aktRNTVTR0hBYXlYcmVYN0FoS09XT2RWUWZCUlJsdEdEZ2p2WFlvZjBZRWJQeDkwcTZubnRKTHZab3NBVlJOLXJUc1J3UEJCYVMtYnZKMjIzaWM1VnlSNA?oc=5",
+      "source": "PrimeXBT",
+      "time": 1798315332,
+      "asset": "ETH",
+      "tags": []
+    },
+    {
+      "title": "Gold Rate Today in Maharajganj (27 Dec 2026) - Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4cERMMjBuN0UwcXlBY21nWGdZV3A5bENHZGR6SG5jbDd1dU93S241YVlVc3Jqa2ptaUd0elZlcEp5TkdFNUZXYTBUTWZrbWEzdjJBcmNjS05FcUNDdElZUklMc1ZJMGFzbjg1WkxKbW5ZMGlKRHc?oc=5",
+      "source": "Kotak Neo",
+      "time": 1798315331,
+      "asset": "GOLD",
+      "tags": []
+    },
+    {
+      "title": "KOL of the Year 2026: The Crypto Personalities Whose Takes Shaped a Chaotic Year - Bitcoin News",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNUNKTDNDdlY2VDdjOE1DR21iZFVEbEh5YXVoUS1veTdXU2RscC1ZaXB5TDZUQ1Z2R21EUGloSFROMEVBM01ZSnlvWV9FZG4yVy1HUjlYS243NVBXYktKMEVubGNyZDdpMW9KZXpNZ2tPdG1IdjM4bl9OX3k1OTN5VGNORW9WbEUzMXBZQVRGRXc5dEtidFZqT2hBYU9VWlUtT0FJdg?oc=5",
+      "source": "Bitcoin News",
+      "time": 1798315200,
+      "asset": "BTC",
+      "tags": []
+    },
+    {
+      "title": "2027 Nissan Rogue Hybrid Debuts With 38 MPG. But It's Not A Traditional Hybrid - Motor1.com",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUDg1SWJiZWE5MEhQZFlnTFZFVnlXdVJiTlRnMnpEdTJteGUta0N2cmpVSXBqbHhQb2NxU2pKSHpORUJERGV4cENoM3VzODd0TURWVGcxd1Z2NWVRQjE4blY4X2pMcUV0dldBV3p0U29hSXBMUGxSelNKSWdRVkgtNW5kTlhtRUtnQk1IRQ?oc=5",
+      "source": "Motor1.com",
+      "time": 1798314872,
+      "asset": "NATGAS",
+      "tags": []
+    },
+    {
+      "title": "Gold Rate Today in Palghar (27 Dec 2026) - Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAwODFmZ0VwQ1pxb1o4VnlKZ0FSNmR5cFFsaklIRDBxNXAtVGg0WHBiSmlrY191TVRqQ3VGbUR0bmlVUzJqTTZqWVhvZUV4Vkl3N0xYOHBjZW5sWHo1LVZMYXFmZnlLR0l1enhBckdYaUw?oc=5",
+      "source": "Kotak Neo",
+      "time": 1798314624,
+      "asset": "GOLD",
+      "tags": []
+    },
+    {
+      "title": "Dow Jones Futures: Will Market Extend Santa Claus Rally? Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points - Investor's Business Daily",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQjRhYWE3bWFjTl85ZnpLX0hFNlByZHhhRmxCLTQ3c3BqaExFSEQzMDcxVDVfYmx5cENXZENTU05yQ2ZMVWJlX0JZWkdlTERYOVJRV3RpV05BVjFpb3JTR3JRSWJjX3daUWhaS2FNckhpOUtOVHlpS3NMZ2xOM1hLN0VUb0RsSzNDUnZwaDdLQ2hNM2NjcHMtU3Z4dkdDSjViM09EQUJDZ2pqZHJnOENUQVktU2ZqYzVWTGJZdTJPM25WR0pYX2pNVEdiWjdEVmttX1RpcXNR?oc=5",
+      "source": "Investor's Business Daily",
+      "time": 1798314480,
+      "asset": "AMZN",
+      "tags": []
+    },
+    {
+      "title": "Gold prices surge to \u20b91.63 lakh per 10 grams: Experts predict a rally to \u20b91.70 lakh per 10 grams by December - Bhaskar English",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcE5jY1B0LWRzZ2FzSC1tZG04eFphY1JVRlhOSzlSRjAzZWxlSXV4MlRJdTdyOUlfR29jY2M5bk1aaENGTlRqb2VUSm5LTXJhc3BoM1Q0Sk9vNG5meVJOWVBNTmduWVhMdjBxVkZOT2dlb1B3NlVoMkc4ZVhuLTBBbGtyZkVyNzFhUEh6c2xBLUtZaENMUlVrMkxmVkdKVmdhc08wTUJxY21jM1pvdFdyTXNJLWhlNFhnSy1XdtIBwgFBVV95cUxNN1hwU3lfWjJCdUNUUWhWelQ4Z3BLWEJ4Nk9ZSm1UTG1DMk9rUExaNkNUUkZNOXNDdTB5M1dQS2I0R2E4TXpDWTYzUlFGZEtrWkt4ZWZUSUl3YTJHQndkYnd2OWlLc2d6X2RrZnluRHBNR0ZQdFotd25mTk42T21Ub0E2bDctTUhIbVE0M3J3NTJCYjVRZFN",
+      "source": "Bhaskar English",
+      "time": 1798314426,
+      "asset": "GOLD",
+      "tags": []
+    },
+    {
+      "title": "Does Stellar Really Follow XRP\u2019s Price? - 24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSjVBT2NzN2RGZ3ZfY0hDRE5MRE5rR0VyaEtrVFBNODRpalBwdk15QTkwM1o0eHNKUU5WbTMzdTV4SHBhVkg2UGx4SDE2V2xWdzN4VDZDYnlWZDhENEdXTWZpcHFlS2wzVmREbnpZTWNxMkJrOTBDTXJseHpOdDdPZWdFdVUyVndxT2luUTJ6d3RiNkZIWko2dkpSSU0?oc=5",
+      "source": "24/7 Wall St.",
+      "time": 1798314420,
+      "asset": "XRP",
+      "tags": []
+    },
+    {
+      "title": "Anthropic \u201cHas Never Made a Profit (With Some Asterisks Around Q2)\u201d and Is Worth More Than Meta. Buy Meta? - TIKR.com",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPam1NMXJJRk5FanpZbTlzakNnZ3RncEJHejU2NTRGcm1lRkpLSjBHMkF4OW8zaTVxWk10Tm51Y3NXSUxMNTU5VXNRZlZCQWdnR1FSLUFYaUdmNW9EaUVkUmZpci1hZjVHSFlxOEdUS2VMTkRpT2JyQ2hPNWVXVzlTMk05UkRveVlKS3FtRjdhX3ZmdjhpUThwZ2M1OVNpbC1UMnh0WGhON2FqbXM5LXhyOTFidThLSHhzU2NqNDRfVWJRN3R6?oc=5",
+      "source": "TIKR.com",
+      "time": 1798314075,
+      "asset": "META",
+      "tags": []
+    },
+    {
+      "title": "Nvidia Stock Could Be Worth $151 or $350 by the End of 2027, According to 2 Wall Street Analysts. Here\u2019s Who I Think Is Right. - Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPU1NpM21uVW0tVzByY1ZFZVNUOEt1ZFZYcWFTZXZ2WnNHZkl2alZkd0tqMVJiVDlua0FiY3IwMjFaMTJ1c0hSNkZYcnRUSE1WcEo5WFhWMlZBVHVqdHhhamZDRnEyeVU0XzJfVXh0TlFHd1lDRG9obmdvZ3F2VXdIWkE2QXNmeVdmdHA5RVhWQkw2cXVmMzFXeFVQWmhCWUpVcHpYQmtnZmNzUlVnRS14UlNMakpaTWh1T1ZJbmttaw?oc=5",
+      "source": "Nasdaq",
+      "time": 1798313880,
+      "asset": "NVDA",
+      "tags": []
+    },
+    {
+      "title": "Circle mints 250 million USDC on Solana - Crypto Briefing",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBhNEJrV3dhXzhZMWZnYjNxeGJ5YWVnSEFERlhIUFBBTS1uTDNSZjdlMDUyeFpvMC1JMXdoZHdUMm5FQW5OQlBzQmxCYnpVN21acWhkZEdIOEkyYmFTdkhlZ2pERnl5SUhLRC05MHlsZkxTUQ?oc=5",
+      "source": "Crypto Briefing",
+      "time": 1798313676,
+      "asset": "SOL",
+      "tags": []
+    },
     {
       "title": "A proposed XRP Ledger change would burn 30.8 bi... - Pluang",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRWkya014dG5qeXhlYm83eVlNSnBnN2lEQ21fRkJpNENEZ0plX3l2aXVvY1lLZ3M3ZFUzdDJlYjZqQTdGb2hxNDJ1UWFLbm1RX05zaGtfOC04c1VfT3A3c01GN2lfNS1zYTMwVUpjdUk4aTcwOXFkdG9pVk95em5Cc2pfbnR3V283LVNQZDltdU1LTEplOUE?oc=5",
       "source": "Pluang",
       "time": 1798313463,
       "asset": "XRP",
+      "tags": []
+    },
+    {
+      "title": "Why Apple Stock Is the Best-Performing Magnificent 7 Name of 2026 - Benzinga",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQTBDRVRZeXRDbzFVQW41NTRjcHdiUnU1X1NkOE1zWVd2VEl3dS1meURoYXNWQm13N20wMXcwZzlBSDY3Mm5jSzVqVXR3RUpVdmp1aXpIWVlFd3Zoa3V2UmJHX1J3SU9JS3VaRm9jbi1VYWhoVmtJcU5aTEhkQk96bi1DMkN2ZlBlTE5ZNlRQWXpwaXJROFNud0U1ODc2UmR6U0JXbnFNc3JicXBwb0RwNTNaMHZQb2Rub0NhdVZGWQ?oc=5",
+      "source": "Benzinga",
+      "time": 1798313408,
+      "asset": "AAPL",
+      "tags": []
+    },
+    {
+      "title": "Silver Rate Today in Howrah 27th December, 2026 : 1 KG, Todays Silver Price in Howrah - Business Today",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1vMlY4TWUwRFhiTUY0bTI3NzZGOXV3UHVGWUpyVkQ4RmdJMUFyQ3FLSWpoOEVDdk9YckNSR1JCOHU0R1NnNnVaX2VMUWRqRXZnVXcxV3JRUDNFOUtiM3p3VHhBbXlMSGppME94NjRZRUt4R2hW?oc=5",
+      "source": "Business Today",
+      "time": 1798313395,
+      "asset": "SILVER",
       "tags": []
     },
     {
@@ -18,19 +676,19 @@
       "tags": []
     },
     {
+      "title": "Gold Rate Today in Raigarh (27 Dec 2026) - Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZYjg4eUxUQmYxdUE0c3kzZmVPS242dUQ4ZkhXUUFGNEYxWHJISVpBcG1JeUtGNTNPVTNtUE13WVpFQU9jUVRZZk02OGw2eUEwbEhKSmdYMVJxc3RjQ0RZaEVJMHU4ZGQtTDF0Z0dRVnk?oc=5",
+      "source": "Kotak Neo",
+      "time": 1798313157,
+      "asset": "GOLD",
+      "tags": []
+    },
+    {
       "title": "Gold to bounce back in 2027 after record selloff: FT survey - Seeking Alpha",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbjY3LTVJTml3S3BrcmhEM0N2T1B2QUFvYmlTdTBoUkpUb0lnM3UxaGdWeU0zdTl5R3FianNCbGNNZy1YVV8yNGFjQjNfeUdlT0RvbG1Xek0zdDFyTG5UTW1Wa19KaUJMd1lBc3hydTd0RS1sNVhMMGZLem81MzE4a3BuMzFvMUZlM2V4NGdSQQ?oc=5",
       "source": "Seeking Alpha",
       "time": 1798313110,
       "asset": "GOLD",
-      "tags": []
-    },
-    {
-      "title": "Could Enterprise Tokenization Make Hedera Worth 50 Cents Again? - 24/7 Wall St.",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTExNS2t1emFVNTVvaFZaaC0xS3hMZG9PdVlzaUhyQTFpbEpJalVHb1J6d3JJdXcyNjZ1aDFVMHpseXl5bWhfV29qc0tZNVBPclI0WVIwdkJ6U1NZSnZYRTM2ZXhoRmYwdFpJT0Ffc083X3VJbTRKeXBxYTdNVnhfN1FJUXdLdUN2THVYWVY3dzl5am9SS1FQcDQ5NktVc1g1b3l5aVhYVmRTbUVCVnlGajVkT0R0RmFRLWNORThR?oc=5",
-      "source": "24/7 Wall St.",
-      "time": 1798312860,
-      "asset": "SOL",
       "tags": []
     },
     {
@@ -42,22 +700,6 @@
       "tags": []
     },
     {
-      "title": "Nvidia Stock Could Be Worth $151 or $350 by the End of 2027, According to 2 Wall Street Analysts. Here\u2019s Who I Think Is Right. - The Motley Fool",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPNk1ZY3RSM2lseDdSbEtyeGp0eHB5Wnd3X3poQ2VpdFlMbGJveHVhZ090YXE0bWR5V0ZpUjNQekNxRXYxN2RpRlRmeDhja2hTdllEY05pdEdWU0tLSE5iTl9sZlBoS0lfLUpXYTc1akUySFRqdE5WckdvZXNueWNraElsZXR3bTZORGlhenBielJvbVBiazdoaGRHQkxvSEJLQXp3VTBWcHNMSGhHTGQ3a1hSa1E1ZW5Ibl9acnlfVzdLRnpOVUN4X20xVGJiYWRyVkgzVU5nQUtNaWZ0cEtNMUh0SlM0ZlRKd3VSVFpVZXFsQlN5Mnc?oc=5",
-      "source": "The Motley Fool",
-      "time": 1798312682,
-      "asset": "NVDA",
-      "tags": []
-    },
-    {
-      "title": "$104M in Bitcoin Liberated From 761 Casascius Pieces in 2026 - Bitcoin News",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQnpic2JqS0dZc0tqcDBHb0NrVGlhNnV6eDRlcG94YzNfRFFrWVotNldJU29aY0NISGtKbU5McHczbV9rb200SDFEMThuamFBRUlJQkZDR01pVzBlb2stZHpuU0xodnZCRXBqbVAtUXV4SVRaNFlyWElkekdDeDA2NXVQYTRLTk14bnVJ?oc=5",
-      "source": "Bitcoin News",
-      "time": 1798312647,
-      "asset": "BTC",
-      "tags": []
-    },
-    {
       "title": "Tesla Got a Cybercab \u201cOut to a Regular Person Before 2027,\u201d and Bears Lost a Talking Point - TIKR.com",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVUd6Z0Z6c0hId2tCeDZoMjE1Si16MGw2SjN4VE1OVHlwb3k3MmNrdmY2WmQ5cEJoVmszU3RoQmhYMFpOUDlQVWRMRS1iMHVNSGFrTVFkMmJaaTNiR0lQeW1FQ3I1S2lzb0s1Y0xDdnU1YUFYNlgtRGE2SWtZckxNMUNEdlpCNnZELW5YY0h4V1VUZjhuRnNxaTVxUVE1dFREODFMSWtka29sbVN3dFBnSXI4NA?oc=5",
       "source": "TIKR.com",
@@ -66,18 +708,34 @@
       "tags": []
     },
     {
-      "title": "Deal of the Year 2026: Mastercard's $1.8B BVNK Acquisition Takes the Crown - Bitcoin News",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbmpDSEN6UzBzeUpILVFoY2o5ME1wNWtBbjVudHRIc2N2RGhiOGVWNlRXMDJHTXVPWW1fZnpNMFgySGtnWnVEYS1yWURkaHJROWx6cEg4aU5rWG55SXdLckk2cEs1V1RJUlpQekIwX0l0UzlES3lfdFFfdmFjSWNGMzRQVC1iOHRHQkg2MDFseXVoclUyazJCbW1rRy04ckNiSEE?oc=5",
-      "source": "Bitcoin News",
-      "time": 1798312170,
+      "title": "Gold Rate Today in Jalgaon (26 Dec 2026) - Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9UVFBkVWZvcGlCMEFJaGZfQkJPT0RaOXdEYW0zTjJTMFRuQl9ELVA3WTBZM0pFM0VBUnV0MXQzRmRiSnpRS053dU9hV2tHS00zaXotMjRENXZKUkVPRm9FT1FIbkJuQ05PWEFmOExna2g?oc=5",
+      "source": "Kotak Neo",
+      "time": 1798311905,
+      "asset": "GOLD",
+      "tags": []
+    },
+    {
+      "title": "Gold Rate Today in Dimapur, 26 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5QWjZKa2N5QmgwUTBmWFRfek5iM0FFMEEwaVpMY1NKQW1MbURGRTRjb0RPU0NqRDZ0aVVsZ25laDF3US0tYXZWYkVIQU5FVUdYaS10b1RMMG5RWEJWVjJIUlFjVTdtNUFaLW1PWGF4dVU?oc=5",
+      "source": "Kotak Neo",
+      "time": 1798311735,
+      "asset": "GOLD",
+      "tags": []
+    },
+    {
+      "title": "Arthur Hayes Predicts Bitcoin Rally Before a 2008-Style Crash - BeInCrypto",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1LLTRHc3pIZWN6QzJNb19udzAwVjl3SC1LWUlSNVJMc2V0QktzN3lSMzc3aDRrRDdzZE8xdUgwZ1VmOEdxMDcxQ3hRRUVMaFVXYVB0dXVDWlZTa1NTUFBxeWJSZWx3V0FWRkotMlhXRk54S0tNcmxOb3dfWQ?oc=5",
+      "source": "BeInCrypto",
+      "time": 1798311729,
       "asset": "BTC",
       "tags": []
     },
     {
-      "title": "BTC price at 3 PM EST on Dec 26, 2026 - Robinhood",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMXh4ZjZMd05VbDNQcGtkaE9SNm16ZEFYMGJhYnhneGVBZDhPYU9wU1NvS3h6cG00cURkbFpZSzhCWS01VlB1aVlYSzFlcXQ0MkZkMU9XQWIxU3hIamR1bDRXR01JeW1HbkNqbS1ra2pYdkswbUcyN041VUszVkJKODVqWGVYV1RrUWVQQ1BfNFgycTJZdnVoQU5Ib00yMmF5X2JNRTNtVC1IbWZiM3c4?oc=5",
-      "source": "Robinhood",
-      "time": 1798311892,
+      "title": "5 Bullish Developments for Hyperliquid Heading Into 2027 - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeXhNNGltU1B2Rk1JQTZqbWJ5UWczV0xjdjEzX0ltZ1NXbDJrTXUyc2tva3NDTDJDVUEtQUt3MlJoRnd6OEdtZUxOMk1jOU1odDBzMEJXTXQyVVlONDhZT2FMSFlVU2traE9rNWR1dGUzT0xPNWFPMlJJZFJiOGtGSWpwbFlwV2Z5RmJfd3ZLN21LNlZ3LTlJeV9oRV9TN1VPYk53Skl3aHhETm8?oc=5",
+      "source": "Yahoo Finance",
+      "time": 1798311729,
       "asset": "BTC",
       "tags": []
     },
@@ -100,6 +758,14 @@
       ]
     },
     {
+      "title": "Anchorage pays eligible USAT holders more than a simulated public pool sale - PrimeXBT",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUkJfQS1hdGRTTVJqMTJ5Z3lIbnlUTm9KbndKX2NtOGxrcmZKN1laNmZlczJiQnlsVk9lRzNnNVA5enl3dUVLYmdOQ2VmNnZ4cnZHUXdYN2h6cWtwdElDTWh6LWdGdEdwS0lnN2F4Z0dZbUxqd25xdDAxdUNheXI3VXJtRXBaYm5kd29PaVJCVnU1SWdjdmF1MWFmUXY3Z2JmSkR0QQ?oc=5",
+      "source": "PrimeXBT",
+      "time": 1798311709,
+      "asset": "ETH",
+      "tags": []
+    },
+    {
       "title": "Ethereum supply hits record of about 122.33 million ETH as burn slows - PrimeXBT",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTWtrS2FzYnBXUnlzckpLUGp6MGZ3UjNTSjVwTmFTTGllQXF3U3RuandnUU9wa3B6VmpXS1NpdWN3YnJrbVdZcEdhQXB5N1ZEZXZvc2FQQXJzWUY5d0lDQXB3bG5Xc2VQQ3VCTGMtTWU5Nkd5OFZ0N19KMVRob3czcXZHMlAxQW5oYzdzbDEzeG9kdmlMNnBzMmhoQ08?oc=5",
       "source": "PrimeXBT",
@@ -116,11 +782,27 @@
       "tags": []
     },
     {
+      "title": "'Pushing for This Is a Mistake': Hugging Face CEO Cl\u00e9ment Delangue Counters Elizabeth Warren's Call for DOJ Scrutiny of Nvidia Deal - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOa3J4N3hHa2FBeTU4NTJxMENmMjFBMWpybEhPM21VZnBLRnI4TnlDUXdnUXk4dmE4Z2pRNXFUNk51OXQxaEN4dFRCeFEyU0FHbE91RjZsNGlsLXNweU1WSVJOQTR4cEZaWjJVRW5XNWMxVHRwclRzcW5ET3FmRDAwT0swVjBXZlZ1dU5PYkl2R1FzT0dXQzYyNWFsVl8?oc=5",
+      "source": "Yahoo Finance",
+      "time": 1798311605,
+      "asset": "NVDA",
+      "tags": []
+    },
+    {
       "title": "Prediction: What Is a Realistic Solana Price in 2030? - 24/7 Wall St.",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcVpvcXktNGZnbWQzY19uU0xhNGxjTVFuc19nSHZzSTJaUE0yOUo1X0YtOEdzU3JrZXhyTXc0S0Y5WmNxYXptZUs5RGJ1VUh1NXcwTzRUQlpCbXdWbnlfanFsS3NKbXBlNjR2LV80NWRxTWl3NjV6UHdFdzlFOVJrWlFYNFF3Z0pyLWMwU0Fwa1BnbmJJZmhqdldSVVlkYVNIWjhXekd4TWpHQkVnc1NJ?oc=5",
       "source": "24/7 Wall St.",
       "time": 1798311420,
       "asset": "SOL",
+      "tags": []
+    },
+    {
+      "title": "Gold Rate Today in Katni (26 Dec 2026) - Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5CMG1RQWdGM1J1STZTYTg0dWFmdWF0VE9FUmo3QmNHYlQyU0hQR0FyMkVDUHN4dXMxMGpnSVdQLUwyMTIyQnZlOG5TZ00xdWt1SGJmU2NNZVZZMzNHS1R1LW5WcTN4MGxvYVh5czdR?oc=5",
+      "source": "Kotak Neo",
+      "time": 1798311299,
+      "asset": "GOLD",
       "tags": []
     },
     {
@@ -132,11 +814,35 @@
       "tags": []
     },
     {
-      "title": "Bitcoin put premiums fade but remain elevated, Glassnode data shows - Crypto Briefing",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBJVFMzNmYtTnJWNXJSbEdhWDl4WnBWU3hUakpuWldHaTBzVnpMSTc2dFVXOFVLMVRpdHJKTnZTcEdveWxtdi1tTTltOUpJQlNRT3lpRE1GUDVhQkJGS0ZzQkZ4cUJyUEd4anB4aTNEdVQ?oc=5",
-      "source": "Crypto Briefing",
-      "time": 1798310075,
-      "asset": "BTC",
+      "title": "Silver Rate Today in Uttar Dinajpur 27th December, 2026 : 1 KG, Todays Silver Price in Uttar Dinajpur - Business Today",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5mOXRtNm1zRVNIb1hmdUVCQ2FRczNkaXV4STdBSGtrRzFaQnByY05aVFhaMWFVdzVrTDRvNFB1ekRzTnR6dlE4a3dLQ0RyRm5oMlExUkZUT1ZOWFhaSG5KMlB3Nm81SjJNVzFSbjcxcjMyYnZqNVJidTdMVE4yODQ?oc=5",
+      "source": "Business Today",
+      "time": 1798310967,
+      "asset": "SILVER",
+      "tags": []
+    },
+    {
+      "title": "Gold Rate Today in Angul (26 Dec 2026) - Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA3akMyUkRCcndDRFhsVnpfRTJhLW9IcFd5ZW4wR1pnRVlZd3pFb3lwX1YtQUNOeU1CMWxtbVo4R1B3OVMwWDZZQ19RelJpRXptY3hLMl9rdnM5NnBPNmxva2FobVV1QUFsMVYzTEl3?oc=5",
+      "source": "Kotak Neo",
+      "time": 1798310865,
+      "asset": "GOLD",
+      "tags": []
+    },
+    {
+      "title": "Gold Rate Today in Faizabad (27 Dec 2026) - Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1jRXQtei1xQS0yN2xoUTZHbEhpV3hGVkVTcTFKbE90b0pNRW8xdHJqR09UbGlMQ3FpQUVBc3hWRUtCd0lyUzBtUF9HNDZkSGY4U3loV2RYUlZUT3NoelluN3B6SE1pbWpma2tWR1pJVGtFUQ?oc=5",
+      "source": "Kotak Neo",
+      "time": 1798310790,
+      "asset": "GOLD",
+      "tags": []
+    },
+    {
+      "title": "Silver Rate Today in Goalpara, 27 Dec 2026 - Live Silver Prices Per 10gm & kg - Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5GYmJHWlN5WGIyQnJfMU50TGhFbEg5RlVHU3hkODgtNTFLZUpObmFMelhYS3VjUVlsUXN0OFVCSVBoX1dha2tCSlRuSVpMckdockdLOEJnVEp0X21qRzczMWdzSnU0ZEdkSTFhc2ZfTzJXMVhkX1Zn?oc=5",
+      "source": "Kotak Neo",
+      "time": 1798310241,
+      "asset": "SILVER",
       "tags": []
     },
     {
@@ -176,7 +882,7 @@
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNU3NyekxUUjAwSTItWGJNb2RjeVhmMXZrZkQxNHJnUzM1NHItZ3dxLUVDdkxlX3VfV1hSWlBjMXQ2UF90cGpINkd5YWtKRHhmTlY3dXZkUEZWcDNESEJHSVFhOFp1azZpRFBucE9TaG8xWVFuMmVaRTNCSENiQ3ZFY2NMRHdRc1FVTnBrN1RqeWZqSUtGTTh6QWQyS3h4MXg5U0hBV2htNUtROHBsMHFJd1BkYkZDRU9YVFFETDlyeEd6M1lDNUlGSll3?oc=5",
       "source": "24/7 Wall St.",
       "time": 1798309860,
-      "asset": "XRP",
+      "asset": "BTC",
       "tags": []
     },
     {
@@ -185,6 +891,22 @@
       "source": "Benzinga",
       "time": 1798309806,
       "asset": "META",
+      "tags": []
+    },
+    {
+      "title": "Gold Rate Today in Rayagada, 26 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9FWW5qTE4tRExPcHNvQ2NVT1ZuRlFnelZJb2cyY0NFelpHdmZiTmRIQUQ4VjRROU9kMDBvaUg4N3NWV0tqOThJZi1USlJwRTBWbmNuRXRJX0Q3X3djWkFNUXhLUElyUGl0aDRuY3J2WUFCZw?oc=5",
+      "source": "Kotak Neo",
+      "time": 1798309801,
+      "asset": "GOLD",
+      "tags": []
+    },
+    {
+      "title": "Egypt\u2019s 21-Karat Gold Price Falls 3.1% in Second Straight Week to 5,630 Pounds: how 5 outlets framed it - NewsCord",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORjdPU2IxbTkwaUtRczBwbEUwTDRDNFo4RTdTWDRUS3ozWUM1ai1Sa0tBcUZrMjRFY3NSdUpWem1EWTFhUC1xZXNjQ1hkaGhUX25nWG1GSVgwSTZJTzlMVHNWaW84WTc5a0tpNXduci1OMFAzai1rTnF2dVVRUU9XTUYxcHlSaDBHNXB1VUxpM1MyQm1Vdmx5VkNzcm9kQXRKUDV1Yk1RZVQwV3p5NHRaazlKcGU3V1JCakphQ3lpLUs2aFNNdkFQSnVOMA?oc=5",
+      "source": "NewsCord",
+      "time": 1798309439,
+      "asset": "GOLD",
       "tags": []
     },
     {
@@ -204,6 +926,46 @@
       "tags": []
     },
     {
+      "title": "Musk: Grok 4.8 Gets the 1.8T Looped Model That \u201cFar Outperformed\u201d the 1.7T. Anthropic Faces It Sooner Than Planned - TIKR.com",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVVAybmludS1WR0F5V2FqbFV4N3Vkdk5EenJYVVh1WHlMLWswME5rcnpxak92blZRVmE2YmJhdUpYaDVSU3A4SExtZlN4U2g2WlpjU19NVmRJZnNPMnJoZG15ZkQxV0t5M0IzLVZaZW92UWYwT2l4alFrTnpETmlJS3YyZnZRSERrMXN1bzlhZjN1cGh2eEljS2ZQZFVUYXVrX1NpTnZhNGVMNmVxeTBVcXl3WXVtYzdCb1l2dHZKTXBoRUpxNU5SY3ljTmVDZlpVcXc?oc=5",
+      "source": "TIKR.com",
+      "time": 1798309089,
+      "asset": "GOOGL",
+      "tags": []
+    },
+    {
+      "title": "Relief for Morbi Ceramic Units as Gas Price Cut by up to Rs 7 - DeshGujarat",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPS3NHcUZBQWRVQlJuYlhBb3VhVEJCOWxRY2ZBZENoRzg2LWNfTjhuZnhoekxEZUVhRUJrS1BHVTdjaGN3WHFIU2Z5MjZpenlJa2pEY2diUk9BTjNMM0xidF9YM2dPRXFNUHB2VnNyTFFTd01GTXBiZ1NzSXhzUGR5MXBmcTItb1VQZFRncUtsbkFjQThVUFYwSFhOamJnZw?oc=5",
+      "source": "DeshGujarat",
+      "time": 1798308862,
+      "asset": "NATGAS",
+      "tags": []
+    },
+    {
+      "title": "AI Stocks 2027: Nvidia Needs Only 1 Percent Growth - AktienCheck.de",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRENHSF96MFRwS0lvekc1MG9pVlF2c1duLW43VUNIQmtYSTJNN2NUanNiSDlPRGdLVkNIUVRJTDFpRzZtbE5lX3E0d2FhWEpmVVp1R293XzJhZ0FUa0Ezc1VRZkpUaUxNZ2hQc0pnRjNjWVdMV2dqcVJkeVR2Z28xc3p5NjJncmxZ?oc=5",
+      "source": "AktienCheck.de",
+      "time": 1798308692,
+      "asset": "MSFT",
+      "tags": []
+    },
+    {
+      "title": "Silica Gel Adsorbent Granules Market Growth to 2035 Supported by Industrial Gas Drying and Purification Demand - News and Statistics - IndexBox",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZm85RUZTRW94UzRjcW1XZkF2R2FmcDhNNXMyVFhTOVFJWi1qRnFtVktMRjRJMVl3VXVXdUpLUVdCd3RsLUlibjQtaUp3Q3pwa3JoNHZMbTRFendFc3hxR2o2cVo3dnBTM194bWpORmJ5Tkp3NzRIdDM3QklYak1xbE5jOWhFQ041LUppYjNOUzlZdmJUQ0t0ZVhhOVMxOFBsajdrS1ZzNWlwUDhMZkhEUzlFa0lTRTE4NmR4Z2p3MnNiS3gtREZiMkc2SEU3cndnN1JoazB3U0xXRlQzYUFLMnFxNHZLUQ?oc=5",
+      "source": "IndexBox",
+      "time": 1798308683,
+      "asset": "NATGAS",
+      "tags": []
+    },
+    {
+      "title": "Opinion: The Street Is \u201cMassively Mispricing\u201d Microsoft\u2019s 2027 Growth, per Dan Niles. Time to Buy? - TIKR.com",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQTVpdE82LVo1V2t1eEltdlNsVzNTODY4VlZ1OW5LRXJsM1dkVkdUTnp1YVVHRW45Zk9kM1hBc2NiNjlMM3Rrall3eXVVT0Z5T3RjcXN3dk11cGt1QV92bXQzNEJQZXZqazYxd3lPWnVOUU5qVnZvZUVPN3QwMFRtZGtnclZGZUt4NGp1Qy1lR3pnaGs4bi1kVDNwaXlacDJkM2lvWGtFaDRQV2ZZS2gyUFlPdDN6dXYz?oc=5",
+      "source": "TIKR.com",
+      "time": 1798308657,
+      "asset": "MSFT",
+      "tags": []
+    },
+    {
       "title": "Microsoft (MSFT), What Is Behind The Fresh Attention? - Simply Wall St",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNS3RmZzloYW1WWWZKRTdOa21PdGVzVGctRkQ3REJRbG82dGRrYVZRbXgyWUlkQ05vZERBNHFUZlNYX2lQeDRYUHdPT2RnZldHMVBodE1TSUJ0NUNIUEE1SGxLNXlabVhNbFVaUGhldlJHZTlxT3lyYzhqaEtpSlVjbU14Mk9TYkJnRUJ5NnVCSEJpTjgzMFFURUc2VmZBMFdZdk04enQ3SWQzaEQ1bkVHUjJ2YTUxTExK0gG-AUFVX3lxTFB5bmp2VTdKTHk2Nzg0YWdweE51Ym1XZUEwMGRGQzhDTHZ5bFhQNWdIaWJzaUdvY29xUHBaWE15S1pXWVF0VGJKcVBLYWo1eEpjcVBmWFFLMEQzejlVdGJuRS1NbmxscWx5anprVkU0X0RTaU96T1Y3ZlAwaWd5WjVMSjJQN3V0X2FKQ3VkQkwwYTMyQzlxY1N6UUU",
       "source": "Simply Wall St",
@@ -212,27 +974,19 @@
       "tags": []
     },
     {
+      "title": "Silver Rate In Bhadradri Kothagudem Today December 26, 2026 - Business Today",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNHVkVXRMbUdVNWtRWnBGemJveTNsTXQwWEhUMXEzRDdjTlY0bVo0QlA4M010QWs1bnlNMklsYTRDM0lfazR1cjlsd0tuckJfXzZCSFpWMVF1RVQxek5zbHRZem1vX19yeEk4V21hWHQwTE1wNno3RXdQYkJNY3BxV3ZPUHdkMk0?oc=5",
+      "source": "Business Today",
+      "time": 1798308455,
+      "asset": "SILVER",
+      "tags": []
+    },
+    {
       "title": "Has Holding Ethereum Instead of Bitcoin Been Worth the Extra Risk? - 24/7 Wall St.",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYWdfLWZBdHg5Ymc1N2RzYVhFQ0hneHB3UEtSUEptSlh3eXZOeC14OERScE1SRW5EOUd0V0lBRDFDMUgxYUpCNXVuOXMtQmJrTGdmNDhwRWQzaUVRckdpYUdkQWxNMUJKUE9wM2sxMTlZNWstbThTdmw1a25mUjF5NjZ3cGNNZFg3TVZ5ZlZfSjdWR1NzREoyRTVLWldXVDFib2FkQ0N2MXYzX1lULXdLdUVFakZfYXE5NTVEWHc4YThDdw?oc=5",
       "source": "24/7 Wall St.",
       "time": 1798308420,
       "asset": "BTC",
-      "tags": []
-    },
-    {
-      "title": "BTC price range on Dec 26, 2026 at 2pm EST Crypto Prediction Market - Robinhood",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYko1UkZjNVlzbmFhWDFyOFRaam5XLTdTRFYxM2VSOVpJNVdWcjZWWGFIa0lBRlVFZTVxWlRQdVlUSjFPQ2F2MllteWdpR1ZiY0pBTXZEMmxWRDdRN0tUQU1qU1BOdmNWTU5Leko3ZXBWR0hKaHozamk4RkRWTEItOWNNU1hzSjJHTTVJbHJGVWg4VTJNckNOX2w1bzlQZEtPN0lELTAtZVFob0NsY0pzcDVhSjlWdw?oc=5",
-      "source": "Robinhood",
-      "time": 1798308405,
-      "asset": "BTC",
-      "tags": []
-    },
-    {
-      "title": "ETH price range on Dec 26, 2026 at 2pm EST Crypto Prediction Market - Robinhood",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWkZvX29WSk8zdkFvSElrRkZobGJNSlRXOW5Nbnl0YVpWcGpNUU9KS21WNEptS0h6U0hVWFhYai01SFlnU19IOXNmUUNIRmwxNmhGNkRTbWpYZW1sazVOcUMtMWg3RjZJZXNIeXI1YmR5TTlQZ2RUcTlWT1Mxek9VQ2dNUFJoNXdjQ0swcEIyazJ1SGszRjZZSm9KdnJHYnVVMU5vT2xIMGNwSVo2eHk1eWUzYUJuUQ?oc=5",
-      "source": "Robinhood",
-      "time": 1798308405,
-      "asset": "ETH",
       "tags": []
     },
     {
@@ -275,7 +1029,23 @@
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPREQ2OVo4Yzg0M0dyc2FPamhrNTdvdlExZUtCb3N4eXBfUXVKUk9sbFBJblB1eGFTdnhWcVZHaDI2OV9PVldjeV9FU1RDR1FwTTV2eEdmMWFkd0JGN2lXTzN0bTNvR0RPR3UwVmZiZ3ZvaF9EaTd0UkxiMFByMGlqWVUtWkNFSnpMRC1WckZUaHJwVjlhSE1WcDFJbHdwSUE?oc=5",
       "source": "Bitcoin News",
       "time": 1798308000,
-      "asset": "BTC",
+      "asset": "GOLD",
+      "tags": []
+    },
+    {
+      "title": "Cardano would trade near $0.995 if it matched S... - Pluang",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ3hsTmJpekRNeHMyeThZVGdLSkctSkdWN29GTExZUGg2Um5Xb3UzT2VrVmhwMm1WMnc2bTdEM0lOVkg4cnMzTVotQ3N6R1ZaQnctQTZ5NXBrbDJkbENGbmdoTjBYYzdUaUtmaWlZUlktQUZRLU0yR2E5Y0hVa1ZhQmhnU2pUXzVUSlM5ZjBB?oc=5",
+      "source": "Pluang",
+      "time": 1798307916,
+      "asset": "SOL",
+      "tags": []
+    },
+    {
+      "title": "Apple \u201cWill Get Consumer AI Right,\u201d per Josh Brown. Mark Gurman Says It Can\u2019t Catch Up. Who\u2019s Right? - TIKR.com",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdFc3dmpQLURWUmZnUEFSWVBKWUxaeHlDcnN5X3d2OXJnT0lXVjVVOVZjX01GbHdteGI5YlNBZnFNc2x4cjREbHFMSUpZWjJVNnh4SmVwRE8zcTFOQ0FsbFZxREw2X1NabHV3NDZxdlBpV1FXZkM4N09mM2oyUTBHQmRGRXpnR2U0V2xlNnJHM0NWbHBuXzNoNG1MNFpkMVhiT1FULUhmTERSNHc3QWNhMHNjMHB1RHFpZGc?oc=5",
+      "source": "TIKR.com",
+      "time": 1798307611,
+      "asset": "AAPL",
       "tags": []
     },
     {
@@ -284,6 +1054,22 @@
       "source": "Pluang",
       "time": 1798307506,
       "asset": "XRP",
+      "tags": []
+    },
+    {
+      "title": "Broadcom's Dividend Keeps Growing. Is It the Best AI Income Stock? - The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNcndqUEhmS2VzSmpFUC12OXA2X1VNU29HM29lMkZsS3lIb0hxOHJFOWZEZWE2TGpIZmtfdnRvbHhSYVBnYmhNWkNyNldITVpoY3piYnloVFZjQ19rQkRIOGhwNi10T1M2cEh4Q1RtZVhzUkpIaG1tOTZlOXpsNjVpM0lySkNTQUdBNy1yb1hqOV9reERDd1pTQUxkc2xYcmltdGlaanF0XzVKUFRxdGZYQml4X3NkLXU3WDNvN1dRLUZ5YmR4YVlKWjdLb2RWWVpXNy1icUVUa3NmcElWaGxQcU9n?oc=5",
+      "source": "The Globe and Mail",
+      "time": 1798307403,
+      "asset": "MSFT",
+      "tags": []
+    },
+    {
+      "title": "Gold Rate Today in Boudh, 26 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9IeVlISmdlTEliNVpndmlDdExiVGZ3a3NGcVFmc2Y5RjlnNVNmeUNyd1V1RHgtdGJ4UUpqZllyLUhKeU5BOEIzQlBYSy04b1Fkb1J6OU9Rdk9fa3FVeFZZaE9GTFk0cy1Ba2lYQXZn?oc=5",
+      "source": "Kotak Neo",
+      "time": 1798307243,
+      "asset": "GOLD",
       "tags": []
     },
     {
@@ -327,17 +1113,6 @@
       "tags": []
     },
     {
-      "title": "US spot Bitcoin ETFs post first annual net outflow, shedding 133,491 BTC in 2026 - Crypto Briefing",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE14NmI5c2RLNHRCXzZkcVpWbmlTZ2lYMVRURDN0T094ZVFzWGhNY010RFdIU3Zub0VCamF1UE41UEhOcHZMeVUyMlV0WmlLYkk1NENpY0huWDB2V3JDa192cVdFWDF3NjZIbzVTMGFKQmQ4aHMtTl9UaEoxOUZ3UQ?oc=5",
-      "source": "Crypto Briefing",
-      "time": 1798306542,
-      "asset": "BTC",
-      "tags": [
-        "etf",
-        "flows"
-      ]
-    },
-    {
       "title": "Solana declines amid substantial rise in network transactions and ongoing market volatility - Traders Union",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUFhZVUYyYXRsNk5oQ2hiSXdzVzFNY3lfcVlLLV9GTkp6eWVkWkRpR2NER3h1bWgydHN4bFR1RTgwRnZGR3pxUzlIVm1HRUkwN1N4SnIzWUV3azVXNlBBdHdsc05zdmtNeUwta1d2a2d2SmxucDJ1M3lDcEh1bHd5QWJYTkhaVWo3MGgxUDB0YWZ1eldYSjZheTdlQkI?oc=5",
       "source": "Traders Union",
@@ -350,15 +1125,7 @@
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9uTUZzWXRTYUNhYXczNUN3S1RPdEFUR3MySlFKVkhHNXdCeUd4UEQtMngtWEhjT0FPb2wzQXA0QjVkQ3ZLWXNjczhFdFdNdW43NlFqMk9rOEg3a0NlbEQzZXBhajNWMUd6R2hkN1RmX3k4cTJJVFE?oc=5",
       "source": "BigGo Finance",
       "time": 1798306500,
-      "asset": "AAPL",
-      "tags": []
-    },
-    {
-      "title": "XRP Burn Proposal Can\u2019t Stop Ripple\u2019s Next 1 Billion XRP Unlock - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMGRld2REcklwRzBJaGd0bnptRjY5eGpLLURSODNoenFfOXRpbktYa0RzdzNBb1RLZzNFNGJFVmh0aHcwM3hCNnQxdjV5VDI0N3QwMFR3eVJWal9kRTFQbnFnVHR1OUQxVWRWR1RfVkNkcGlXbjR2QXZ6aXpMaUVuZnlZaEZ6WDg1UDhleEpoVGdRd204LVVfckItSHhxOVgtNllBamp4V0lIZmlZekVOS1JoaXlmcDlnVVZmVnVB?oc=5",
-      "source": "TradingView",
-      "time": 1798306474,
-      "asset": "XRP",
+      "asset": "GOOGL",
       "tags": []
     },
     {
@@ -426,6 +1193,14 @@
       "tags": []
     },
     {
+      "title": "Meta Platforms (META) Stock Price, Quote, News & History - Benzinga",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE52VTFoRG1jc3BZdk8zZ3RncUtFdm43cEthQndMRUpxQ25haUJuWlR1TE1PbkhCWUZYSG5IbkJXUjRabDZYeUFMM190SQ?oc=5",
+      "source": "Benzinga",
+      "time": 1798306083,
+      "asset": "META",
+      "tags": []
+    },
+    {
       "title": "USDC\u2019s share of Solana\u2019s stablecoin market fell to 48.3% as SoFiUSD and USDGO expanded. - Pluang",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeUpzRVk1M1IyeUtIbUlfTGxBekk4ajU0ZVBoZlB6WEMtVHhLOW1hQTZ0Q0JNaVVNMURPZGNTX0lmQXFQbDhnYzhnZFVtSkY2N1lnM2tsS0I1TFY0bFhHMFlUSFlVR2VPRE9LWVBQVVpUR1VvelNocTI2eTFxU2h0a1liWFgyOW5XU01iTEVWMA?oc=5",
       "source": "Pluang",
@@ -450,35 +1225,21 @@
       "tags": []
     },
     {
+      "title": "Gold Price Prediction: Investors Pour $3.5B Into Gold ETFs Despite 2026 Selloff - CryptoRank",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPU0hKVlNFSmZPV2Z1SlVfU2VVU3Zmb0xHeWh1eEdVR3lUeXVydDRyR25YZkNXUHd0OG5Ebi1kbmVRNktyTmFmX1kzQTNkbV9MNEl1Q0dDR0ZrZm1CeWFGbFFNOUxJTHRCekJHeVdRb2VpaVd1VGxKMnByTGlPSm1LVEtjX1pPdG85QkFWdEdwajNCQm1sTGxzT0JZckdic0QtTTRKTlBXRjRoX1RXTDFsc3lJSmFmbnV2?oc=5",
+      "source": "CryptoRank",
+      "time": 1798305688,
+      "asset": "GOLD",
+      "tags": [
+        "etf"
+      ]
+    },
+    {
       "title": "Prediction: A $3,000 Investment in Nvidia Made Today Will Be Worth This Much 12 Months From Now - Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLU56dFpLR2tpNUtiTGlVV185VzgtSHJIaVVfbjJyQ0dDRUZJOTNGb3c5YUFiMHNoMzkwYWphWjVLVEdJYWV6QWlRamhKYWh1UjF4THFSMFZLQ0FPSm53QlJvWE43NzVERnV6cDdHaldwX0l5bGFzdDZ1b1FQMGNxN2ZaVDI1c2doTi1CTmx2MENvN3NTNW1YUnJKellxMUt1?oc=5",
       "source": "Yahoo Finance",
       "time": 1798305661,
       "asset": "NVDA",
-      "tags": []
-    },
-    {
-      "title": "Prediction: A $3,000 Investment in Nvidia Made Today Will Be Worth This Much 12 Months From Now - Nasdaq",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcGxVbHkyM3laYWZ0RkpwVW1FUjNBQ25GcURSdDZGOEk0aWhjc0dSTWZRSl9CU2I3TEV1NGpvMmZfRlZwTXFrR1k2Y3VwVmpITkoyY2FmdTVXdm45Qmp1N0ItbF85NTZXVV9DRFJGT2p0R2tVcWRFaEd3Mm5QeVRFTG9HeGE3NVpOUmZ4VjlKSkloNVFOcVJQX25IVHRtUzhnbktnd1RWOFNmcldMWXc?oc=5",
-      "source": "Nasdaq",
-      "time": 1798305660,
-      "asset": "NVDA",
-      "tags": []
-    },
-    {
-      "title": "Dow Jones Futures: Will Market Extend Santa Claus Rally? Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points - Investor's Business Daily",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQjRhYWE3bWFjTl85ZnpLX0hFNlByZHhhRmxCLTQ3c3BqaExFSEQzMDcxVDVfYmx5cENXZENTU05yQ2ZMVWJlX0JZWkdlTERYOVJRV3RpV05BVjFpb3JTR3JRSWJjX3daUWhaS2FNckhpOUtOVHlpS3NMZ2xOM1hLN0VUb0RsSzNDUnZwaDdLQ2hNM2NjcHMtU3Z4dkdDSjViM09EQUJDZ2pqZHJnOENUQVktU2ZqYzVWTGJZdTJPM25WR0pYX2pNVEdiWjdEVmttX1RpcXNR?oc=5",
-      "source": "Investor's Business Daily",
-      "time": 1798305600,
-      "asset": "AMZN",
-      "tags": []
-    },
-    {
-      "title": "Rising Cooking Gas Prices Deepen Hardship For Enugu - LEADERSHIP Newspapers",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42NHQ0cl9VV1oxT0FZOVhuZWFGODJsWmxtN2JJeWQ3UGotei1xajV0QnR0MTdTVkRlbFdMdVZETkVTUlUtWnBKazQ5RV9CZEhZdTNOamZTZl9IMzF2SlpxWVRWTFViZDhxYkFEbjBhc1c2MHRQZkVocFBmNVpIZXc?oc=5",
-      "source": "LEADERSHIP Newspapers",
-      "time": 1798305505,
-      "asset": "NATGAS",
       "tags": []
     },
     {
@@ -530,6 +1291,14 @@
       "tags": []
     },
     {
+      "title": "Silver Rate Today in Greater Mumbai 26th December, 2026 : 1 KG, Todays Silver Price in Greater Mumbai - Business Today",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9CUlFCSENINnN5SXBBWmFhNUZtdElRZ3d0a1dkWHdZSmFPa1I2dU8xekRnYU9rZENwSUExOEJlNlU5d1VNZk12T0NpWGVZSWNOYnNtdkZGcndEYWFzX0Y4OWNfdlVxaEVHcWE0ZmFiVThSQzRKbUZuY3BsVG1WQnc?oc=5",
+      "source": "Business Today",
+      "time": 1798304978,
+      "asset": "SILVER",
+      "tags": []
+    },
+    {
       "title": "XRP Community Debates Proposal to Burn Ripple Escrow - Peradaban.id",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8zQm4zYWRDd2duY1piUnVzZ1RsbEpmQUw4M0VGdHRUV1MzY1djQWhVcWp3RkllZjJJLUpHSlFhNFBpMGtFcElxdWg3TDhaRDFXWW5NN2otOWZjSFZ0U1c1aGVycFY3dw?oc=5",
       "source": "Peradaban.id",
@@ -554,11 +1323,27 @@
       "tags": []
     },
     {
+      "title": "BTC price at 1 PM EST on Dec 26, 2026 - Robinhood",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOa3RHVTdmTzBBTDZKTmVQb2poVHdzUDBTT1lFbU91Q3kxNUxIS0hWdzVGbE9KYjdOUmV0NnJKZU5lNUZoT2VGdFg5Nm1fcTNveC1ueUthOVdYcGxxSEFDUnRrSExZeS1xZ2tsVURRSmd0TlBiaElhM3ptTC1PSXd5LXBxdGdRb1R6VE5RUzNIZ2Q2SE9GendTMGc5Z1Y4QVdxZ3daeGVpaDFmbVhXVWkw?oc=5",
+      "source": "Robinhood",
+      "time": 1798304676,
+      "asset": "BTC",
+      "tags": []
+    },
+    {
       "title": "Circle\u2019s USDC falls below half of Solana\u2019s stablecoin market - PrimeXBT",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMG9PbHdfRnZZZ3l0eno5c1AxR3UyQUozYTJqSHU4X2xSdFQ3NDJIZzJaYTM5N0w1QjBPMWE0WjRMQmowX0xGaS1RbDBXTndLc1NmekdZejdSaTZLM3k3UFNfQjZ1SmsySF9sdkVqSG1EODdrZUZsSDdycW1vVGRVMTVqM2RScG8tMWpYVldB?oc=5",
       "source": "PrimeXBT",
       "time": 1798304508,
       "asset": "ETH",
+      "tags": []
+    },
+    {
+      "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1 - Decrypt",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcWx6ZEtSLTV1YlhYcVd1QWlzQmhfeHJ4a000Y3VaNjMzUENkb0xVU21EMTl3dS1IVGUyVE5QRW5ERU9FRUNIWUxHOGc2aXBkNXI1ZHVtdlZNOGR1VlgzeWZRdkR5dlZKRWVfMUxsZUJnd1QtZ0VqcmlISmJMUUNNTUR3?oc=5",
+      "source": "Decrypt",
+      "time": 1798304463,
+      "asset": "BTC",
       "tags": []
     },
     {
@@ -570,6 +1355,14 @@
       "tags": []
     },
     {
+      "title": "Prediction: A $3,000 Investment in Nvidia Made Today Will Be Worth This Much 12 Months From Now - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdmNWcjBtNEJudHNRX01BSldHTW92a0JKSXFTV1NjMnJJd3FPclJFZEI4akFmRFc4NXBEb3JKM0hkaDNYX2V5a3ZHZzNucl9QXzJpeUZxWHNYYXlYMDM4SVVmRGQ0NzRvVFl4Wk1lQjFVdkxkMVZ0eTVLN04zb29vTW9YOERHUGtQaFJTU1BKRXZrWmhuVW9jV0Flb1JscVpaZXNUNDNLOVpWeUwtZW95RU9QNC1yRFBhSzNRbWt6cGVfZTlOWjFrSVdOeG5BN05IVkFfTWZ3?oc=5",
+      "source": "The Motley Fool",
+      "time": 1798304461,
+      "asset": "NVDA",
+      "tags": []
+    },
+    {
       "title": "Alphabet vs. Apple: Which Warren Buffett Stock Is the Better Buy for 2027? - The Motley Fool",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOb0EwckFTSUhZbVFwOEVlbV9kcnVBU01BaC1mdWtNUnFDNXBNZk91amlmTF9CTEpaMkpRZkFCbnZEbUdBSjRqRkJJTUJCM2twQmhsbVVxM1czR1gyR1V4eENaWTAtOVh5ZXZUZGQ4SWE2MkJCWkxYa0RFWVpjdXNEcXl5VFFkdkVLS2pkdkY4Mi1BNDJ4cE5EQW50Rmp4ajNpVFZsWko1Y1dpcS1HdUNGNmNIcUQ?oc=5",
       "source": "The Motley Fool",
@@ -578,11 +1371,11 @@
       "tags": []
     },
     {
-      "title": "Bitcoin hashrate slips below 1 ZH/s in one of its deepest drawdowns - Cryptopolitan",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9VTFBBVnZ4UjJvak9qTHJVSktEV2NoVlZ2d2gwNGhEOFFsTlFJSXlfRThTOGxIbWIyNno2eWNzSVgxaktRd2xNaF9iaHhQWllKT0tpYnNUTF9lSk4taHVrSjEtT2NkLUtJLWl0VzNiZVZmVkpUZUNCMw?oc=5",
-      "source": "Cryptopolitan",
-      "time": 1798304152,
-      "asset": "BTC",
+      "title": "Weekly review of prices for Azeri Light, Dated Brent, and Urals - Trend News Agency",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5WbHg1QUJsM0pCeGlXTmJWcnE2Vjdob0RLQU83U2YtamRXSkg4azNic3gzcVVVRVVPOVM1V1FlZ01JZkRSbE1JLU81ZjVVMzI4V1RiMGN1bw?oc=5",
+      "source": "Trend News Agency",
+      "time": 1798304400,
+      "asset": "BRENT",
       "tags": []
     },
     {
@@ -614,14 +1407,40 @@
       ]
     },
     {
-      "title": "XRP or Solana: Which Has Benefited More From ETF Demand Since Launch? - 24/7 Wall St.",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYzBCVDFSdGRodzI1dks5bUNJX1JzRnk4blhobEtkRkwycnpjZzVmR3dUblY5Q3FTeW9wOV9JZ1hRNU5CZ3dnNW9IOWdnd2ZyMlZnWklnR3FtYWVWZUVnX3RBUmttclBtM0haX21uOW92T2RlampJVE9yVS1LY0pmb2pJU2F0Q0twenI1aGQ5WkRDbEVTeExUSUtKTkgtWGw1b09ra0ZrQUNmbjhqcFE3clBEazRVMzNYNHFEUEd5cTBreVRK?oc=5",
-      "source": "24/7 Wall St.",
-      "time": 1798303980,
+      "title": "XRP or Solana: Which Has Benefited More From ETF Demand Since Launch? - AOL.co.uk",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdVJWczQ2NzVjXzRTZXR1c1BYQTFCanlXc0hMZ2RuNEdYbVMyT3I1dFVYdFJYaVFJeUFnejBnYjM2Smo5NzNuYkM2V01ST0RsQVBXRzFfTXMxVkI4TmpUY1A2cUNaZk95eHktWmlzZzhkRFFvTEIwa0c1dDc5Q2pkXw?oc=5",
+      "source": "AOL.co.uk",
+      "time": 1798304019,
       "asset": "SOL",
       "tags": [
         "etf"
       ]
+    },
+    {
+      "title": "XRP or Solana: Which Has Benefited More From ETF Demand Since Launch? - 24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYzBCVDFSdGRodzI1dks5bUNJX1JzRnk4blhobEtkRkwycnpjZzVmR3dUblY5Q3FTeW9wOV9JZ1hRNU5CZ3dnNW9IOWdnd2ZyMlZnWklnR3FtYWVWZUVnX3RBUmttclBtM0haX21uOW92T2RlampJVE9yVS1LY0pmb2pJU2F0Q0twenI1aGQ5WkRDbEVTeExUSUtKTkgtWGw1b09ra0ZrQUNmbjhqcFE3clBEazRVMzNYNHFEUEd5cTBreVRK?oc=5",
+      "source": "24/7 Wall St.",
+      "time": 1798303980,
+      "asset": "BTC",
+      "tags": [
+        "etf"
+      ]
+    },
+    {
+      "title": "Gold Rate Today in Sitamarhi (26 Dec 2026) - Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1PSEVoeTdEUGF0czk3SXpCU3JXbllmdWpGMFVLVTdpaF9nYW04ZDZsYWR1SnhxZWdaS2E5SXVEb2xsS0l5alFaOHR5TllKbUVraHVhZmVLSWo1VDFLSUFncHFtQUFBU3RZM2NGbDFIUHlCTGM?oc=5",
+      "source": "Kotak Neo",
+      "time": 1798303745,
+      "asset": "GOLD",
+      "tags": []
+    },
+    {
+      "title": "Gold Rate Today in Raebareli (26 Dec 2026) - Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xS2dHQkQ5TDI0S3ptWkticmwyY1JVVXN0c0VpNVliZjNyaUxIWnlRTm8xNkREejVmek51YWw1ZndhYi00azBBRlBQenk5WE5seXd6NzQ0dDk5RmhuSk9VQXZfS3l5VTQ0eUxxV21VUHZlVnM?oc=5",
+      "source": "Kotak Neo",
+      "time": 1798303723,
+      "asset": "GOLD",
+      "tags": []
     },
     {
       "title": "Silver Rate Today in Jagatsinghpur 26th December, 2026 : 1 KG, Todays Silver Price in Jagatsinghpur - Business Today",
@@ -647,22 +1466,6 @@
       "source": "CryptoPotato",
       "time": 1798303500,
       "asset": "XRP",
-      "tags": []
-    },
-    {
-      "title": "KOL of the Year 2026: The Crypto Personalities Whose Takes Shaped a Chaotic Year - Bitcoin News",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNUNKTDNDdlY2VDdjOE1DR21iZFVEbEh5YXVoUS1veTdXU2RscC1ZaXB5TDZUQ1Z2R21EUGloSFROMEVBM01ZSnlvWV9FZG4yVy1HUjlYS243NVBXYktKMEVubGNyZDdpMW9KZXpNZ2tPdG1IdjM4bl9OX3k1OTN5VGNORW9WbEUzMXBZQVRGRXc5dEtidFZqT2hBYU9VWlUtT0FJdg?oc=5",
-      "source": "Bitcoin News",
-      "time": 1798303274,
-      "asset": "BTC",
-      "tags": []
-    },
-    {
-      "title": "Chip Index 2026: Micron +166%, Nvidia -24%, Credo -35% - FourWeekMBA",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBrcFpzOUdGUHZPLTVwcDgzRTgxTHdVbVMxMVZLNXVjVFk0TXlHREVIRmJfMmJmOUJrTGU3MWtVSnpsdjVSMFZpU2J4YlhaOGEwc1dtaDhCcG1VT0pSVmJJeURzRWFieVFfUUpYa2xKY2pSVnJfdGc?oc=5",
-      "source": "FourWeekMBA",
-      "time": 1798303027,
-      "asset": "NVDA",
       "tags": []
     },
     {
@@ -740,7 +1543,7 @@
       "tags": []
     },
     {
-      "title": "Bitcoin ETFs head for first year of outflows: $7.45B - Cryptonews",
+      "title": "US spot bitcoin ETFs head for first year of net outflows after $7.45 billion exit - Cryptonews",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVWhnNXhlbHJCUjFOQkF3QTdMUUVBZ09ZRW80QjhKSG84dzFGdk5UTWVJdVo5WlBrZXhQV09OeV9lTGluZGQ2ZDF1dXI4RWlVUXRCcnRDUUVucWZCVGhhanRiNFZWY1dseFczSmktMmI1emtxSmQ1ejEybS1nZHlZWHhIcmt1Zw?oc=5",
       "source": "Cryptonews",
       "time": 1798302590,
@@ -756,6 +1559,14 @@
       "source": "24/7 Wall St.",
       "time": 1798302540,
       "asset": "BTC",
+      "tags": []
+    },
+    {
+      "title": "Crude Check: Bears thwart recovery - BusinessLine",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYl9CdHVkenU3Q3p6bG9oR0dkMFdRSFdJUXlma19ZTmtucm9xdXhSbTlfeEF3eGVSYldRdXdXdXRoM2pVZWVpZGdqNEVWUlozdC14ZlZpbWJpTHJja0h5eFZtUEE2MXIydE16RTdCWGFUMGVvNGd2MEo5VnpTZE80V21jN25ST2xKSXphdWdyMU41T0FtRm85MTF6UDNaYmRwaTdEUldIcGV1eVZQb0dWNm5EY0xoeVlaSlHSAcABQVVfeXFMTVNHQzZ2UzhpbnpoSFRLaF95RlJxNDBuV0Z1WEpJbUg2TnNXMWlFdW8xRWtQWm5wQWJVYkE2YWJ3d05PVFk1QzY5UjBGQjFrX2pLYUVVcTJGLVg5dUJPelRlZHJjbmszeDZiek1RczVIaHVlNHhrb0llMU43dUg4WWE4TGo0VnZvMTNOd3Ric0dmRm1PTHRSNlJ",
+      "source": "BusinessLine",
+      "time": 1798302468,
+      "asset": "BRENT",
       "tags": []
     },
     {
@@ -783,22 +1594,20 @@
       "tags": []
     },
     {
-      "title": "Finland\u2019s plan to automate crypto taxes has one big problem - Cryptonews.net",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE02a0Z4Q3djeFh1WFBVZG5NQmlweUNlR000alJPWGZwOHZaa3dMTUJvZmlNNmlTeFJPa2l0Q1RvYzlsel83TmZtRjFzVFdPVEJMNUVyNHp3?oc=5",
-      "source": "Cryptonews.net",
-      "time": 1798302031,
-      "asset": "BTC",
+      "title": "Silver Rate Today in Gaya 26th December, 2026 : 1 KG, Todays Silver Price in Gaya - Business Today",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8tc2dwOTBVTG83c1dlaHJxcHh4czF6d2FNRFdvckhTREZrRUxkeWFxdy16cXB6dzlDN1NJZ3dVMFBRNkh3ZzRWN3I2aDZ0eUJjWmZwa3Vsd0pzcGdQX3N5YWZUbnhna3dJUXdzTWtYdklIQQ?oc=5",
+      "source": "Business Today",
+      "time": 1798302173,
+      "asset": "SILVER",
       "tags": []
     },
     {
-      "title": "Bitcoin\u2019s biggest whales sit in profit as mid-sized ones catch up - Cryptopolitan",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9qWFpJQ2FGUFpiSzU1TGpkbzNxck1ja18wX3dhV01GVnctN2lacHBjSzVJcHpLWXNZQ2dJVGNsMWlaQUZ0bEFLMTJRYnMycTZNbnFOeTM3ejBEelJnWXBYek1nZGM2dzNzS0ZVbmlSZTZmLW5hM2FTN19nVQ?oc=5",
-      "source": "Cryptopolitan",
-      "time": 1798301722,
-      "asset": "BTC",
-      "tags": [
-        "flows"
-      ]
+      "title": "Gold Rate Today in Meghalaya, 26 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1yVWFqOXpDNVFOSVdScmUxelNwNnJ2S05hQ2NtS0ZSUTBHTUMxTFpwazVZRmVMaHplcktBTGxwRmRFREM1OHdmRmI3V0FFdWtKQVo1bHpiWUJLSVF5TFpmb0sxTThudC1CNHd2blRseTlId0U?oc=5",
+      "source": "Kotak Neo",
+      "time": 1798302010,
+      "asset": "GOLD",
+      "tags": []
     },
     {
       "title": "Google vs. Microsoft vs. Amazon: Which Stock Could Benefit Most From AI in 2027? - Coinpaper",
@@ -806,14 +1615,6 @@
       "source": "Coinpaper",
       "time": 1798301643,
       "asset": "MSFT",
-      "tags": []
-    },
-    {
-      "title": "Trump Crypto Wallet Investigation Traces $366M in WLF Payments to Trump Family - Bitcoin Foundation",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPanlVM0ZIbzNlWmIxakNfZ3YwX014NmN5VDdkNXhJSFl3Q0tVN1hBU3VWeno4ZTRwYVB6TW1ha3ZxUzlsTU96RGRtTnVxWnpfLVczV0tOMWFReHJEeUVrUjNKVGFzRWVlYzVJcDMwX0t5OHI2SGNCZmxWa1FjTUFDZDM4Zi1NMHEtQ1FHMzFzWnZxb2RQeTljQlp1ekdCS3Z4OERmelJVakp2UnNLZVA2YThlQUxqVlk?oc=5",
-      "source": "Bitcoin Foundation",
-      "time": 1798301641,
-      "asset": "BTC",
       "tags": []
     },
     {
@@ -833,6 +1634,32 @@
       "tags": []
     },
     {
+      "title": "XRP Stays Near $0.80 as Musk's Grok Forecasts a Quiet Start to 2027 - BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42cVpubVI3Qk5KTEFuejVOc3RsaXFDeTNrMWZxeW9fQ1YwV29mNnIyYmttR3NzOTFZaEt6Y1FNcVZqZWIzekpsd0xLYWVFMlZnSUlXalhIZ19HVmhBZ0RPQVJQNm1VczJhblZZbTFHdGlXa0Vkb1E?oc=5",
+      "source": "BigGo Finance",
+      "time": 1798301100,
+      "asset": "XRP",
+      "tags": []
+    },
+    {
+      "title": "XRP and Solana ETFs drew $1.22 billion in 2026,... - Pluang",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdmxhNnlJUzlORzBxUDlDUnQ1SWR2LUtlYnZwaW9NRjZVMGVESWx5WHpDbTFKMVU5UGxBV0FHUnNFaVpMVVg3akxRS3E5dHpvQzIxTS1yZEdqczFrckNJYmdvamk3ZmVoZURXQ2JXY1lXcWVsaTFTeUhLN2VfWjRLMDRJaDdqaV9zVzlpUlVUWTN1QQ?oc=5",
+      "source": "Pluang",
+      "time": 1798301047,
+      "asset": "SOL",
+      "tags": [
+        "etf"
+      ]
+    },
+    {
+      "title": "How Reliable Is Bitcoin Options Max Pain for Predicting BTC\u2019s Price? - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdnNZSHdGMnV5TEx3M2xhSDNEYXcxSkRMZXNyZ21Eai04UGdBSWpwRThnWVBRdTJhWkNfT3h2c0NiODN3aDM4NHJVLXJRd3h4UXVvUURlak41Nl9NWC1hQWx0eG9HYmNOTWNodmptTEM2Mld0cGRjSGNBbHlNemFWZVE2ZlBvczdaNk1zLWloVUZZaXNWT19RRWJsUGMxMG9C?oc=5",
+      "source": "Yahoo Finance",
+      "time": 1798301023,
+      "asset": "BTC",
+      "tags": []
+    },
+    {
       "title": "How Reliable Is Bitcoin Options Max Pain for Predicting BTC\u2019s Price? - 24/7 Wall St.",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeGhVa0xxaV81b0RrelBIWDVhNjhHbmt3TVI3aFE2eVh0MlZuYVd1c3NieTZHQnhqVDFBek9RUUFtVHViRTFwaEZrNlFwbnEwVnhmVnd6bU50d2R2a2ZhQ29qM2laaVNncnRKWWJlcE5Ed0lnbURYTkxIaXllRGc4RTcwcVM2N3JRMGloZWpma3hZWmp0VmNHdk1KVF9fWVhzajM2MndZaVVmWlJnUFdwODJQRFdKeUxkRUJwakxfNzM2YkE?oc=5",
       "source": "24/7 Wall St.",
@@ -841,19 +1668,11 @@
       "tags": []
     },
     {
-      "title": "XRP price at Dec 26, 2026 at 12pm EST Crypto Prediction Market - Robinhood",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeG5QWjBnOHFmTEtGQ0FHc2tveEtvdXhGdmQwdkpSOUFtX25YYlJIVFliSkllOHdNa091OHNOMXRwS3ZmLW5zS2R5TWJ1cEZnM0ZQcF9pbmxiMjQwNWZBaHJscFFPeVVTVlpKdTBTQ3NVZERVNW9YS3VMR0pLWjVrSENiVGE3ekZjNzB4NzBNS3ZXRlBrZkpOVjdlYWdkTFp1OTNzMU5uSllaeTk0UHFJ?oc=5",
-      "source": "Robinhood",
-      "time": 1798300943,
-      "asset": "XRP",
-      "tags": []
-    },
-    {
       "title": "Six of crypto\u2019s 10 biggest buyback tokens fell in 2026, though all beat Bitcoin - PrimeXBT",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOemg5NnppZE5ZLWhiN3FzX2ptOE5VcnVGNGJjUy1BNkkxSjRoRXlseW5TV3gzOVhOTUVrTElBaUQ5bzM0MG5GOXFzY2d5R3hQbHJuRUdoNDFEZ2EzX2xSS1FBY2FzdU4xOHdaVUpqWEUzZHo4YjJ5N0JpOUN1VHROT3hnYzNkZFdfZDY0eGxac0RLS3JMVDdnTlRIQ2tENS1TVW91dzM5UQ?oc=5",
       "source": "PrimeXBT",
       "time": 1798300926,
-      "asset": "BTC",
+      "asset": "ETH",
       "tags": []
     },
     {
@@ -884,18 +1703,10 @@
     },
     {
       "title": "Linked to Nvidia\u2019s Top Job, Arm\u2019s CEO Is Now Up for a $273 Million Package - 24/7 Wall St.",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQbXZ0ZV8xb2FJQ1ZobDkza3lyRFQ5S3hYLXhwVzVOcEVEQklPRC1TaUtEY2dQTFR4ZmpqZFppUzJDQmh0NXNCVHBaaHBVUUhhVHA1UXAtVEUzbUNFbDUzUVN3WEtGZ2JjYWkwNDd3YXJaZUtERTZzbXlHRkowbU9uczVLNV93NDZlV3RaTzVfTWtmMmlnVXhWeTJSTUl2VUUxTE94Q1B6cUVZbFlXb3h4YmtrM2JLaGxuc2ZlNWZ5NXV6c2NodUZYNU9lNkFHVzJYVFlYcnJaQmRWaFdmdGpUMkNpVQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOajQtbEFjbXZRSHFvVDNLTHhjVXpZRV9nUDFXb3REZHlRVUM4Q2I4TDZOOVRKQlJaYWI0WDlPTjlHWm5oVWxleUNFSDItM0Y5VW9BUUVyeDZoajItc3g0ckZRSnFNaFcySHdVWTUzenBDaDZXQ3RtaThycGJEQllVcndHTG5NR3ptTXhFeExEVWhJb0dpZzZDVzd6NlQ1QUdfR2RrQ3FvdjJYTDNmMVBhZTZ0UlM?oc=5",
       "source": "24/7 Wall St.",
       "time": 1798300620,
       "asset": "NVDA",
-      "tags": []
-    },
-    {
-      "title": "Apple \u201cWill Get Consumer AI Right,\u201d per Josh Brown. Mark Gurman Says It Can\u2019t Catch Up. Who\u2019s Right? - TIKR.com",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOHdHQmlra20zMWR2OFR5V0RjNmhKTWRwWmF3bEZOcWJycnJEUVgxUkZsakExRF9tTHRDanY1UzFPS0ZkT21KbVhRby1NQk1LTm9PLWxwRF9BeWR5YUFPcFdkQjZSVXNJYjBEUEFPYnBKMVFGNHNvendoeTkwdmxPZ00xbkVrN18zWHVVNnQxYkZqT3FabFJqdFQ3NDNZWmpsUW81M3N5aS10OEI0WUEwdERuUG1MOVVpZlF3?oc=5",
-      "source": "TIKR.com",
-      "time": 1798300613,
-      "asset": "AAPL",
       "tags": []
     },
     {
@@ -907,6 +1718,22 @@
       "tags": []
     },
     {
+      "title": "Gold Rate Today in Balaghat (26 Dec 2026) - Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE03YWF0alI1YURHWmctdzVUZWZkQmR3QnV5SUJCV3NXTWRXMEg0eVoxZHhPZmQ4TW9fc3lWNklBUWdFa082bURBbVFHSnA5NmFCaDFJOHVjSm92YTFxbUM2a25HYmNGMHIwZHBDZjBtYVRodw?oc=5",
+      "source": "Kotak Neo",
+      "time": 1798300607,
+      "asset": "GOLD",
+      "tags": []
+    },
+    {
+      "title": "Indonesia's Antam Gold Price Rises to IDR 2.479 Million per Gram, UBS and Galeri24 Also Strengthen - BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Zc1RwSVFQM0puZ2gtSTJyck5IWlBNZmdQeG8wVTFfZjhfTEc3RXppelFhaDl2U2pFQ19uTWI0TW1yMnFKRTZkQ2N2S0dlUUJaMUVuOGFkTVFFeS1qWmxBYmo2ZGN1ajA3czRtMWxkTXRrNk82blE?oc=5",
+      "source": "BigGo Finance",
+      "time": 1798300500,
+      "asset": "GOLD",
+      "tags": []
+    },
+    {
       "title": "Gold Rate Today in Bankura (26 Dec 2026) - Kotak Neo",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBTUGtBWm9acy1IdWc4eFRnc0dxeElQMF9KRG13bHhibFVBVTJHejRmWWNKb01MdTF4YXNJX1lQdTRoYnJjTUJ4cl9wamtWR1JNeWFJWUF5Z3JMSUxGdXBVcXRESWpnNk1yMFdtMHVSZ3k?oc=5",
       "source": "Kotak Neo",
@@ -915,19 +1742,11 @@
       "tags": []
     },
     {
-      "title": "Crypto Hacks and Quantum Computing Fears Are Growing. Will Your Crypto Holdings Be Safe in 2027? - The Globe and Mail",
-      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQZkp2cTZIYmdUbW9oR1BoQ1poOXh3UUtfVnRNZmF3RXZtOXVRZjFnX1F0UHhoclkxeHlZX0ctYm1iWEVBTkdCY3JTblA3N1hGejg3UFNtT0RIakpGQzJNbVJuWjU5b0RXUnBKNEJ2LVNzbWtsQUNTazVfQ3NUby1jSUY3RG1JdTh0eU4yc2toN3RJRDBtS3pIbW8yaGY5UUkzVnk5T1ROYy0ybHdpaFFFZV95dEp1VGhUS0dYQUdpMHFUa08ybEduWVUyaHNpUzVTcVhVZVY2ZmtDZ0gwcng0T0tpQTVyLWMyV3pDTnR0RzhJWXVFR050Ny01bGFhR25zenlydXEtM2hIQ2c?oc=5",
-      "source": "The Globe and Mail",
-      "time": 1798300459,
-      "asset": "ETH",
-      "tags": []
-    },
-    {
       "title": "XRP and Solana ETFs Are Defying the 2026 Crypto Bear Market - Coinpaper",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMlJfay1IVVItSFg2N0I0OVZ4S2J5SS1vTTBWc1JxX1otajh4a3pOdlRacWZJSkp3NEZtLUF1QldMQ1pETnpmeVBjeFRVUTA2MWQ5VmhnUFlJTkZZbFBla2lGMEJWUnozODMxWjIzdmZ4YTZzQjdGT0NmZWc3aFdldWJFWlBmS1loZjVkMUREOGR1QQ?oc=5",
       "source": "Coinpaper",
       "time": 1798300442,
-      "asset": "BTC",
+      "asset": "SOL",
       "tags": [
         "etf"
       ]
@@ -949,11 +1768,27 @@
       "tags": []
     },
     {
-      "title": "Gold Rate Today in Arwal (26 Dec 2026) - Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE53X3FKSk5rNjc4SXdnSWRWUlozaU9Od1RvbFBpaGZLSDRDLU1xc1d0RmZ1MU1GV1VtbEc5Zi13S2FhMlFlRE1QVmlRdkpVOWdjQ3VhQVBCak5vc2RtN3JrYlVRMkhtdU1HVlFmZERB?oc=5",
+      "title": "Silver Rate Today in Azamgarh (26 Dec 2026) - Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5TNmlGN3U4QUdXazZfVVVrUGlVb0xGY0xDOGF1dlFCeEJPYlZ6ZllkZUU4XzNaMFMzcmNMUURxRWJfaHJmWWxlWUFoTExaS0tkd25zNEpody1PWEtqaHVFOHJDUzg2Q01EVG0xSXBEWXlIbEV0bERN?oc=5",
       "source": "Kotak Neo",
-      "time": 1798300109,
-      "asset": "GOLD",
+      "time": 1798300182,
+      "asset": "SILVER",
+      "tags": []
+    },
+    {
+      "title": "Silver Rate Today in Kannauj (26 Dec 2026) - Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ySlpERng1cG1qOGhSV0VESnJWZDg1Sm4zRmZpQldKUXYtd3NKLUVnTDNsX25CeG1UdW5XSl93NkhEVWpxOVZLR09weHBPaEctaERFY0hwbWVwNU5PZEI4djMyQUlhZkZkQVJiaHljNVRFQXlaSXc?oc=5",
+      "source": "Kotak Neo",
+      "time": 1798300167,
+      "asset": "SILVER",
+      "tags": []
+    },
+    {
+      "title": "Tesla\u2019s FSD Is \u201cStill Level 2\u201d After Twelve Years, per Jim Chanos. That\u2019s a Problem for Tesla\u2019s Robotaxi Valuation - TIKR.com",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMzlRSG9SQkgxZ1hiV3haOXhXODZvY3VwN3VfdDVyTFBuZExSYmFIQkNudlA1c0FpbWRxRkFIYkVnMHdnMElvUlhUc2FsMTFuS0tReU1panZxV2tXdV9rYXViUHNKTk8zY0dzS0V6ZDlyZDNmNXBYYXUtTFh0c0JQNjZod3ZMMnVkY2UzNmlOWVR0NDlDTEU2UUQ2RHppZlZjSmtSU29PdGtYTnJWVVc5U1ZkQ2F2VE5nTENLdW5kLWtDdE1SWXhrWVFRdE0zZw?oc=5",
+      "source": "TIKR.com",
+      "time": 1798300121,
+      "asset": "TSLA",
       "tags": []
     },
     {
@@ -975,11 +1810,11 @@
       "tags": []
     },
     {
-      "title": "Apple Made Twice as Much Free Cash Flow as Microsoft, Meta, Alphabet and Amazon Combined - The Globe and Mail",
-      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPdkNINERILUFnaVVIZDJCcTFOZWx5XzZYSE1TR3Q5c3JsV0txNUpLQnFCSE85LUlKNXBsS01KZ0U5YWJQMkMyQ3RWVHRoUF9mak8xbEFkV0Fldl8xSTVjbGQ1NjRZX3ZOUjJNeTNVTEpubk9QVnNLTVpTdkNCQk11OEgtdlV2ZHhESmVCZkdmVmlfcWpfNUlLYjZtSlJsN2lsRjFTY25FV2xLYXJQTGVsNWFaRGllaHhySmtrVThWbi05d0tuRjNqX0QzX3FFYmVaT0gtMGxqdGhWM1laSkl5Z1hnYVZYLUV0RGdfY3pSMEdzeGRHMkNVSXJlRUhxX0lq?oc=5",
-      "source": "The Globe and Mail",
-      "time": 1798299894,
-      "asset": "MSFT",
+      "title": "Gold Rate Today in Dhanbad (26 Dec 2026) - Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBoTnptM1dpU3diV1hiUXF1dXJHeXlsZGdhLUpoMlFHYjN5Ty04ZU1LVkdrd2tpcm85SExtMHNkbm56U1dobXUxYjA4ZDFiaU44UnVwbWdkVXQyYllQaTlhT2x5cGxvOWFyY00tMzNOTTU?oc=5",
+      "source": "Kotak Neo",
+      "time": 1798299885,
+      "asset": "GOLD",
       "tags": []
     },
     {
@@ -988,14 +1823,6 @@
       "source": "Bybit",
       "time": 1798299837,
       "asset": "ETH",
-      "tags": []
-    },
-    {
-      "title": "Does the Golden Cross Work for Bitcoin? Every Cross Since 2019 for BINANCE:BTCUSDT by MyCryptoParadise - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMDBydWd1UGY0ZWtxaFNoeV82VjRlQldaVVVtNzFaTlhHTDdsVWRJYTZkTy1IQ2xyMlpDZTRsYXdLc2ZZRlF3TElFckl6YVFGQVVIeEZnWW9PZnI0eVRzRm5uVFJmanpLaElwbE5fT2dBWElxNXZHVFUwcGlGTnZHLXJNN3lUb2tBVGMtSUVXOXVkV2FmQU5TeHB6S0p1dGV1SDZUWEdob2dNeE02WHU3UmNYUQ?oc=5",
-      "source": "TradingView",
-      "time": 1798299831,
-      "asset": "BTC",
       "tags": []
     },
     {
@@ -1012,14 +1839,6 @@
       "source": "LEADERSHIP Newspapers",
       "time": 1798299624,
       "asset": "NATGAS",
-      "tags": []
-    },
-    {
-      "title": "\ud83d\ude80 ETHEREUM (ETH) \u2013 BULLISH MOMENTUM IS BUILDING! \ud83d\udcca Market - Bybit",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5hVHF3bDkyLTAySTE0U3JFZGRBOFpvSDd2TU0wV3VTZ3JJek9JTVRITkNOazBZMXRtdTRkMzZmV1B6MHpZaW1hYVlQY3EzdUtVeFNsQ3NxWDlwTFRVaHUyQWRuTFFxTE9NWnU4?oc=5",
-      "source": "Bybit",
-      "time": 1798299595,
-      "asset": "ETH",
       "tags": []
     },
     {
@@ -1043,7 +1862,15 @@
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPX3JhejFiZ0JNdF9kRUsyOXNwZkF1eTg5aDNUamZnbjh5X0hnZDh5YWtBdzVDSkdCSTFieU9mMXRQNmRFZW5iWlJLWGxWWGYzM012cmozVks0aERpZ3h3WERISGRBMkVpUzM4ODNLSS1NVHFva0M5V3ktSTVyaGlERVV5RGRqT0NnNGhRbDd6Y2FzTEl2cXc?oc=5",
       "source": "Yahoo Finance",
       "time": 1798299520,
-      "asset": "MSFT",
+      "asset": "AAPL",
+      "tags": []
+    },
+    {
+      "title": "Apple Made Twice as Much Free Cash Flow as Microsoft, Meta, Alphabet and Amazon Combined - AOL.co.uk",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5pVnpDV1EzSXYwLW9ESUZBYW50eVFHM0FpRnlSMWhtRkcwUndFX2c0UlRmZTBoSlotV1kxMXZMTEkyMlFDUzJWb1FiTXR5aFlIdUN0XzhZM0pIYkliQVllTGU3Nzk2TTE4eDBFSWgxeldrOU9Qc3hFd3pKeHA?oc=5",
+      "source": "AOL.co.uk",
+      "time": 1798299520,
+      "asset": "AAPL",
       "tags": []
     },
     {
@@ -1068,6 +1895,14 @@
       "source": "FourWeekMBA",
       "time": 1798299423,
       "asset": "NVDA",
+      "tags": []
+    },
+    {
+      "title": "Gold Rate Today in Diu, 26 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1CX1hDbEpGQVlETzBDYk1WRTNOZjcxQWw4Z1ZxLWxfNW1LZ05kSE9OQ05oYUNkUGN3WkhNMm5MUUpJb2FhNFBrdjBnVzUzX2J1M1J3N1J4ZVRzOXQtZDczTkpNUkpSNUdaUnRB?oc=5",
+      "source": "Kotak Neo",
+      "time": 1798299405,
+      "asset": "GOLD",
       "tags": []
     },
     {
@@ -1103,11 +1938,19 @@
       "tags": []
     },
     {
-      "title": "Ethereum's network is getting stronger, but ETH holders are - Bybit",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE44VXhQcmFMOEFSdGY0MFJpMzVld0k2MEdkVnNEMjZCcXd2TTVpNjJ1RXVHMGpVaVVhNG1MMUhEX1RzajhnZktwdGFkUDhjVV9WTnI3Z2JKczBJdnpibzY0RWh3VEdzbmlzWHc?oc=5",
-      "source": "Bybit",
-      "time": 1798299235,
-      "asset": "ETH",
+      "title": "Nvidia Is Down 24.9% in 2026 While Revenue Doubled. Is It Time to Sell, or Load Up? - TIKR.com",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPN253aFJXdWlPUmo5RThtREdWdllNSmhJakRLZWw0V2hGdk1GMktZdk9lc0tMYTVVMGZwQm5kWkk3VC1meG1EUktxanhsODViVkNJMU1pVk5pQXNCSUFrbUtleER6eTBlQjVUdHNOZlUxTWlGcnB5TUtIblhub0wxd1d4Vk1jVVVNNU5CLWVud0w5Q1JnSlh6NFFXbWsxeXE5aFN0c1BLUUU?oc=5",
+      "source": "TIKR.com",
+      "time": 1798299169,
+      "asset": "NVDA",
+      "tags": []
+    },
+    {
+      "title": "Silver Rate Today in Shimoga (26 Dec 2026) - Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1rR2twdVFaQ3h1MmNrT3haejBMcUpHQmRQVkdLQ29keWs5ekdfYWQtNGJjVWM4VEZESUhLd1pIbHcxa00xSUc0SDYwcFJuc1d3R2I0ZUNpazBxUXJlUnF3a2VUNXFLVlV2TUt1SHVJd2lpbS1Fd2c?oc=5",
+      "source": "Kotak Neo",
+      "time": 1798299067,
+      "asset": "SILVER",
       "tags": []
     },
     {
@@ -1140,6 +1983,14 @@
       "source": "Pluang",
       "time": 1798298668,
       "asset": "SOL",
+      "tags": []
+    },
+    {
+      "title": "Manifold\u2019s \u2018Bitcoin Below $25K in 2026?\u2019 Market Sits at 1% With Five Days Left - shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWEtzVlhtaEx1M3d5U0daNnpDMEI5T0ZGRndtUzdXWS1Mcm1nZ3ozMGNSTTZRc3E0SGZKTjMtbHFQcDZuT3M2clFQMHlPakhFQ2ZDaWxtV3BNZTZyVGZvajZjcU0zRmIzSnFSU0lXMU9uRXlsUEpQbTRlOVlYWE5IbGFqa1JrNDJwc1R5Tw?oc=5",
+      "source": "shattered.io",
+      "time": 1798298622,
+      "asset": "BTC",
       "tags": []
     },
     {
@@ -1199,6 +2050,22 @@
       "tags": []
     },
     {
+      "title": "M\u00e1t\u00e9 T\u00f3th: Hungary Will Not Be Able to Find a Viable Alternative to Russian Gas - News.by",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdHEyOUsyeWNHaDc5ODAyelRISGVoTmx0VEVyWG9DSFZCSXQxRmRnMFhQamxlQ3FlcHk1SWE1Sk0yckQ4WjhraGpRU1NKSFlpQ1pDSVNPeE0wN2RGWl9RVkFYcDRYdGxMMmFQRm9QVmhIbUFCSkVQQ2wzMlZpb0Rndlc1c0RCXy1jYVJzekM0cUdNUXRJLWdXMy1SWUREbXVNMEZtQmUxY3FCVk9fbHA0?oc=5",
+      "source": "News.by",
+      "time": 1798298285,
+      "asset": "NATGAS",
+      "tags": []
+    },
+    {
+      "title": "A New Proposal Wants to Burn Ripple\u2019s Escrowed XRP. What Would Happen to XRP\u2019s Price if the 30.8 Billion Escrowed XRP Were Burned? - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZWF1cC1VYU1TSThDN0lVRTQyQzdQVDlyTWt3N1ZpQzVCU09uNEVsalpkM09PRVFkNGc1U1ZqT21zZnAwekhvWFVKa3R6NkViYmJ2RUxpN19lX2NIejl4TGYxOXN1ZXJBLXQ3SjE3YmtGdkQ2UzBVejFlNHBDQ2pycjNMMmlhNVktWjh0S2ZZNzF2U1RvVlVlQ3dzN2w3OGROV2c?oc=5",
+      "source": "Yahoo Finance",
+      "time": 1798298203,
+      "asset": "XRP",
+      "tags": []
+    },
+    {
       "title": "Gold Rate Today in Pakur, 26 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5sQ1RLdy11b1lUU0kwbEhWN2ltaHdHSUVSUElLTy1fQ1Z0LWJ1MjNrUnF1YVBiY0kzR2U1RnczMmc2cTZjLXVYWkJMYnd6Mlc5UGt4OU5YT3ZfLWtuLUxLaEkyLXVobGNrM2xpSVBn?oc=5",
       "source": "Kotak Neo",
@@ -1219,7 +2086,7 @@
       "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxONmZxbjFSNnViaTZWQm90MjljSWQ5Mm1kNXZhQUVPUGd1OFVyVWJPampyelJya2MteEJsbFRfdjFIeFpiZFFBLXZNbzlQMEtHSXREOENYSG4yRHRNeklEa2tjTVB3VVFuZnVmWXFpaUtxRVRUVG1ITDR2ZjRVN2pEdDJybzF4dVJGeUp2RGVlVG1yaTZlcUo1X1huREw2cEkyNHJLSmxPazJHalZZRnNxQlJoZWpaNmdPdzhvTlJNaWhoT3BWTG5BT0trdjJOZFlPWjcyU3JhY3NJbTdtNW9xTDN3T1duSFcxS2J2a3pMY09ydmJIaDFBMm14Yl9vQ2tjLWlzRURRMWFFSTYxbGxoUTQ1OA?oc=5",
       "source": "24/7 Wall St.",
       "time": 1798298160,
-      "asset": "BTC",
+      "asset": "XRP",
       "tags": []
     },
     {
@@ -1247,11 +2114,27 @@
       "tags": []
     },
     {
+      "title": "Nvidia Takes On Its Own Customers as Stock Plunges 41% From Peak - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOGo5SS1VSl9RNk5EQ1MtdlBlZTdkc0E3dXpIb2liNy1UUjExSkx4NlZKZHF5aVRqWEJRQWtRcnM0bldlaVp3Q0dIZWRmSUlORV9mbVM3eUs4V2NMSEhlSzh5RUxCRW9vc25LYmFXMkRDTGlaYzFnQUVxOEltRERyNGVSakZuMzdUOU5nVXVtMTZTbGd2STVzVG9mNHFBdw?oc=5",
+      "source": "Yahoo Finance",
+      "time": 1798298029,
+      "asset": "NVDA",
+      "tags": []
+    },
+    {
       "title": "Alphabet (GOOGL) Stock Could Be A Bargain After Heavy AI Spending - Simply Wall St",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOS0dFa1dndEg3RjJwUGN4SEJzNVNEUEVUdjh1VFAteUJwdW93Q0xDd3FISEtVMzFCUE12cXFWTUJQNGE5SUxFcWZCZTVvaW5xNmxVZ2FCQzRGNzJYYnlRZmZtaEY3Z2JzVWt5czBIck5KcjNzRnpjWmdTWHNxRElwSTNYUVRwcHFiZEhIMzA5SUFQVnpXN051dTBTWVhlUjdvdXNiejlDOWtTV1ZGNWI0X0loSWNxRGo5NV9rZi1EMnhOOXfSAcgBQVVfeXFMTlF5WFpCOGd4U1lxdDh6X25RLU5yeHQ2bUJZWUZwd3NUUFhXalhxeUI1alJBZFdORTFGOHhUVGVJZUpWTjNvTUIzTDdIdnVzbVlMdFpoclRiUFFYb2hYX0k4OGxCX0VBUi02YkY0RzlSd3NBNDVvbTBRbXFvRVhMR2ZGM21NV2h3QlEyU3dyckV",
       "source": "Simply Wall St",
       "time": 1798297959,
       "asset": "GOOGL",
+      "tags": []
+    },
+    {
+      "title": "Oil prices surge in response to killing of Iranian commander - oEnergetice.cz",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUTBkaUtNOXFtbHFFV1Y0NVhlbEQ4enJXaU5QNWpTS043Q0l3SmZueThUblZzOElRMGxWeWlpWExqTzhCeUh3VTd5ejB5U3lVZGdacWsxLWVJVTg1SmFONi1XdnA5SDVaZzBhODRkbzZLX0k1a0UxTEc1QzYteTdiSTRrZGV0eGpQQjNhcXJZWFNkQXR4amVYNTR5N1B4clRBZHNsRUF5VQ?oc=5",
+      "source": "oEnergetice.cz",
+      "time": 1798297846,
+      "asset": "BRENT",
       "tags": []
     },
     {
@@ -1261,6 +2144,16 @@
       "time": 1798297793,
       "asset": "GOLD",
       "tags": []
+    },
+    {
+      "title": "Iran Says Tankers Hit Mines Near Hormuz on 25 December 2026 - Admirals",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNT2wzMzVVT0ZMYjJucW9PQUp5WEwyMnhVWUVTZ1N2clAzblhlWWo3WDM4bjV1aE9PZmVJWmxDY29ITXRkb0pWNG9OcVEweE1uZW9LeEdpNnBmSWxiRUlvZlQweVk3MTdNQkdOZlNhR21KMk40V2dwUlo2QzhXcWJ0MmFwZXpLTEk1ZGhuWkZPQ3BUd055NVE?oc=5",
+      "source": "Admirals",
+      "time": 1798297709,
+      "asset": "BRENT",
+      "tags": [
+        "geopolitics"
+      ]
     },
     {
       "title": "Ethereum Drops its Crypto Fees to $0.002 But Solana Remains 4x Cheaper - Cointribune",
@@ -1283,7 +2176,7 @@
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZm1mMUV5YWVHZF9Rb2dqS3h3UEJ4TkFDUEJSNXhfNnFFcnJMUFpaWUNxR1lFMUR1ZVk2Vk9WQU1GbG50c3RnTFFidFJkN1N4aHl4NzJzbzd1VWQ1SnU5RWxkQ0FvQzhXWDFGcE1nNjRqcnNsZVhwenRSLWxBbEtNbktabGVHelAtejJ2MHJramtaNy1YZnZNSw?oc=5",
       "source": "PrimeXBT",
       "time": 1798297307,
-      "asset": "BTC",
+      "asset": "ETH",
       "tags": [
         "flows"
       ]
@@ -1331,11 +2224,19 @@
       "tags": []
     },
     {
-      "title": "What If Satoshi Moves His Bitcoin? - CryptoRank",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5GdVphaklyckVFc25VZXQ5OFlyNHdBclYtWjdpcWdvSEpfaGQyUmZ2dzFhRnpQanFYbVUyOTV4X0c1LWkzUjdJTzZ2UjNJWkU1aTI5T2VlUUpZZTNNM0NGQXpxeTJmZHFzM3BZRTNOZHNtbmZBVTFMZmQ4OWU4RlU?oc=5",
-      "source": "CryptoRank",
-      "time": 1798296747,
-      "asset": "BTC",
+      "title": "Christmas Gas Prices Are Up About 50 Cents a Gallon From Last Year, AAA Data Show - Energy News Beat",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNd0k4b2Zrb2VPRmpCZ0NIY0RrRzNLZTEtSm1VcTRoMmpHSndyS0tHLWVLU0xORklFZU9aMmNqZ0dfb2Njay1ObzQyVGwxdkRaanFKWEZscTZ0VHczQnBaTXFzb0pLcHFhWWpwR1pFTWNURmFhdHpwZklNU0loVU1fRHNRUTVkTVhwcnVuME5DR2tnT05wS2ZsdlhCVlJIanFQYXFJZkZqMWd6R2J5eWVRUHczMjRzSjBn?oc=5",
+      "source": "Energy News Beat",
+      "time": 1798297036,
+      "asset": "NATGAS",
+      "tags": []
+    },
+    {
+      "title": "Anthropic Stock Doubles After IPO as Insider Gains 89 Percent - cwibc.co.id",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9uLTc4M29vV3FTNTZxc1dpYmx6ZTlzb0hnZ0dvSmJjUV9aTExjR004T292bTY3YTJsMU0yd1Fyd2hKaURjMTdvRTFKODd6OXNLeXhQY09NNEdWUE12ejlRSDRpeF80cjg?oc=5",
+      "source": "cwibc.co.id",
+      "time": 1798296729,
+      "asset": "META",
       "tags": []
     },
     {
@@ -1347,6 +2248,14 @@
       "tags": []
     },
     {
+      "title": "Anthropic shares surge 12.8% to $155, overtaking Meta, TSMC and Broadcom: What drove the rally? - Business Upturn",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSkRNWmN4Mzhpa3dwNmh0YUpSZ09DV0Z6YVhFUHgybEpfaS1vcEttWEpMWHZHaEhINFNEV0JoeEhQU1R6Y1ZrZy1GTmtYS0VVVjZnUzRoNVY0Skl6QmIyTkswbGM4ODBFaWtoejBVNG9JM3FmNldNLVlvTzE0clphZTU0TEFJcUNoaFBVWXN4Q3FId2VGSHY0eEo2azdPNHFjX0lQNWR5YS1odHEtX3FramN3QXJDTWhMYmFuZU0zdkZadzdQaGt6Ry05M19qdm1yU1A1eQ?oc=5",
+      "source": "Business Upturn",
+      "time": 1798296420,
+      "asset": "META",
+      "tags": []
+    },
+    {
       "title": "4 Forever Stocks to Buy Right Now for 2027 - The Motley Fool",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObEtFSlB1VUhUaTBKeW1DSWZWQ2NiMmtqQ050T1dyNWM2TXMtSDdSNVByVXg2R3lCaVpfanJ1d0xSemFPeS1ZN2U0N1ZJLTlQdW1VMUwzY0dtNDROcmx3UU9ZRl9ISWVlV0thbllrSUJBWXVNOEt0a3Jtd2xBaUNra1RsaUhiRXJPX2lJaFRR?oc=5",
       "source": "The Motley Fool",
@@ -1355,27 +2264,19 @@
       "tags": []
     },
     {
-      "title": "Gold Rate Today in Nagarkurnool, 26 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2bXhreW9udDVwRFdjV3p5SHlrWDlqZ0pBYllBbXFGVmVKa2FKbU0yV3Y3ZXU2Q1dyUnBkeTdUSWN6aW9aN2RBcFZOdEhCZXQ2V3dFNGExT1JkWS0xV2xUV0VzMUR6eG1zeVVvRWZIYWRCQUVoVEdF?oc=5",
-      "source": "Kotak Neo",
-      "time": 1798296241,
-      "asset": "GOLD",
-      "tags": []
-    },
-    {
-      "title": "Opinion: The Street Is \u201cMassively Mispricing\u201d Microsoft\u2019s 2027 Growth, per Dan Niles. Time to Buy? - TIKR.com",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOOWdyMEdIM2kxQmtUTGplYXhvQXBKcWNrSk1rY25SSXpsWUZkeTdNMmt4SXlUSkNWeFBja0lDN2ZzQWJBTHJHU3c0Y3J3VS1GRUhDVnhsZlEtdG5VdGhLR0kwMnEtZlNPcHRqekpKS1RGOG1PWEh6dlJrVWNzRHlraEZsS2ItbWtlVDBoWEhvb091NWZoVDZLRGJPZWUyMk5sVW4zQ3laaFdScXp4RVRhVkZZeERHSWh6VW55WFNwQVZ5bGNxZWJ4WE05VXdQSERPb3oxWE5IdXpRNVZ5ZVpDeHdlREpwdjdhVlJXVzAxbw?oc=5",
-      "source": "TIKR.com",
-      "time": 1798296174,
-      "asset": "MSFT",
-      "tags": []
-    },
-    {
       "title": "Silver Rate Today in Jharsuguda (26 Dec 2026) - Kotak Neo",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB1b2djWlF3TEc3U24xQTB2cXRrNlFHeDJCTm1vZ0s1ZWE3VVhXTFFVRUc5cGR2OWEwZGdOX0EweGpJVzJlYTFUcDQ2dmVLZmt1MG1TVDNyd3Fzck51am5HY2FKU3hiT2NKQmpOQWZiTXRyaWlsMEJFZzFR?oc=5",
       "source": "Kotak Neo",
       "time": 1798296112,
       "asset": "SILVER",
+      "tags": []
+    },
+    {
+      "title": "Gold Rate Today in Mancherial (26 Dec 2026) - Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1PR3l0MUlxdEpaSjUzc2NTNkN0cllMTWI3cGpVMjhaamYtUlNJeHo0UGdxSjF1SFNiZXZjS1c4R3hWREFtU0toMW11emhVdFFtWk44SXZOaTl6OG5WckpjaTB3NkxKdjdlMUtuOWZlakt1MF9Q?oc=5",
+      "source": "Kotak Neo",
+      "time": 1798295952,
+      "asset": "GOLD",
       "tags": []
     },
     {
@@ -1389,6 +2290,14 @@
       ]
     },
     {
+      "title": "String metaverse limited Market Cap \u2013 BSE:META - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1SYTcxcjdzZ0ZobTI1aUpzYjBYNHF5Rk1GREtZUGVvS1BFSlNIU0hYNm5xRXdMTVVQVjlWNzFvMElPMWxRNjhvMzd0VGQxZEtMaDB5cGsyQzRFTVh1V3lxenFGbTYzb0J4S2hWeUpPWTVyemtadnc?oc=5",
+      "source": "TradingView",
+      "time": 1798295608,
+      "asset": "META",
+      "tags": []
+    },
+    {
       "title": "Silver Rate Today in Lucknow (26 Dec 2026) - Kotak Neo",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBHVzZURnY5cDA4NU1yRll5SjBXWTJYR2lMWXRJRGpWOUhDZ0Q0Q3J2SGlEMWh6dVpDSGJsT1dKLVBMQzZmZXhBMnh3a05XbllTZVRmZWtDYnBZMWtqMjROV20wWmNsdUlBeWFQMW9PSWRnR1NQVFE?oc=5",
       "source": "Kotak Neo",
@@ -1397,19 +2306,19 @@
       "tags": []
     },
     {
-      "title": "Gold Rate Today in Kaimur (26 Dec 2026) - Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9zYkZjaFdVZWxkaDdDYzNMVmJsbUVKb2Njb2VQQnk3RFd5cXo2LW1xWEZ5U2Y1STZ4ZXhyOE5LOXdSaTJwSkJEYVdMS05uRThPeHpRamplUzFBTjhkcmV3VjZuT2EtNXJ1eVBNOV9yVQ?oc=5",
+      "title": "Gold Rate Today in Giridih (26 Dec 2026) - Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE91ZWNNZ0FlRVBXTW5td3lqQ2JGaVV0cTdnQlZnN1pKZTB3dm9ZMkNSZHNFdFBzNFdYX0ZmamxyOFl5MG9ERC1PZkFMTWQ4SmhOcFRTNVo3Vzl2a2Y2WFVDWGVMZTR4d0dPUFdpNnQzeVk?oc=5",
       "source": "Kotak Neo",
-      "time": 1798295491,
+      "time": 1798295350,
       "asset": "GOLD",
       "tags": []
     },
     {
-      "title": "Gold Rate Today in Bijapur (26 Dec 2026) - Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1xMEZFcVQxWnVwbV9rSm41TmUyc0Q4cGU3eDhEU3BIY0lQVFIxTzNnNTBiSDhJYjFuVVpnaGxsMmxrSm85NGp0R2wzNnhvekdRSS02bG5wSVZEeTV2S2NaOE5oMVBoUVlEaHBtMkJlTV8?oc=5",
-      "source": "Kotak Neo",
-      "time": 1798295333,
-      "asset": "GOLD",
+      "title": "1 million Trump Accounts were claimed in one day after Elon Musk and SpaceX's $2.8 billion gift, Treasury says - Fortune",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUW1LMEhEdUJuOVVmMGIxajBjS1N3QXBTZnY4VWRLeTVWdERVbVQxWVBGS29za1V5U2NUZGdPUVUtNHhuVk9OSWw1RkhRb1FCZUxMb3lLeDBuYjVRSWFtUHJJNld4ZE5GUFYzNmlGXzYyNFQ4Y2J3MWI4algwZ2dxSUw3ZHJ6eHMyY2lfR2xSSDdKX2dJQTN0VW00ZjdPT0M1WHlYSDEzSQ?oc=5",
+      "source": "Fortune",
+      "time": 1798295280,
+      "asset": "TSLA",
       "tags": []
     },
     {
@@ -1453,19 +2362,19 @@
       "tags": []
     },
     {
+      "title": "Georgia and Britain Raise Energy Costs as Egypt Holds Fuel Prices - BeritaJejaring.co.id",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxdGxyWEdGT0U3dVJTSzRZZnJhUFVGTDRqSm9qblJCeUxzMlJfVVVvRUprRzU5VnhDWnFOU1lVS0wyZ0E0ajdTMlNFX2tFZFNZRjBxNTdKQnI0dVV1MXFSbGJQSklpYXVxT1pfNHkwVnpDaVp3SHc?oc=5",
+      "source": "BeritaJejaring.co.id",
+      "time": 1798294777,
+      "asset": "NATGAS",
+      "tags": []
+    },
+    {
       "title": "Tesla Stock: Can the $29,990 Cybercab Drive TSLA Higher in 2027? - Coinpaper",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNDBMTEViNHVxQlBCUF9mU1A5VlUyOURQN0hPVTE5cV9CbHoyTGpnYnNWYWktUjlDa0hYdUFFY0d1aGJLSmx2eUFkeWlnTDI3c3pseDB3eXNqLXVDcUQtc1Bfd1lqV09OS3RrY3NOcE5QSXJ5emVlcEJ6d3RxRDh4UURtX0VmQmotbFVuSC1MUDlScW8?oc=5",
       "source": "Coinpaper",
       "time": 1798294740,
       "asset": "TSLA",
-      "tags": []
-    },
-    {
-      "title": "Gold Rate Today in Solapur (26 Dec 2026) - Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5VcWRFdzV6ZGFHTENBNDNpR2k1cXVWaWtabFhnY0t5Q19kVG1WSHJDdXl3Zl9iUlktVWRjM05zRFRKa0xadUhMNFNkNXAtSDVzRW5HV1hQa18wWmttRVI2eWljOGREMzZuWmdrSVl3ams?oc=5",
-      "source": "Kotak Neo",
-      "time": 1798294672,
-      "asset": "GOLD",
       "tags": []
     },
     {
@@ -1509,6 +2418,14 @@
       "tags": []
     },
     {
+      "title": "Firms clearing CME Bitcoin futures must fund weekend trades by New Year\u2019s Eve - CryptoSlate",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPc1pQWnQ5WDE1OWNvY0JlYU8xUzZHbG1hbFUwVHY4MFMxM0t2Tk5jbXdhb0N2eXVsRUVPd1A2SktnSFRxQnlyQlJfNG1JU2ZDN180c3dQUEhWd2VPMW5iWUREM2cyRkRpSEo4aEFmR21WWXFONTFzSGRCYTlVOE1HdVhFLTRFbUl0YnQ2R2JPaWxaRjUzLWNGNU41ZFhUR3NqYVow?oc=5",
+      "source": "CryptoSlate",
+      "time": 1798294011,
+      "asset": "BTC",
+      "tags": []
+    },
+    {
       "title": "Bitcoin long-term holders booked $212 million in net losses as price rose toward $50,000 - PrimeXBT",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWVFBQXZ1ZXJaS3F4VzZhSmYtOGMxQ0JxNGNya3hZQk9UZERoZmY5cXFjU0ZwUjN4dzQwaDF6eDNRbEVlNzlFSkxUVjNlNlJsaG9TRG1LR2FsVHVUTGJsNGExYUU4ZTgxQ2VIQk9MQ3IwQ0FKMUJSUEZ0VUNuMElaWWxaY0loY01veUVjMWhJM1JqZlhrRlc0a3NuUlZlTkhSWkRzelBJSVlDdw?oc=5",
       "source": "PrimeXBT",
@@ -1531,928 +2448,6 @@
       "time": 1798293600,
       "asset": "AAPL",
       "tags": []
-    },
-    {
-      "title": "Gold vs Silver in 2027: Which precious metal could outperform as interest rates stay high and growth slows? - Livemint",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPNjJqeTFRdWxRUHctNWhKSHVRdTQwaDJfRWExUlIxY3Vkei16T1VyVmItd3RVRjd0QmZucTF2UmpMekFFbFF0MUpUclJDSFpNVjV1WmVfTmhTRVpydVhHNlhSVWpqOHJpQXRIMGRlQjd0Z21Ob0xIQnItN2tETU42TGJGN3lFa1loTzdoR3BEejBXSGh6ZEJmMHJnMGNpVy1VRF9jSnlEcjd1dGJMUnBCVFJNc09EekNYX01XbjNLN193Wmx1a21LN2c4SndKUmdQeVhCbGhveHpYdXRLSUhodHZmc0Y3ZndrdnlkRnA0ZEVYWFBnUG54dWN0N0Q4QdIBgwJBVV95cUxQaU5OUkpuNk1mbGEzQ2pDQkowRzRFRXgwSjdGVXF4VFBBRjEyNDgtUjVYb29UeVVEU1JibHFSUWlIWlIxSUlpWXoydTBDUU8yZC1RY2x",
-      "source": "Livemint",
-      "time": 1798293530,
-      "asset": "GOLD",
-      "tags": []
-    },
-    {
-      "title": "Gold Rate Today in Agartala (26 Dec 2026) - Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ITWNQTGMxYjh2TEpJU3ltOUpfMnZlQXRlNGxsbE1QanlmUnhYa1lwZXNKR3prd3FUcEhET0EzM3BtVEVCTHAyTmxIMno3U2tma0xFNTZhNXFFU3N1MmthVDFlaFlIeHRLZTAxeDFKVFBlQQ?oc=5",
-      "source": "Kotak Neo",
-      "time": 1798293497,
-      "asset": "GOLD",
-      "tags": []
-    },
-    {
-      "title": "Silver Rate Today in Gwalior (26 Dec 2026) - Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE93WG5icHpDSzFrU0I0MGo5dGVwZmw1ZURoYlNybFo1N19nc2o0VFctZ2tNSFBDbThQT3luVjctVDJCWXlJV0s2VURYZkZrcVdDM01iYmJqLWNSOEd6b2FLeHdkVGUyRUw2ZHVLdkJ5T0tXc1dIRGc?oc=5",
-      "source": "Kotak Neo",
-      "time": 1798293372,
-      "asset": "SILVER",
-      "tags": []
-    },
-    {
-      "title": "Gold Rate Today in Tikamgarh (26 Dec 2026) - Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Zb2w2ejZiZE5OV1EzRmJ5Z210d1AyNWVQVUhsckVHWFlEOW1wdWR3SUtQYWNwMTE1RU9ya1N1ZGRxTkN4Mkg3Zmo1OERLOEczZFFKNlIzWkJXN1ZISlQzVlRoTjNlanFpVkJhT2J5ckdNd00?oc=5",
-      "source": "Kotak Neo",
-      "time": 1798292607,
-      "asset": "GOLD",
-      "tags": []
-    },
-    {
-      "title": "Ripple And XRP Ledger Foundation Speed Up Post-quantum Security Plans - Quantum Zeitgeist",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA3UjBqSWpIZmM0MDdFWnpqTmY5RFZOY2Z1bW1RaGlHYjVLVWdNTWpYcHFqcnM2R3VKcXlZTWJDRm9GRDZRLVoxbGFqd1JrWGdNUlVUM2ZTVmtIc2N0NkdRRHVxbGZUS29FbVEyLTZTdDNOVkpUam93d3M3ZXV0dw?oc=5",
-      "source": "Quantum Zeitgeist",
-      "time": 1798292475,
-      "asset": "XRP",
-      "tags": []
-    },
-    {
-      "title": "Xbox Series X live stock updates: Where to find the console in the UK amid console shortages - Radio Times",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZWRFN2NqLWhUTEVRdktuc2pzU0NiMVFzUjlvRXNqRG9LczMzY2RiWGROZGg0MDlUa3pvMV8ySFQzZVY2M1VIcWRYLWgtQTUwMEl3MTRBcUdEbnFBblhnVHRBaFp6cTUyTmk5U3M5LXF5NWlVTElGZ1E4d181Y1I0RHNPLVY5ckxTOW1rSA?oc=5",
-      "source": "Radio Times",
-      "time": 1798292187,
-      "asset": "MSFT",
-      "tags": []
-    },
-    {
-      "title": "Amazon said to be eyeing Meta, OpenAI for AI shopping assistants - Seeking Alpha",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOODJSMkl3RUtNeTZQQ251VnZ5V1JNWG1WSWJHd2FtdU5MMWhrMElVMDEtZHRfLUhnTEpDZEJUU0VxTnkwVEZNVllyRmxWM0pOSjVtMElma3ctcDJDVWxFNEZwYkVhMWlFWVBWME1temx5LXpSaUlsRDNycWR0NUNDZnNkTXI1bGkwZjVHQlpGbw?oc=5",
-      "source": "Seeking Alpha",
-      "time": 1798292012,
-      "asset": "AMZN",
-      "tags": []
-    },
-    {
-      "title": "Nvidia Takes On Its Own Customers as Stock Plunges 41% From Peak - BeInCrypto",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Jd2xuYUVUXzRIdmRaZkZuSzNCMXBGaWxlN0FiSTIyVmxiZ25BaXZFYWoxN1h3U01uaFNiSmh1d0d5MHJaTWd3SmJoaG5TNFdYLVl6LU5OVWJqUG94allucTdiRnVWQWlFRVllTzRacw?oc=5",
-      "source": "BeInCrypto",
-      "time": 1798291976,
-      "asset": "NVDA",
-      "tags": []
-    },
-    {
-      "title": "5 things you probably didn\u2019t know about Nvidia CEO Jensen Huang - TheStreet",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQUVxTkFSZmREZDlzQ2lqc0lvUVVucTVRb2pqVjlhaUhNYkZGQ3YtWTQwLWNUeTJuZzZja2UtM2dVbE52MGNsMHl3YWhlbVFVWEFreVNpaW43SkZuM0lpdGxMbnc5WGxKdFp6ZDhDeHliVlBBNkQzcnpDUk4yYnhOMUdoaWhSck0?oc=5",
-      "source": "TheStreet",
-      "time": 1798291740,
-      "asset": "NVDA",
-      "tags": []
-    },
-    {
-      "title": "Bitmine Is Done Buying Ethereum. That's Why I'm Not Buying Bitmine. - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPa3BDdWVQcGt0Wk03THRRbWNWWFhwV3kwaU9iNDVaOURqQS1oaDN4OGdPc1VyRGNSWXBLVmE1STBmZGhRcGxTQktBcVctdDhnNmwxX0lPZTN5V0hONnJ0TDMxaklnMXhXRjhJQVI3VjVsT28zQ05OS0xUUFlZOXI5Vms2WGoySXRnNjM0cnR4Vmw4WnBIUXdoNlhmWEdSellv?oc=5",
-      "source": "Yahoo Finance",
-      "time": 1798291682,
-      "asset": "ETH",
-      "tags": []
-    },
-    {
-      "title": "PAX Gold (PAXG) - $3,612.40 - Bleap",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB4cDV4NnN3OFUxT2pXSFcxWXNLdE1lbVNsQlB5bTFRZERwbE4tM3dOYzcxdXA1LURIV01BcVBJa1ZPSWkwSzlPQUlFa3lJaWQzYnl5c1ZfM203QTNGM1E?oc=5",
-      "source": "Bleap",
-      "time": 1798291560,
-      "asset": "GOLD",
-      "tags": []
-    },
-    {
-      "title": "Bitcoin\u2019s Worst Nightmare: Satoshi\u2019s Return and a $52 Billion Paradox - BeInCrypto",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9yblNNdW1MSURHQmV1ajlUS2lZRjJFZGtpOFRURWNVdllpVE85ZXU1em9QSHMyR2FOY2RfWkhmT0dpeUtRdWVtczdkaEFmTVpCQTZaa2o3cmFEMlNyN1BUaWM3TWgtNGUzeGc?oc=5",
-      "source": "BeInCrypto",
-      "time": 1798291181,
-      "asset": "BTC",
-      "tags": []
-    },
-    {
-      "title": "5 Bullish Developments for Hyperliquid Heading Into 2027 - BeInCrypto",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB0QmdpcElTNFNVNkI4V0toSXJFODdDZEtNd2JfX1EySVhyVGtrSnhmbHc3SlVSUlA4cTFWX1JZQzVIXzhZRG1Pa1ZwaC10aktTd3dFUWpNcVJ1VVRxSkFueF9IZDhHOU56UHlOcURySzZOdHFfSjBN?oc=5",
-      "source": "BeInCrypto",
-      "time": 1798291181,
-      "asset": "BTC",
-      "tags": []
-    },
-    {
-      "title": "Bitcoin\u2019s Quantum-Exposed Supply Hits Record Low: But There\u2019s a Catch - CryptoRank",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQLVY4LTVBX21MUjR0VVhFbGpPREpKMGVwLXV2MEhqVGxNWC1uWkpYczIxZEtwb0ZFMXlUeXhjdXBuQjIwWlFBU1ozbFR3Y0doaG5LY0F4elQtbEFMMEl6VXNCSzBMQ29JQU1aanhOMHJsUWtVVVltMlB3OE1CTy0yTGxBYmE1MnlPQTU2ckRSX2k0ZlhMVWNQbmJKdllTNVpQamVTR3JvNA?oc=5",
-      "source": "CryptoRank",
-      "time": 1798291171,
-      "asset": "BTC",
-      "tags": []
-    },
-    {
-      "title": "Gold Loan Relief: RBI Seeks Ideas From Lenders as Gold Prices Fall - Industry Odisha",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaXJmRXlzcHlSSFN5NGJOdlUtdGVfZ0dXUGlHX21LaTg1dmdqcUZ3RGcxQ0ZrYUl4bDFJNEdCanRDTWNmUDFjZ09nMVJTcS1wSW9lNFpFek4yblh1NDlzNG56dXNRTUQ3RHEwX3R2aTdPdXZOandrSTA2RHkxSmV0WFRpVWdNQnJ6anRPUG5sZkV6WHRjNXp1V0hQTG95RTZXWjJnREdCekM?oc=5",
-      "source": "Industry Odisha",
-      "time": 1798291135,
-      "asset": "GOLD",
-      "tags": []
-    },
-    {
-      "title": "Nvidia Is Down 24% and the Rest of the S&P 500 Is Finally Winning - 24/7 Wall St.",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTHlJcWdtUGE0ck5tMndoMVlxeFdqRzdteVNhYWdBM09QX19kb002ZUlTdEh6U1lYa0ZIQ2p5Zlp3UUI3S1JtQ3ZzOUIweTY4TE1GbHItckhVbjBSc1oyZzQwMndmVDRSVXJ4U3NpUVZ5RFNrZVVveVlfN2d1VWNmTHkweWJlYmxIOHJjdEc4TTBBZW9sVGtFNnY4Nm1STmZaUXIzQWl2RXlTSl9jNUFVUnI2THR4Nmd6d09fdWNWRmxuMTFiV3hUbE84V2cyVGpvUlpRSTVNNThyZw?oc=5",
-      "source": "24/7 Wall St.",
-      "time": 1798291080,
-      "asset": "NVDA",
-      "tags": []
-    },
-    {
-      "title": "32% rally in one month: JM Financial sees up to 22% upside in specialty chemical stock - Check returns, target price - Livemint",
-      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOUy1EdnkwT0N3UDVTcFhlWkVrb1lPOElxSUxpNmh0RmN5VlZfZnhPcXJkczlFRjc5ckNteGxGbVVPYkMyUHplaWRGb2lmUGE0VW85aTZHMmRHYXhmcUZ0UDJpQjhvektZdjJYeHRDSDAyWDdzZUswNGYtb0lHZ2dXZWVHM29qY3VfMWdoeEpkRnJPN0MyWVktR3I0TV9BNFVzS2hadzdmN3NyUW5ETEZfdlFuOHY5NlluMTBGTWZieGNJWkZlRGNYQjM5bjd5VExWeGVRdWJIZTdtWEZPMVoyWHVINlFJaUtfRG1qZ3JJeldvNndMdnJjd01ZRDdTX0ZPT3FiVHQ1Yk1WNHdwMDE2OURR0gGSAkFVX3lxTE5TLUR2eTBPQ3dQNVNwWGVaRWtvWU84SXFJTGk2aHRGY3lWVl9meE9xcmRzOUVGNzlyQ214bEZtVU9",
-      "source": "Livemint",
-      "time": 1798290989,
-      "asset": "SILVER",
-      "tags": []
-    },
-    {
-      "title": "Bitmine stops buying Ethereum after 76 weeks, holding 5% of supply - Crypto Briefing",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBkWE5lQ2Jiel91QXRpOXpwamg5M0I4UWo1TWJjZW1BRFZlSWpUVklzak10cEVfa3QyMURwX1g5d2NoRmdlTnF0UldvQ3gtbUJWZ01kaUV5ODVycmhzZ0RKaElucmlOenJSS1lLTm50UDl5bXlz?oc=5",
-      "source": "Crypto Briefing",
-      "time": 1798290660,
-      "asset": "ETH",
-      "tags": []
-    },
-    {
-      "title": "Apple (AAPL) Could Be 36% Above Fair Value After AI And iPhone Leasing News - Simply Wall St",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZjd4c3hldXIzQjNsTzVndzRjOFJuX2EwekFhZURuejZmVzloTHFGT1JkUmpwckVOMTVuWlJsWm42Y0lIanhyT3QtZXVJS2RCQnFXZG1GbDMyRW5OcFNiZldBNWFGUnZaU0lxc25rNlFaTDVBVkhoS0tia1QyWkVGNllfcmxKYjBERll6YU85YzJjV29lM0ZHVUwxdkd1TDFCdGFkb0l5alJPdEtWaXA2YldnQ19VZlhlcmZj0gHAAUFVX3lxTFBBd1FocjRiVnZnWlNyVFJFbGhDYi1laTRBZTRFc0RzSGlLWFlXQzQ4MVJNckJzX1hOM1VKSGtwVHFENVhPV0VvUF9CdU5SdDZqWFJUREFBUWlkb0RNeTRkdUlhaVpaM01VUXp0LU5jY1RRMGdheFRoTFZkekhZcjJLMnp1OVcyOEFGYWU0UnhnNFpqTmZ4RXZ",
-      "source": "Simply Wall St",
-      "time": 1798290599,
-      "asset": "AAPL",
-      "tags": []
-    },
-    {
-      "title": "Bitcoin rose toward $50,000, yet long-term holders recorded $212 million in net losses - CryptoSlate",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWUxDejQ1eE5GSEpoSVV1RmZuY0hodTl6WGtPcTdwVWVpaUhrSlBXb0JuMXlxU2VSMHFEVjdMc09wek5oODd4VUJacTczaVI0d3FJdmFBeDlWNTZpMzBfRnhoZkl6YWFGSnRrTUlvY09ySnkxZEdRSjRIdHpQTVdvWW5ybG9KZVhwZ2tvS3FKOGFTcVhZRzZDeTlMN1Y4SWxMMnUzTFpEUExaQTQ?oc=5",
-      "source": "CryptoSlate",
-      "time": 1798290375,
-      "asset": "BTC",
-      "tags": []
-    },
-    {
-      "title": "Bitcoin\u2019s Recovery Toward $50,000 Lacks Spot Demand as Futures Positions Grow - PrimeXBT",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMUNYYUJ4VTg2bkNRMlFiLXE4Tlh2LVU1OXRoaUVvbWQxMFctVTQyZzhPY0Q2UE5SeWtmZ1EtZlJVYTRpbzlhaS1DMFkwRTBDM1BaSUs0RWQ3MGxPN1BCd3YyNTU2cTJsSnFHYWt2NEphNFJnUXE4SnhtRUh0VV9wekd6b1dZNS0wSXBqMTRWRHF3NVRKLXpNVFFpMWVSelN5aE1Z?oc=5",
-      "source": "PrimeXBT",
-      "time": 1798290322,
-      "asset": "BTC",
-      "tags": []
-    },
-    {
-      "title": "Bitcoin ETFs erase weekly outflows as IBIT short interest sits at a record - PrimeXBT",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMFhRcUFPdkF1MkxSUDlHcGQtdzFhR3otX2JGb2ZtcGx6dWNfNjRxNWxUTjJER0Q4M2V1TDh4SGEtZUFVMlJTaEt0TWxlRUhDX0o2ZzFsTVRtRmhCU0xrQ2NuUDYxbVUzaWh2LWpoUE9CMHh4c1BFeU40M2NvbDlaSDJGNlNyc2MyaUhadTh2RzlFTDFhYWwwQ2h3cDlDeXVlVk5J?oc=5",
-      "source": "PrimeXBT",
-      "time": 1798290321,
-      "asset": "BTC",
-      "tags": [
-        "etf",
-        "flows"
-      ]
-    },
-    {
-      "title": "Silver Rate Today in Burhanpur (26 Dec 2026) - Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9yYXFpX0g4Zl9QR0dycmx1aXhHcXFvZ1dVcWVQMHNDRjZlb183cERSbjBrbUh5TVpHbVNwc2c0VXJIbjJFc21LQUk5RU85VUJ4aXE3YjFwNXBDdm4yWkJJemtxRS0tVU11YkR0dnU1aS1LMHNpOGR6Tg?oc=5",
-      "source": "Kotak Neo",
-      "time": 1798290311,
-      "asset": "SILVER",
-      "tags": []
-    },
-    {
-      "title": "Weekend Morning Brew: Nvidia Chip Curbs Lead Year-End Moves - GuruFocus",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaTlEU1pVTlpkRzR2NUQ2RS1sYUthaVNHaVJuWHlYR3JRUjhLTkJmTy1Nd0JqeHlyOThWa3lXX1hvbXZ5LS10Q3BXcDlEa2UwMUt6WVNPX1FUMndUQlJzc1kwSHZPeFhRZ0dOdHhySnRjZGh6OHUxbkxGRXgzWm9sMnRyS2RxZEZGMkZVNHpma09qU29pQnA3QUtNYzE?oc=5",
-      "source": "GuruFocus",
-      "time": 1798290053,
-      "asset": "NVDA",
-      "tags": []
-    },
-    {
-      "title": "Benzinga Bulls and Bears: Anthropic, Intel, KB Home - Meta Platforms (NASDAQ:META), Taiwan Semiconductor - Benzinga",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZ0JMX2lKZ3lkSXNwVS1yLWczblVPa2xsVmhHVXVOVV9iN010dTc3RnhvOWEweFI4ZktYZ25GX0dWRFJsRXdVMWctVmhmS3lFQXlzajhrbGkzQWpmLWhna0NZOWplTTk1cVFVMklkdWQ2TUJRUEJHcGlEWVN5M1M1TlNCMGxSUEhscHpLQi03VV91OTF0OTlGbjdJbzZBb0c0NXRLaW11eFlTNU5zaFFQaA?oc=5",
-      "source": "Benzinga",
-      "time": 1798290006,
-      "asset": "META",
-      "tags": []
-    },
-    {
-      "title": "Ethereum Price Prediction: ETH Could Rally 73% by May 2027 - Coinpaper",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeDBPZllicEhHbmdXRGQxSHk4a1lNV3RndmRQUTQ3XzJ0TEZBZGZVVHFHenVPUWJoY0pHdEllRUZhSDAxZUZYc3FZMEVabHhlUEpLY2RKcHNKTHp3WWFXbjFTNGk3Ui1iRjd2aFBNSGNjdm9peFc2X2RnNUxROVV5dm5wRzdITG9QZTdjRA?oc=5",
-      "source": "Coinpaper",
-      "time": 1798289639,
-      "asset": "ETH",
-      "tags": []
-    },
-    {
-      "title": "Opinion: Semis Are \u201cthe Area That Could See More Buybacks\u201d This Year. Nvidia and Broadcom Holders Should Collect - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNS0VXMUJNVWVxbW9zVmJZLUJTX3hoR2JBeVRBdVM0X25HMHdYYU9ldmNfdEFjdHJIa2FfcjJNeENzeWZXWmFKbFk4OHJ4cFppczJUOUdoWlJjVjg4UUhFaF8xZTlPZU5uTEE3MFBvbS15c1N1eFhyV0ppZmZKRWlVQThENGRHYmZKUUQ1VHpzMXYydENndHI4Qw?oc=5",
-      "source": "Yahoo Finance",
-      "time": 1798289457,
-      "asset": "NVDA",
-      "tags": []
-    },
-    {
-      "title": "If Anthropic and Broadcom Are Both Worth $2 Trillion, Alphabet Stock Is a Screaming Buy - Nasdaq",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTHlOUk1pOGhZT3VQUE5JMEhRQm1ST0RjODNWWEh1cnNNSE1pZHFYaTJTTElGaXYwdDNVRmF1U0l5Rm9zT3NsdHp4cFkxN2ZQQ0NjN21YQXM4aVprNTRVYWNWdnY5NkpnMl9ZcW8ya2QtMmVKODl1Mzg0MVNibm1BcW53eFlYVU56OHZjQU1YNHNSRy1zOTM4c1VVTjdWWXdSejlCM2xQd3hmWEtOUk9MMElR?oc=5",
-      "source": "Nasdaq",
-      "time": 1798289400,
-      "asset": "GOOGL",
-      "tags": []
-    },
-    {
-      "title": "Gold price falls by Rs1,000 per tola to Rs386,136 in Pakistan - The Nation (Pakistan )",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZFRtSExuUUxnZVVIQ09ibm95TUtQVDVzMnV0TFBZNmJGaDhTNTVaelRqSHNxQmZFNnMtcjVndVZPZHY0dWZLU2VXWHRSQkxzNGxpeXRYdWRFRU9FckE4cmJyeF9BdTFMYURIaUtnVmpHQ0tGVzRicndOeXM1Q3hWZDNxOFdWRnBqNkZTMWpodmVTZElM?oc=5",
-      "source": "The Nation (Pakistan )",
-      "time": 1798289368,
-      "asset": "GOLD",
-      "tags": []
-    },
-    {
-      "title": "Got $1,000? 2 Magnificent AI Stocks to Buy Before 2027. - The Globe and Mail",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOLUgxVk5Ieks0ZWlHVnJRb1FTTXc2N1FtOXltblQtdk1GV2M5VnVIUURVUGpnUkx5XzNUekRoUlZaT2VhWGdmWEMxNGRBWE5mNGVXYUlPR2ExdWlZN2owN3BRMzU0eXBFU0JTM0kxc01CekxwVG40c0dqUHlXY1lzTlNyWnowVmVOdDBmLTI1aHlkNmljNlVlVkJzX095Qk9qTnN4QU5qbGthVEMxTl9kT3o0SkNpb0w1c2ctakhzU0RwZThMZHpzN21UZ3lnWlU3QmxXNw?oc=5",
-      "source": "The Globe and Mail",
-      "time": 1798288890,
-      "asset": "AMZN",
-      "tags": []
-    },
-    {
-      "title": "Japan\u2019s biggest power company sold its bitcoin miner business. An onsen may give it a second life - CoinDesk",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUTRtcWhRX2RQelB6ZlVTRDVKcG96S0FBb0hzSXNad001ZlpzWGE3MXc2Y3Y2cGhEZ1Y5MS14WFhDeHZ1N2dZZjhqTjdKQVhZWlNXT0xwN29JZ3hMc0ZVNXc3LVk1RWJ4V3h2d2RyRHpQYWpoa0lFc0RCRU1INzRNWDJFUk92M1NkQXl2NEh4SkxWTzJhOWFucmFhSmtENHZ2RzN4LUJ0LXg2ay1qWUY5NGR0M1N1M1U5OHlSVVdYZE84T2ptTFZKOHJJQWZuRGViOGpZ?oc=5",
-      "source": "CoinDesk",
-      "time": 1798288840,
-      "asset": "BTC",
-      "tags": []
-    },
-    {
-      "title": "Ripple brings forward XRP\u2019s quantum security upgrade with March 2027 vote target - CoinDesk",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaHE4U1NnY2c4YjZTY2hMVWZqWVY3M0VHbkRnVmpNVmZYZmdGNjRrckFxY0JvN2N0NzlkWE93U3luLVVTUjhveDR2YmltYjc4cjNQQWhXd1gwX2VJRnBaMFN1aHcxNmFfSklQS3h4Q3BjUmNqbDZfOFpjanNFYXVMeGJJVS0zV3dZWk1xeTJxdmRuOGkwOGJlbDVVbGsydlhrVUlhRFRzajB4ZjBob0FvNHZiajFvQ2pkb1ppZEtR?oc=5",
-      "source": "CoinDesk",
-      "time": 1798288758,
-      "asset": "ETH",
-      "tags": []
-    },
-    {
-      "title": "Bitcoin Miners Face Profitability Crisis as Hashrate Drops Below 1 ZH/s - Coinpedia",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdDJWajB1bHU0MU8yZmNUcC1rSldITTBuTmNtdUxLblBEMWcydzNaM2JlbVUyTnJVQXUzdE0yeVlvTVRTb1hRR2NQamZfeFhGVjRUZXFJaWlfNkpTbXJEZXRYeWpRQy1HYjZ0R09VenBwTFNNZDBZRFdhenVVdDVvcW5lSXlXZXJ3aW1LTXQwdUNaUU0tdDBRd1RfYmZIaDd60gHGAUFVX3lxTFBwdjE2WFBCbnpIcEdKbS03ZHdKNmF0NTFFdDJHeU1wT01CS1NIbHBXVlBQRUV3V3hFMDdjWENDcEZtQXRXMHFzOU94SEZCZ0V6SkNMd0ZYYXJhT3ZUdEUzb0VjQXRyeWxDOWQtVjgzZ1Z6akJoVFdScnhLTGZVRW1MUlFpSi16c09pWVBuQXVDY1piOHJpaDdUNTh1LUUzRlhqN1UyTzRqbEdxcmEwNXpDd2V",
-      "source": "Coinpedia",
-      "time": 1798288597,
-      "asset": "BTC",
-      "tags": []
-    },
-    {
-      "title": "Hyperscaler Profits Are \u201cFlowing Into the Microns and the Sandisks,\u201d per Josh Brown. Their Capex Plans Are the Real Guidance - TIKR.com",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPN2JTOGJ3bUNvaXJrZl9sc2hid2l4U3dzY3h1T2o5TFRlcTJlRHlRSE1kRjNNb0R0eXRJNVV6dEVzNkhVYnluUjdLc3IzRDRJeExWZTVsVUtfLVZOQ1lyT3VYalYwZzBRU290VzNGNGFSd3luMVEzcmd1UFZWYXFSem5vMVJodnBIT052b2hfd2FMbkkwTU8wSm8tZGZoMm9KWjgtWERHQnpZVG01WTZpSTdGTXBIUDBxbUlCOS1WMFpXZTA0ZTg0TzA0UklBWTFXekI0akI5c004dTJ5RnA3RQ?oc=5",
-      "source": "TIKR.com",
-      "time": 1798288563,
-      "asset": "MSFT",
-      "tags": []
-    },
-    {
-      "title": "Gold price up 1,575 taka per bhori in Bangladesh - bdglobaltimes.com",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DdjZGeTd5Tk9nU1luNFZHQm9keEU4MXJiZUs1Qk9XOFRVMmpHbWlyb2YzbTBzMjI3clVpVmlIM0t6Znl0ejV1MWNRY0tiWlNaYWhxNl92NDBNMkEyLURxTnZfbUluTW5lNUtIRjZVdFI?oc=5",
-      "source": "bdglobaltimes.com",
-      "time": 1798288483,
-      "asset": "GOLD",
-      "tags": []
-    },
-    {
-      "title": "Apple Stock: 2027 Will Be a Product-Heavy Year - Barron's",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSThXSlBKaENGdHNCek5xMlNESlJzTnZRVVQ1dFVDdU9scHkydHNlYmJBMzBOa1hFUFU5UlV6T0ZBZlF6cjBtNTRKc185OHZ6VkNCUjFmZEJvT1pCeE5Xd3hoM1hjNmZlS0RtMVctTTFRX3VlR0k0c0kzeHp6TllTZW04dw?oc=5",
-      "source": "Barron's",
-      "time": 1798288263,
-      "asset": "AAPL",
-      "tags": []
-    },
-    {
-      "title": "Solana\u2019s tokenized Treasury market reached $1.5... - Pluang",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdGZidk9hVE8zcmlxREUyNnljMWdSTndRaU9CQUJfSm9DMS1lWkJLUE9fTE40V0tmSm1VMVM0S3ZiT1hBTnVEODMwQzNSMEo4XzRYUW8zVkhzRl9MVjRkOUJXS1BENnMwcExLNjBfMUU4MWp4emg4Y0ZDQnZWYjlSeDJlOGtoTExXaVE?oc=5",
-      "source": "Pluang",
-      "time": 1798288210,
-      "asset": "SOL",
-      "tags": []
-    },
-    {
-      "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
-      "link": "https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are",
-      "source": "www.coindesk.com",
-      "time": 1798288200,
-      "asset": "BTC",
-      "tags": []
-    },
-    {
-      "title": "Silver Rate Today in Kota 26th December, 2026 : 1 KG, Todays Silver Price in Kota - Business Today",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1yUXNvelJsUGs0MVNOelh5ZjY0b1pVWmRjRHNPbFU5VjdBOTEwMVQyUDNhYXhzNFNjcVQ5V2xoWFF5Nkp5TmYtaXB4V0NQNWJBbXVWcnUwWENINUdrcjJyX3lzOUVMSUI0WnN5N1FIR0QtQQ?oc=5",
-      "source": "Business Today",
-      "time": 1798287889,
-      "asset": "SILVER",
-      "tags": []
-    },
-    {
-      "title": "Battery prices rose for only the second time on record this year. For the first time, they were higher in America than in Europe - oEnergetice.cz",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOeDlJRWUtWlExSkxUMXgzckhVSEk3enk5QXQzaEdTdkwzT3l1VzNnVUpRUXpneFZiLUZNNmpGQmJwZmNXSXdmRTZmRm1sOVdGdTZHRUxjcnBUQ3AyellOdUplY0FOVDNYMlVRQS1ST3pkWWZGMWYtT2w0SjA3VlNJZDlKNUpyVjVvSmtOSERJWUo1bjM4SDdhUDNESFdBVEJXMGNnTlVQR2ZPTmRobEpmb2ozLUhRYjEzZHc1X2ZFZ2FSNDhoWXBWajZCYWlNQjRFbm11VE52aGlQQ3k1UFdvcEdlVzBRUV8xbkM4bTRRQlZ0M2E0ZVp4UmZRaw?oc=5",
-      "source": "oEnergetice.cz",
-      "time": 1798287780,
-      "asset": "NATGAS",
-      "tags": []
-    },
-    {
-      "title": "Silver Rate Today in Kishanganj (26 Dec 2026) - Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBFOVlpUVZOWkFndWx3MmR1WHhFTEMtNkY3eWpMUVZlVnlWLUpJOGNYMzF1dVpMNXFsNVpaTWJ2M2hnci1IdkZaOTlPb3hNcS1oMzN1OUxycVlsN1hPSUVGU1R4cGNhajBGY3B4djZiYXV0MHBQMHJULTRR?oc=5",
-      "source": "Kotak Neo",
-      "time": 1798287744,
-      "asset": "SILVER",
-      "tags": []
-    },
-    {
-      "title": "Silver Rate Today in Dimapur, 26 Dec 2026 - Live Silver Prices Per 10gm & kg - Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KalRBTDlRUGJ1dzluOHRUYjZacE1ITFJoTnFzYUwySzVNbGc1SU9BWE96cDAxbEFINDNnQ1VzeHp0M0FkdXBQaEJ4Z3pmZ21nVi1TemhlU2ZXc0V1TUhucnNKUm9EVFdvWWJDTXBWc2hTajlLZ0E?oc=5",
-      "source": "Kotak Neo",
-      "time": 1798287720,
-      "asset": "SILVER",
-      "tags": []
-    },
-    {
-      "title": "Silver Rate Today in Siddipet (26 Dec 2026) - Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE15b1FmNVFtME54NkZ4M1hqa1o4VEZkejFHOEQtYVE5SUxDQXRqa1IwVVhfNzhMU0tscE5Ua2dyclV4TkoxLTNOYTNVRTZfLU5DM2JaWnhIZEQyUHNBLUZKZWIyU2NfbGRscGlvVUMtYVdUbFMyQlRN?oc=5",
-      "source": "Kotak Neo",
-      "time": 1798287564,
-      "asset": "SILVER",
-      "tags": []
-    },
-    {
-      "title": "Gold Rate Today in Kokrajhar, 26 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE53S21FWVJzeGhHVlI0T3Q5cm1CM3FfZDVwaHNUb1A1emdCcmxtTHJ1N056aHNYY3FkRjZsTmJDODZfU1pobDNISTBvZ1g3TmNnVkktU3RESkUycHBleHR0aGkxVEllUUt3d016OVM1RXhTTEk?oc=5",
-      "source": "Kotak Neo",
-      "time": 1798287516,
-      "asset": "GOLD",
-      "tags": []
-    },
-    {
-      "title": "Gold Rate Today in Jaunpur (26 Dec 2026) - Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA5MFBUa1VEOEJEbF95bEg5V2RQUmNNbkxnZDhWU1YtLXRPSmJMOU5BVW5MUFJhZjJfN1I4RnczRHNiUV9QWEhoR29uZVZMNllMc2RWZF9laWtZWTJBczVRQ1l6N2hJbVIzMXpjNUVUVW0?oc=5",
-      "source": "Kotak Neo",
-      "time": 1798287493,
-      "asset": "GOLD",
-      "tags": []
-    },
-    {
-      "title": "Gold Rate Today in Dibrugarh, 26 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1MeXpUemplY3Y1Wk9XYVUzX1o1ZlBuVXpzQ3dJUmt3WGZqLVUxRFBremJJallFdm44Yl9DQTBTbFQ0bUg1T3Ywb3F3YVhQZTdnaE5qUFZTbWt5ZVVCenZyWEZKZmV6UmdJSnhwMWJveHlaWDA?oc=5",
-      "source": "Kotak Neo",
-      "time": 1798287437,
-      "asset": "GOLD",
-      "tags": []
-    },
-    {
-      "title": "Silver Rate Today in Palghar 26th December, 2026 : 1 KG, Todays Silver Price in Palghar - Business Today",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1CU1d5TnR3Nzl6cmVRekxQSDhqSWNyblZURk01MUJoelBhOWw2WXkzTU1NSU9ZWXFZNDhLb2FIWGNsMUE4dGczRFdqcHNyZWJ6NEozY0NPMFFid0lzYXBYLWJ1X2FfYUp5XzJUWnBucXF2N1JUMHc?oc=5",
-      "source": "Business Today",
-      "time": 1798287235,
-      "asset": "SILVER",
-      "tags": []
-    },
-    {
-      "title": "SpaceX Could Become Nvidia\u2019s Biggest Customer in 2027. Here\u2019s What It Means for the Chipmaker. - The Globe and Mail",
-      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPRUJ6RFBLUVU2U0xHbTFXQXNhNHB3b05oQlduSjBxUlFiQVRxN1dyMW9vaThBWThnTjN1RDZuX2FaaFdRNlZKLWUxTUZpYm1lRjZLUjBhLWMtNUxDckpaVGg4VzROS3FlMkU5cmdjY3B2WUZSaXRJSVJJUnU2bC1kcnlRMzFuVmhVRmdGdVRON1J2YTB1RlE1ZXcycmV6azJpV2VaUDA0aHMwNWxXSl9XckFCM1ozMVF0cDRxYmkyX2d1N0xtcHI3a2ktZWpKM2RHYWNORHVuVUxxMThHa19OQ1haT25ySFhTeFRoS0Jsb0JWanB2N0llNEl1QTA0NWk3U3RnWjQ0WE0?oc=5",
-      "source": "The Globe and Mail",
-      "time": 1798286917,
-      "asset": "NVDA",
-      "tags": []
-    },
-    {
-      "title": "Advanced Micro Devices (AMD), Why Is Fresh Attention Building Around It? - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVUY2SVVkWV84Z1Z1MWNDcHhqb0YtaEpUNm9KbG43WUUyc1lkZGZYZldrMjJmUGtMblFWMWZRS0VZOU5vc0gxek1seXRsdDVuZ09KU3FrMHZybURyVE12NmR3QzEzbXVkM1JQN0tTWTNGaG5XQUd1VS1nenptYnpTLTdqaFg4MF80QkJkOTJDYjlLZ2hrTVRyb1ZUSQ?oc=5",
-      "source": "Yahoo Finance",
-      "time": 1798286763,
-      "asset": "AMD",
-      "tags": []
-    },
-    {
-      "title": "Stock market this week: Cadence stock falls 13.8% - Opening Bell Daily",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE83Vl9pLUk5MnhDVGtaLUtUcVNRQVlBLS1WV2NLMHg0Tll3OFlNcUFPTmNYVjBBOUl1THkxdTZtOTJ1Y041OGhKYTdIYVZFU3BjVTRfSm1BNXRILWdzYTZfMU95S3NMWG9rc2Ezd0NTRGJQeV9PTV9tc2lEdks4Zw?oc=5",
-      "source": "Opening Bell Daily",
-      "time": 1798286727,
-      "asset": "TSLA",
-      "tags": []
-    },
-    {
-      "title": "China's 'World's Silver Tower,' built from 50,000 taels of silver, sells at third auction for 20.95 million yuan - BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NTmZ6NWxmYW4xZGpJUVdGSlkwdGJ0dWhUdWVpVmN2WGRjcXFMVW55ZmRLbDhReDdGYVhQcXhSeWJUTWc0ajhuN0Z4WmdxYlNUbE43ZGQzQm5tM2ZObUZIRFh6cDNzckFBYU5Sbm9QQjJ1VEdKWlE?oc=5",
-      "source": "BigGo Finance",
-      "time": 1798286700,
-      "asset": "SILVER",
-      "tags": []
-    },
-    {
-      "title": "Gold Rate Today in Cooch Behar, 26 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51SVNyaHNzbl8tbW1LTUQzRkVWMGFZOW1Yb0xnZFZWbFVVZDN5ZS1FdEEtMVdZSldyVXM2V1FXZVNLX1ptT1JwTXVrVks0cmhabWVtVFdudTAydXd5Y1otdnByVXhwY0gwM3VpS0J1SDU1XzBDWXc?oc=5",
-      "source": "Kotak Neo",
-      "time": 1798286693,
-      "asset": "GOLD",
-      "tags": []
-    },
-    {
-      "title": "Natural Gas Price Forecast 2027: Storage Surplus Keeps Sellers in Control - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPd3M3UUd3Qkh3QlU5aVpxYnQ4Vm9HcUd1eS01aFdYVVFnekNvVDVXVlZ1cVVpZ1c5c1IyVFRuSVFwUWVYQmw3ZElpb0Zaai1iOWVFRWo4SUdvX0tBY1lHOUtyV2JNbF9MRWtXZWIybVB5RnF1QXNxTGVfMWVRUUdvQmNLVE81d3o0YUlCUEJkZExlcF9Oc0JxY1FMaFF6bkJWUmhGQ0NYZkJXX0xRb2hpMTVMUTdsdlVkNS0tQ3BKOFc?oc=5",
-      "source": "FXEmpire",
-      "time": 1798286630,
-      "asset": "NATGAS",
-      "tags": []
-    },
-    {
-      "title": "Gold, Silver Prices Down On Weekly Basis Amid Fed Rate Hike Fears - Ommcom News",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQc19zQnFHX3VaeXBXRFFRT2FDMjh2RTd4U0pSNUVxTFJqNWJBcU5td3BINW5yamc1UFp3LWRBR0pyUVMzaGdhcTNPSjhBSldtYUdPZk5ydkVNYVhxZjA3WGoyWnp6YWRyTkVnMFJKaHZOek9iamNIR2dmZVpiUDNPUEZ1b3Y0eW9sTjNIZFZndEFGVHF2bElZalB5M2NMTWF0UFBYMg?oc=5",
-      "source": "Ommcom News",
-      "time": 1798286577,
-      "asset": "SILVER",
-      "tags": [
-        "macro"
-      ]
-    },
-    {
-      "title": "SpaceX could become Nvidia's largest customer in 2027 with about $250 billion in chip orders - PrimeXBT",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMFJYMkkteURRRGNUTVVlUGhHMG4tNFRhUEJLbjJibEtKaEJ6cW1lbFdOYlU1cW5vb2RMT3RNU3hvRW8yMUNYUnh5X2RmaVJoQkR3d1JBaDZ1WWRZZmY0d0E3U1ZycVQzWUxZektmbHRDSXlTR3ZqN3JQekkzTXk2T0ZKQ2JFWlZ5dmVIY3ZMaFlfekVTYWJjZTJrT3BHZGxOcDl5aU5aUUVFOUE?oc=5",
-      "source": "PrimeXBT",
-      "time": 1798286533,
-      "asset": "NVDA",
-      "tags": []
-    },
-    {
-      "title": "Ethereum Breaks Pennant Support as BitMine Pauses Buying at 5% of Supply - PrimeXBT",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNLVdUUU5SQjgyZzdHV2NNRXc0Wjh0SFJVcGs1UjhzSkZWUnFmaWNndVhYNEd4cVhNZE12Y1htOHhTUlN1enUxVzZmLVVnc0VmMXR3dzI3Ty1DeHQyN0UxODhNb3VxYnBXSzZWYmFHX3lIT3ZNcHBHZjdtUXFlcXJQa3g4Wm40ZWpmVjF4Qnl3aWVJUlJZSWx2SE9QZTJaYk0?oc=5",
-      "source": "PrimeXBT",
-      "time": 1798286532,
-      "asset": "BTC",
-      "tags": []
-    },
-    {
-      "title": "XRP ETFs End Two-Week Outflow Streak With About $4.4 Million Inflow - PrimeXBT",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOU0FwS3hsTktJeWpJWlhONlJYMmh3RU9vamMzTTB3WFdkT2hTZzNOMDAwTFlDaWdtNDBhU21ON1d5TXN0Mk84QzAzRGZHdy1iRnJiLWVHQTUxRVhwWVE1VEg5b25hVEoyUTBIZWRmblJ3aHRRM0JMcWhxZGpSTGkyRmttUEZhaHRqdE9lZFBsSkprU2c4YWtrSA?oc=5",
-      "source": "PrimeXBT",
-      "time": 1798286530,
-      "asset": "ETH",
-      "tags": [
-        "etf",
-        "flows"
-      ]
-    },
-    {
-      "title": "Kalshi Traders See $63,000 as Bitcoin\u2019s Potential December Target - PrimeXBT",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSElEM0JCQWd4bUZnTXdOMGN2SFhlUFN5TXFlRzA5WWdtd2JuZEpLOGgtVTdySUx5c09saFNoZHlxSlhsWUZzODB1LUVNUVNQVTU0czZvcG9aMmJKUUlTcU4tOHpWcER3YmhBbVpzSmEzZ1lnWkdPNk5neWJvQmpLRjhTbWJ2UEpRTGQ1ekw3Q0wwNUU?oc=5",
-      "source": "PrimeXBT",
-      "time": 1798286528,
-      "asset": "BTC",
-      "tags": []
-    },
-    {
-      "title": "Silver Rate Today in Nagaur, 26 Dec 2026 - Live Silver Prices Per 10gm & kg - Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1JWWlpT3ZaUjdidnhKdDJic29mQzdNRlRiSmRZOWpsZjhqM094TE1KLU1ESFhWNmJwdnE0TDlPUG9VbDFVdFlGRWllYzd3cVJ1S0JvUlh6bGJ5YzhxMVVIQVJUTlp1ZExsOFFwbGszRGlYZkta?oc=5",
-      "source": "Kotak Neo",
-      "time": 1798286473,
-      "asset": "SILVER",
-      "tags": []
-    },
-    {
-      "title": "Key facts: Ethereum BitMine stakes about 85%; SBI selects it; Sberbank launches Ether trading - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOS3ZvZ3RJQnh5eHhwVWF0aUYwa21XUWR6aXpObWhUZVBlT0lVRkdNYXhhQjhaXzZCTmVGd3BhVTdYTzRSa0ZSbEZXbEY2Rk5KRFIyVUhvMXFaTjhsLXB2TjdFRXQwWUFpMER5SXZxY3RvVC10UDFHQlk0YmtNOTNKNktYeThrMlRDR014eXhyLXF4WEYybXI0QTh6dUJfVlZzWHpLejVNRkxTZlJHVjZOYm1DZkdjN3JFRjB5TXRaNVc4QzMyYWZOMFRXYlRjTG9XRVlwN3JnTm1ydFd5TWVnQ2J1T3BQdw?oc=5",
-      "source": "TradingView",
-      "time": 1798286400,
-      "asset": "ETH",
-      "tags": []
-    },
-    {
-      "title": "Key facts: Solana Samani sells SOL; sends it to FalconX; post-quantum mainnet due 2027 - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQOFotSkFVZG4xYVhPeVpBY1pEZmIxZ0VsZmlKNTBQME1SdGEzMkdReGY5UTE1Nk1TdFMzRFFXbkhNbS1ERy1UZkU5bW9uckJyZEJJRUQ5Wjhwb0tqMjNpdlZud2VmQnZuS3hpU3I0UzBXMFJ3bW5CRlJHbjhXemJzRnRWSGx3dkNWWHVPMU5lTFJEMU5qTzFkOFJfUHY4bkN2Zlhmem5OLVprWThQaUJUb2hkYzNQR0xXNHIzWVU3bG4tMFV4V3ZITk5YOElHOG9nSUlTZFVTcVJSd1E0aEE?oc=5",
-      "source": "TradingView",
-      "time": 1798286400,
-      "asset": "SOL",
-      "tags": []
-    },
-    {
-      "title": "Gold Rate Today in Mahendragarh, 26 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9fSVRHMTQ4ZzJZWVJkWE5jRUpfUlVwNzhZcFhzVFk2QXRoSGtiQXJGeUU3NGQ1cUpybk1JN0pRNDBEcVRVZkpRRTlXYXlidlVLUHRmVkRaUjY0OFVNdXR6OUZQSVI4d3ZWTHZDN1dTY29qUkFqUnpr?oc=5",
-      "source": "Kotak Neo",
-      "time": 1798286274,
-      "asset": "GOLD",
-      "tags": []
-    },
-    {
-      "title": "Silver Rate Today in Gondia (26 Dec 2026) - Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE54TmpKVWpnRmxhNzcwdUltRmVESTE4X0tuR2ZzVHpNNnJkU2paN2REZm9HamFScFFlZ2Q5TE1Ka2M1dUVEcnBqc2ZMUDdleXRPa2phai0tRVRTbW9OTFc4V2NJZU5hMlc3NVRaQzR0M3FVNUhl?oc=5",
-      "source": "Kotak Neo",
-      "time": 1798286254,
-      "asset": "SILVER",
-      "tags": []
-    },
-    {
-      "title": "Bitcoin price in 2027 and how much ground BTC could realistically recover - Crypto News",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNjZzTUU3S25EV1d3bzc0b2EzaTZBVTFNWjJVdW1KUlhlRldSaTVCaTdfZ0tHTUdBaHVuckN4WlJNMU1YVjloa1FVM1NuNVpxNWxwQlZUelpfTzhJcDk3YV9GaGJ4Zk01S1FUUXZDbmYtYVg2dldvSTJOR1RZZ0VDeTBIbWhKUFljaVZJYWZhMC05Nm1MbnNaUkJn?oc=5",
-      "source": "Crypto News",
-      "time": 1798286100,
-      "asset": "BTC",
-      "tags": []
-    },
-    {
-      "title": "Amazon: Accelerating AWS Growth, Custom Silicon, Improving Retail Margins, And An Attractive Valuation - Seeking Alpha",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMTBwWXBvRVNydUFBQ1hnQ0J2RklGSEItYlBOdFJSRDRaUmpWUUNjYnduT19FaUp3bWh6R3VNMDhHQ0p5S2RSalhJclhxNHdDc2VWMjlwbFp3M1NoRmNaOGJrQmVyZU5kSDFhb0I1N0hQSUM1YTFXMkpnZkxuMXcxbGxYcWo2V0QzUVNoRC1BYm5lcW4zemRhSWR4YmVUaF9pU05PZzRSd3RvR2tWWGxQbnFOaFR0c2w0YTU3QTFmTlYwdW83R0xhanY3M1pQS0hJMzNDbHB3?oc=5",
-      "source": "Seeking Alpha",
-      "time": 1798286077,
-      "asset": "AMZN",
-      "tags": []
-    },
-    {
-      "title": "Bengaluru Bullion Rates Dec 26: Gold & Silver Prices - Rediff Money",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbEdFYjJlU3pLQ1ZiQW9obWxjT3VjZ3hPbkxGVVZ0WUw1X0R2ajFtSVhXNEt2Q0hhNEZoTUNEcE1BVkZaUm9oUl9tLVZCb3o4Z1Rjem96T2xXZnJ5Y255ZzhmTmk5MEI3REQzRy1BX0FrZXAwRl9FSGNHUk8yS2ZrODVJQkotMmtjOFdpaVI3ZFhLdHpoN21SN0Y5VUUwcWYyTEsw0gGoAUFVX3lxTE93RTMzOWJPLThSb1liSDlGVl9rT1NhMEhmRmZzM1YxTk92S2xRako3NWFDYnZJQVA4NS1YZ3J3NkIxSTR2WlBGVl93SmkycUszelBILVdSNGsxRElOaUhIX1d0V042NExMT2VrT1BYd1NhQzB1TjIzNmtkUUJ6eGJjemw2UHBTVUlrMnFBTjl5ODRyNGNBbU9LbDIzckJzWHRTSVZPSHBOcg?oc=5",
-      "source": "Rediff Money",
-      "time": 1798286069,
-      "asset": "SILVER",
-      "tags": []
-    },
-    {
-      "title": "Gold Drops 0.6% Weekly as Egypt Prices Fall 3.5% in 2026 - Sada Elbalad English",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE10M2tVZnQ2Q3ZCSFFfZjBMRGcxUHl1allpX1JzTEZRZGRsNVdmRWZURkMzRnp2UWVVT01HT1BJcE8wejV5Szd3TF9hWURGZ0t5R0QzYkJ5M0R1Y25acElXQi1xQWIyVWExcm42WmViVU5vcXNPQVRISQ?oc=5",
-      "source": "Sada Elbalad English",
-      "time": 1798286057,
-      "asset": "GOLD",
-      "tags": []
-    },
-    {
-      "title": "Silver Rate Today in Surat (26 Dec 2026) - Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5FQUtxaXhqTWpzbkh0cTU4ZlhoMGtlRWJlNXA1MVN6bWxNWkwxclUtM1pENjh3LWtTSGVQUWJvTFhaQjRMNnJqb3BKZ1c4aXM1MU5keEpld2RiREFISklOMm9GUE9RUlN6LWhEVHZjZ2lCQXc?oc=5",
-      "source": "Kotak Neo",
-      "time": 1798285819,
-      "asset": "SILVER",
-      "tags": []
-    },
-    {
-      "title": "While Asia and Europe Scramble for Natural Gas, the US Glut Has Nowhere to Go - EnergyNow.com",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQR0NqbzFZdzY2b2wzLTV2emVwQjJzT05rLWdwVVNzYXJWYzdBejJtVjNtTjdRcGg1dFhfVVVUWlQxRGFFNGZoNWp0YzJRVWlPV1dXYU8zSEdtUVV4WkxUY0VReDBUbDU0NFl4X3RmM3ByVWltVXliay12STItUDI1aW5sbk10ZU9UcUdjX3hTWm4ya2FrdTdjbE5Rb3VPMmVjdFVWX1NvejZfMFE?oc=5",
-      "source": "EnergyNow.com",
-      "time": 1798285643,
-      "asset": "NATGAS",
-      "tags": []
-    },
-    {
-      "title": "Should You Sell Apple Stock Like Warren Buffett Did? - Nasdaq",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONWNMSWN2MnFPeXNGVEJsZmZXX190N0RYSktUWEl4ZFhscWs2V3RLdjZNSV8wUy1pWnlNeWZ2QmhnekR1Qzc3OU1za3R5cEpXYjNuTXZSbzZkbk41eGliSm5jQzlxSFViemk0Qm1sSDBBX1duNmFJRFFseElGaWtKRHoxT0w?oc=5",
-      "source": "Nasdaq",
-      "time": 1798285620,
-      "asset": "AAPL",
-      "tags": []
-    },
-    {
-      "title": "Gold Rate Today in Palghar (26 Dec 2026) - Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAwODFmZ0VwQ1pxb1o4VnlKZ0FSNmR5cFFsaklIRDBxNXAtVGg0WHBiSmlrY191TVRqQ3VGbUR0bmlVUzJqTTZqWVhvZUV4Vkl3N0xYOHBjZW5sWHo1LVZMYXFmZnlLR0l1enhBckdYaUw?oc=5",
-      "source": "Kotak Neo",
-      "time": 1798285516,
-      "asset": "GOLD",
-      "tags": []
-    },
-    {
-      "title": "SpaceX Could Become Nvidia\u2019s Biggest Customer in 2027. Here\u2019s What It Means for the Chipmaker. - The Motley Fool",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRzJNVUF4WkItdEhxMV9IakNFeGlKRGtHOVIzQ2RDWklKbzVUSzNfY0hjS1VDbERzUmE3NzlxcFBHWDRORDhpREZ1Z2pRbm40Q1V4WUdGTGg4Wm11dXFQZFRoekNRSGplTmFucWR1cmdaejk4RV9zcFcxOFlWSEJmMTcyVWFEYjRvb2tMM0c5SkxTdWlPVTVHLVRnQnVzSDV0NG16bTVQbHFkS0FNTzg2VV9vYmNSU2NaWDdXLW5sVHFQQ2ljUmlWeVpiLV9xUQ?oc=5",
-      "source": "The Motley Fool",
-      "time": 1798285501,
-      "asset": "NVDA",
-      "tags": []
-    },
-    {
-      "title": "Bitcoin Price Prediction: Options Markets Eye $62,000 by June 2027 - CryptoRank",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNY1N1bHJEMVR6RG94ZzBlRmRTZnNJSi11SWJQTE8yV3dDaENEaC1Td181MTJHYVpOMGw3NFJGM3kxS2pPalhqcF91QlV6NWVfWHZMakNqbkU4cXdCamRMNGhxVUYwMWtlTHdXM05HbTlGWFE3WTZLWHNZbXNkeFduODFGZjNYTE1lZUdfTmxBZ1RtYkx6ZGNTM3MyMzBjWnNycVJ3aA?oc=5",
-      "source": "CryptoRank",
-      "time": 1798285476,
-      "asset": "BTC",
-      "tags": []
-    },
-    {
-      "title": "CC Defies Altcoin Correction While Bitcoin Slides to $49K: Weekend Watch - CryptoRank",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOa0xaSVpjVTJTWGtMVEpNUUNRQVQxWk5MRXFjcUdtYzBFU2JfczRkcVQ1QWJUZ3dncl9jbklVSW5QZFNQRS13bmh3SlNQOEdqYnZRLVNkcHNGVG8ycktUWWczNGYybndnZk9NSnZvZ3hoWUVaek1welpMQWg1U3B1TkhWQXk0MU1Qbzlaa2NFZG1VdFpiSlFuWjRtS0k5b25kYjR5dmhZdDFtNzVT?oc=5",
-      "source": "CryptoRank",
-      "time": 1798285475,
-      "asset": "BTC",
-      "tags": []
-    },
-    {
-      "title": "Steady Oil Prices Set for Weekly Gain as Iran War Rumbles On - EnergyNow.com",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPR0hybHB2cl9Pekh6U0pXVHdhbXhxODREQy1JczduYmJLOU1Oc1BLWXJDY2RaUmVKdGt3YV9LTjV5b3BRaVRHY05BUUdtYUw2QlBaQmI0MVlaVTZNSk1Sc2E1bVZsbFhLaFV1WlhNUE5Vcks3blYzMDJ6N1UyZHB4UHVIb3dPX0lkdXVlWGFUb3J3cktienc?oc=5",
-      "source": "EnergyNow.com",
-      "time": 1798285422,
-      "asset": "WTI",
-      "tags": [
-        "geopolitics"
-      ]
-    },
-    {
-      "title": "XRP News: New Proposal Seeks to Burn Ripple\u2019s $25 Billion XRP Escrow - CoinGape",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdndIWVlkUy1zeEtfZXpTbDhkVHVJU2xaakEzaXc5Q2xaRVI4OVVTMEhLYWhLXzFZSGZSblpWWHZaOC03NkJNcXFFUmFxMUFlS1lIejZyWjRfN21Ga2hjSHBUZFJ3MTFEdmlKSUVVRk5DSm1CVzNKZnRaUWowX2kwTk92aTFDVW4tX1RHVmx2OWs?oc=5",
-      "source": "CoinGape",
-      "time": 1798285413,
-      "asset": "XRP",
-      "tags": []
-    },
-    {
-      "title": "A proposal would burn 30.8 billion XRP held in Ripple escrow, but it has not yet gone to a formal vote. - Pluang",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUHZncWVVRlZUTzg0UW1DbnA4enFBYWZ5MlRYd3dvWEMwcHlkY2JSNTRrMEtZSklfZzdDX0l1TjJOQzZzY3BlY2NWMkgyZFhNRG9xdHY5N3N5b2xSMmQwZkI1VVdIWUJvX0hQR0c3b2V5S0dvRndIakhqWUxJQTdTVTA3LXQ?oc=5",
-      "source": "Pluang",
-      "time": 1798285312,
-      "asset": "XRP",
-      "tags": []
-    },
-    {
-      "title": "Gold Rate Today in Bathinda (26 Dec 2026) - Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1EVHFOVjdyc0Zud1daWmViaUhIb1MyTXBNNWdQVlFCZHY0dThPWmUteDhMZG1JbFplSF90VG8tbzFOeHZDUXNBVVZGd1FUaGpDSGFFeUhsejJTQnV4Z1puMEQzRnd0UHBrZEdfYjB5TGlSdw?oc=5",
-      "source": "Kotak Neo",
-      "time": 1798285187,
-      "asset": "GOLD",
-      "tags": []
-    },
-    {
-      "title": "Manta Pacific restarts after a halt froze its Ethereum layer 2 for hours - Startup Fortune",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYzVmUDVLNW1ZRzU5Q05VRzBkcWdsOUZLNTdHbFZZUDhteUtLVUJnZ2x1VGhtN0tadlJKVHRWWm51NzZnMTBaTlo1NmNITGVOTVdRdWt4b1RaY1NXaVBTRjJWZ0l5SHBEbU45bVMzdWhGLS1JZnoyemlOOUNjSVhuLVRBYm5OcTRhbVdmYUJKMlFTOWswa3hHcVE1blF2SzFkd3c?oc=5",
-      "source": "Startup Fortune",
-      "time": 1798285105,
-      "asset": "ETH",
-      "tags": []
-    },
-    {
-      "title": "Utility Bills Decree: gas price cap for electricity generation from 1 January - la Repubblica",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNa2F3WUJROUNsU2U1azRqWE1uOTc2ZGFORjdkVXRVVkVzcklqRUVpLTNRX3hESG5Rd1pjTENfU2NvaTFTSllhbV9lUE5uLU9JTzVfR29ldkVtMTN4Y1ZXdUNNcU5aYWhqQVVxVEx6bGlnQzF6bHV3MkFWS3Z6Qm5kSXhwcEdEODd1Wll3d01uWklUT0ZPR2lsSjY4OGpqVmp0WjVEZnpxX0ZvQUxWdkxyS2tMcDA4a09kbXM3THJOb1RuOFRqdUJXcHZFVWozbWRXeGdYX1BrVQ?oc=5",
-      "source": "la Repubblica",
-      "time": 1798285011,
-      "asset": "NATGAS",
-      "tags": []
-    },
-    {
-      "title": "AI Data Centers Could Drive a Silver Demand Surge and Precious Metals Shortages - Medium",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcWlESUUxQVljOVBlMFpsRHlDRjNLVWdlaFdlTTR0UVh0R1hMbWtFUThUY0Fhd24zVHVGM1ZzVGRDVHVpUGFTeUllVFY3el90akRuek03RzFVRmwyQnFXNm1wQVpsaEM0WDJaY1FlMWJrWmFHZVZfQWZtNWtsdEJhV1hacGVLZ2lsbm1hSzFZeWQxV19UOXlvYnlqd2NmQk5OaUxpWTVRLV9FT25UUmNxUXQwUk82NEQ5bS1JVm5IZUw4OGtHdElzSDU2SQ?oc=5",
-      "source": "Medium",
-      "time": 1798284661,
-      "asset": "SILVER",
-      "tags": []
-    },
-    {
-      "title": "US Oil Exports Seen Rising as WTI Discount to Brent Hits Widest in 11 Years - EnergyNow.com",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNX3luNXdhdlRCSHlJTXI0SXdTT2xtbXZmbnVQeVUyeEZRLW03QU1rMFFJajk4Y0M4cXFKZFdlX01sTUpvRHgzNVFaRGZ4YXRFQ3ViWHZuRjhkaE9kUEVCQjlxcmNtSDZtYzFycmI3SHlHcFdBRjBkcHprcXRJNnFSb1lsOXpndlhoSGZOTHBVSm1wMUtnVUNEVUdXLTBsM21OWUV2WTJPd2YxYW4x?oc=5",
-      "source": "EnergyNow.com",
-      "time": 1798284622,
-      "asset": "WTI",
-      "tags": []
-    },
-    {
-      "title": "Silver Rate Today in Gonda (26 Dec 2026) - Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1iVTFCYi1VcHdoRDN0ZDc1Uy1BeDdvakl2NDVsbTZMOHNGNEdLT2wtZnN2RHJKVkJLVkdNTFZtSlF3Y3YwTUV5OVJ0RUNCbzRPdmw5VzF1cmhoZkJ2amMwZ1Rnbkxwb2Jfd1RXR0NOcnJ4YlE?oc=5",
-      "source": "Kotak Neo",
-      "time": 1798284557,
-      "asset": "SILVER",
-      "tags": []
-    },
-    {
-      "title": "Oil Gains Nearly 3% After Abrupt End to Russia-Ukraine Talks - EnergyNow.com",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQLWtYZERTUXQtdlZ5Z0tDa3NCMEFGcjdYZ09lMmROMy1RdWlCZnhrUnN5MVdmNWxFVGZIZEJSLW1hcFdYdXgxT0I3bkRMMlJ4SnNJSkptRnJFSkZzUHlLR3VVZ0VyTTY5RWlfVVpZdXhrcXFMTmNnak54Q01JbXlNaFNBRndacmVjNGMtTW9YS0xfN2E5?oc=5",
-      "source": "EnergyNow.com",
-      "time": 1798284557,
-      "asset": "WTI",
-      "tags": [
-        "geopolitics"
-      ]
-    },
-    {
-      "title": "Gold Rate Today in Kullu, 26 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9PdEdiRThsTVN2aHJabkR0Y0RNeG1pY3FXZXVnS2hYbHpEbkpHLXBWZlFxTllUR0Jvd1dmYmxCSkRoR1NDaWoxYVA3dk5qYUkxVHNLWU9JSEdxR05xUUZZWXRnRENGU0hNdVlNZ1Rn?oc=5",
-      "source": "Kotak Neo",
-      "time": 1798284531,
-      "asset": "GOLD",
-      "tags": []
-    },
-    {
-      "title": "Gold Rate Today in Maharajganj (26 Dec 2026) - Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4cERMMjBuN0UwcXlBY21nWGdZV3A5bENHZGR6SG5jbDd1dU93S241YVlVc3Jqa2ptaUd0elZlcEp5TkdFNUZXYTBUTWZrbWEzdjJBcmNjS05FcUNDdElZUklMc1ZJMGFzbjg1WkxKbW5ZMGlKRHc?oc=5",
-      "source": "Kotak Neo",
-      "time": 1798284528,
-      "asset": "GOLD",
-      "tags": []
-    },
-    {
-      "title": "Gold Rate Today in Sundargarh (26 Dec 2026) - Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1UWHAzT01OSzhTY09QczdxNWtYMEVZTFl4a0sya0RWbC1Uc0pUNy1DNFBDNTFQV3o0bDNMMHVIb1BWZUw0U0poNkR1OHFNUW5pMmRmc3pQOGhIRVM4dlRjUjhGcmtmVUhsQ1VLd3oydzA2VG5L?oc=5",
-      "source": "Kotak Neo",
-      "time": 1798284495,
-      "asset": "GOLD",
-      "tags": []
-    },
-    {
-      "title": "How Might Trump Combat the Spike in Oil Prices? - Energy News, Top Headlines, Commentaries, Features & Events - EnergyNow.com",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPc0RidkZFam5jYUlXdUwzMWNPMVBmQjB6QnRQQU1PUE94dnMwbHhBN09memN5VURzXzNIcVptV2JXUjdvYVJlbGtnblJ5Z1p0a3VVYjkxay1xQ3plOWJPNF9NRkxCcm1tYWFIdDNfdDlfNzBCMzQtYkJNT1B0bUYxd0tJWQ?oc=5",
-      "source": "EnergyNow.com",
-      "time": 1798284358,
-      "asset": "NATGAS",
-      "tags": []
-    },
-    {
-      "title": "XRP Slides As Thin Trading Drags Broader Crypto Market Lower - MarketForces Africa",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVUFaVlREaV8wOUJwU1J0LXV6M3pJSTdlSnFZeWZzVzhHR0JBNVU0UkpuZ3RyZUJ6TjZmTk9rWlB0MjlScnd4VnpZcUwtSnpvUGVQNER6MlhOclZiTWxjanJ5RERhcjlGZFRjcG4xcUZFdU8wb2JSMkVfX0Nha3N4SmkxeU1IaXBPbWhkYmdlQzU?oc=5",
-      "source": "MarketForces Africa",
-      "time": 1798284213,
-      "asset": "XRP",
-      "tags": []
-    },
-    {
-      "title": "Gold Rate Today in Alwar, 26 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBuUGRLU2tXdEVMel83RG5lVjNOc3RzcjVCRXlkT3RUY29TVjg2VmNOT2R5Q0tLYlkzUmtXWk1IS0UzRnpXcWxMZzRqMGgtRTN6OVlleDZZeFBSczFGR1ZYM0E1NEhSbjlYSU5HZThB?oc=5",
-      "source": "Kotak Neo",
-      "time": 1798284035,
-      "asset": "GOLD",
-      "tags": []
-    },
-    {
-      "title": "Gold prices rise by \u20b9478 to \u20b91.25 lakh this week: Silver up \u20b9470, reaching \u20b91.48 lakh per kg - Bhaskar English",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNelJmbTBJdVBDLThJQnpsVWRON3ZKemtEUW5OdVdHanFiT1hJRTFCeFMtOTdPcUtyZVY3MTNNS3Q3TzJueWJVdTRfVkota2pwRFRKVjFfYW5CY0JHSmQwQ0hicjM1Wl9JOXRFQVlyblNmSVNMajVQclotZ3RFZmpDRHUxQXVqODNaNGJzRl9SZGpzQXJ4UnZ2MmZ1Y3hva3hsMUNYeFBoOThxdkVkUnBKdl9mUTDSAboBQVVfeXFMUFYyWkh3Ym9nbXd5Y3pxQXlXdmw3U21ZeGdMMGJSQVBDRksxMmdXYWxhTjVKRkJLZjJFMExYLUpNVkpMTFhYUEVxRlN0TDNxYW9uNUFqM3FfRXlkTDh5aEZNM0xBOTRSRDlfWmVRUjBqTy1MSUgzd3VzUThvWEJDdUFkb3hJeGhad1NPeXpwQUdHOXJzTm5jZ0ljM0x5NXF",
-      "source": "Bhaskar English",
-      "time": 1798283977,
-      "asset": "SILVER",
-      "tags": []
-    },
-    {
-      "title": "Coca-Cola Is Now More Expensive Than Alphabet: Time To Sell (NYSE:KO) - Seeking Alpha",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWlpvQTFXNlFFaWNoZlhWQzJJSFNKaV95UVFIejBHdnhNeGFhdlZoNDlFODMtUWVENjExck9TZm1pMm0yM1lIUG9LZTVpSkg5VWJpY1B1TW9wR3dxTWp6UU44SWNJaGttalhhQ0oxaU8xRFh5bVpjMmdmc2kxRWN3cGFsTUJidnFxSUhSSDVDZEtqZThkWFZvR0lyZWtmZkc1?oc=5",
-      "source": "Seeking Alpha",
-      "time": 1798283970,
-      "asset": "GOOGL",
-      "tags": []
-    },
-    {
-      "title": "Gold Rate Today in Theni (26 Dec 2026) - Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE43SG9TcWUxMnB1NkZ5NzJ6X1Zfd3J6QlVNVUZmS3VTWGRpQk4zaDM1SzNrcVlFTzFsZVdTQ1dTY2RHY0J4U19oRlVoc2lKMmdoMjNOSWlkbTdaMzBRYnlZemRadlFNR29uTTh2TFdn?oc=5",
-      "source": "Kotak Neo",
-      "time": 1798283867,
-      "asset": "GOLD",
-      "tags": []
-    },
-    {
-      "title": "Gold Rate Today in Aligarh (26 Dec 2026) - Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZOTVPcUdtZHhDVV9SZ1dwYW5GN2tBdzYtT0FVWTFWUGRyaUJGaFprNTI4WHlrcTZDMFdMVmhBaHV3M2NrR3ZMN3RJYnBBbmgydG5jcy1qVzNrRkhhS3NrM05McWcxaDlQU0FXUGZGWlo?oc=5",
-      "source": "Kotak Neo",
-      "time": 1798283853,
-      "asset": "GOLD",
-      "tags": []
-    },
-    {
-      "title": "Meta'n\u0131n yapay zeka lisans maliyetleri 100 milyon - Borsatek",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9rU1p3Y0RNWGtQSDUxZE05cUhxZlVyb1RORkdyRFFnNVVnX1JKcElqMnpQVnJjb29KWENSMkpvYWdJMERKZHFxUzhJZWlPSXE2elNOQVV6WjRxS2tWcGZZTHFIa1RFM0RPdldwU3lFd2ZxcXM2eXBEbU1uSHk?oc=5",
-      "source": "Borsatek",
-      "time": 1798283764,
-      "asset": "META",
-      "tags": []
-    },
-    {
-      "title": "A $9.4 Billion Fund Has 18% of Its Stock Portfolio in Berkshire Hathaway, Which Is Up 18% Since Sept. 30 - TIKR.com",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZWxybTQ3VjdEQ2lPa01KZlZkN0U4eTFDNjRfeGdkaW5lbl9JMVExUWRIaUJHUGlrQnFPZ05TRHhjbF9jQlkzU19Eb1ZzRWRIYjZKTnd1SzJzMEI1ZW9Cc29BaUptWkJ1Zy1rbmlNWWVQc2hDejhSNHhWUVJucHJxeUF2OHdZUHN5SV85TEFCMlQxZno5V1FFc1JERTR5cmJpRWh5aWMtZlliNE5CSmh5SkR2THhwdVh4dExHa2Uwd3lrRTl2?oc=5",
-      "source": "TIKR.com",
-      "time": 1798283700,
-      "asset": "GOOGL",
-      "tags": []
-    },
-    {
-      "title": "Costco silver Maple Leafs have lost 65% of metal value since January \u2014 would an index fund have done better? - Yahoo! Finance Canada",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVFlUemVjNG1SN2hBa2FfMktNbmRFUFNZLTdMbk8yWTR4RGJWRlNyTTdGamZ2bF8xNUQxRTlRX3BFZTRFMWhON0gxOUNEMHlqMXBmS1dmc24zLW9faEFIVWc2MGg3TXdEZXFPNTNUNVZaY0MyRXMyOWtYSHJRakZiQlhuV0hldw?oc=5",
-      "source": "Yahoo! Finance Canada",
-      "time": 1798283400,
-      "asset": "SILVER",
-      "tags": []
-    },
-    {
-      "title": "Zcash ETFs average $51 million in monthly net i... - Pluang",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPd2ZLNVR6MDdEbDlPR3A3S09MNVJXcDFrcnU0d3lvdkQ1bHBoZW4xUG1Gc2tpRWgwVUticHRieDVEejV1SU9yVTNEN0VWSmx2bE1XT0FzMWFXWGdiOWhTeUsxQnhGdUxXQWNPcW9qTzh1S2dTN3QtRUM5T0VyQzBqdA?oc=5",
-      "source": "Pluang",
-      "time": 1798283267,
-      "asset": "SOL",
-      "tags": [
-        "etf"
-      ]
-    },
-    {
-      "title": "Woodside Struggles to Sell LNG Volumes at Louisiana LNG Plant, Sources Say - EnergyNow.com",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVTlwcGJmZ3FSQnlEM0ItU0ZDT3JnVjNjbUhGMFhXXzR4NFo0c2xaQjVRbFJCV1BVYjlpWmMwWVVxVUVUNlB1Zkx4TFhrdjB5b19OUWdBX1lvcjZjUWRZalFKekxGU0xxT1JBTl9rSm5sSmVPRlZmeld1dXZJeGc2WnpOdmVBOTUwY1FMUGFOQmFvNXdndDIwLTRhY2ItZEVhVjRJYUJ6Zw?oc=5",
-      "source": "EnergyNow.com",
-      "time": 1798283236,
-      "asset": "NATGAS",
-      "tags": []
-    },
-    {
-      "title": "Are Bitcoin & Ethereum Preparing For Another Crash? - CryptoRank",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLVY0NGt2Rm9zcVJCTEtjVHdZeW1rdWdpemxZN1BhV2xpUEJ0WHplYUFzNURNSHcwWk10MW9aajBaSUp2Skg2ZUpmSGdUazM4SlJwMEZac182QW44T0Q3cnpoWXNBVERMVWxvaFoxMkIyc3FsLVQyMVhwc3pzSlV5bEliUm5nelBfcUg1RzdPZXNuN1F3ME03VWFIOVRWN0d4S3ZZQnVZT3ZCQW8?oc=5",
-      "source": "CryptoRank",
-      "time": 1798283198,
-      "asset": "BTC",
-      "tags": []
-    },
-    {
-      "title": "Gold Rate Today in Kalahandi (26 Dec 2026) - Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5TZWhMcFlvSkc3WnNQLUFrZk9EVjN0cDhqaXJnbzZGSnRjNDg1am5lU2p3cXlFcnRac1ZtZThtMmVxMG9TVF9zRi12MFFYSVFDMkE1WmpHbmZpWkFtaUtxUHJhUHpYRDE1SXRkMEtPRzhjbFk?oc=5",
-      "source": "Kotak Neo",
-      "time": 1798283028,
-      "asset": "GOLD",
-      "tags": []
-    },
-    {
-      "title": "Gold Rate Today in Godda, 26 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1YTDBtMmxCZWNReUUtbHZtRDRRQlNTNFBtdVRQR0FXOXQ0Q1lLWVFnSlJnV3RKaURQVXpOckstMDQ4OGtYVkJnMmN2NTVpbTg4U25hdkRLT1d0R2JiS09SbFJILW1DaWk4VU1lUjl3?oc=5",
-      "source": "Kotak Neo",
-      "time": 1798283004,
-      "asset": "GOLD",
-      "tags": []
-    },
-    {
-      "title": "Bybit Freezes 604,095 USDC Tied to Coinbase Christmas Day Theft - PrimeXBT",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNklxNGhSSUlJbURfckx5c2hmenJWQnVNdW9tbERCb0FQSW1RUWk1SkpXbWJ4ZUhTUEdlV2FYazVuTHhsM2lUSjhwSl96U1U4VElfbFdYdHc5dTJfZ3RZLXJmQjFwUjN3SmwxVXlwVmM3Vy1fd21tYTlWcWw3dVlGSkVwYmRMWllySU96SGZ6cDJxajg?oc=5",
-      "source": "PrimeXBT",
-      "time": 1798282930,
-      "asset": "ETH",
-      "tags": []
-    },
-    {
-      "title": "BlackRock\u2019s IBIT took 87.8% of overnight Bitcoin ETF dollar volume through Dec. 23 - PrimeXBT",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdHk1aWxzRFNTUzM4UzZDbUdibi01cUEyMEdLTkpsSFplQkhrZDVITXp3ajBob1U5TVVndkZ2T1FfT05RaUh2WFdmUUxqQ2E4U25mN2xMdnZqbWgxeUwtbnZKN05JQ0VSRkJsNENXV2tCN2lSajZFeXoyeUJ5NjFDWHY0ZzNXR1RZem5JYWRSendEN1pDQlBLUjVQNXJjMUh2QnNKTzZ2QVVtUQ?oc=5",
-      "source": "PrimeXBT",
-      "time": 1798282929,
-      "asset": "BTC",
-      "tags": [
-        "etf"
-      ]
-    },
-    {
-      "title": "Gold Rate Today in Angul (26 Dec 2026) - Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA3akMyUkRCcndDRFhsVnpfRTJhLW9IcFd5ZW4wR1pnRVlZd3pFb3lwX1YtQUNOeU1CMWxtbVo4R1B3OVMwWDZZQ19RelJpRXptY3hLMl9rdnM5NnBPNmxva2FobVV1QUFsMVYzTEl3?oc=5",
-      "source": "Kotak Neo",
-      "time": 1798282849,
-      "asset": "GOLD",
-      "tags": []
-    },
-    {
-      "title": "XRP News Today: Proposal To Burn 30.8 Billion XRP In Ripple Escrow Lands On GitHub - Coinpedia",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZXFaSk41OWhmSk1qU3NpMTFHaWpaVFlxRU5EdjRPdVE1ZmpPVnQtOEE5Q0dYWl8wTXdsNlBxWTg3YWhFcmJOUmxVZkNwNTR5RXRyRW4wMl92SkFtUUJuenRyR2g2aGFIYXdoUFFXZ3dyWnhMUk9RX0d2UzJEdUdDLXdfbXEzeUdmUWR1d3R2eVQzbXRLcWxMR1J6cTJQdDlWeWxZdnlSLWc5WVh4MlB6OUFnY21XeUJyUW9ieGtB0gHDAUFVX3lxTE1DTTRtcHcxODRBajg4LWlBb1JRZHBGSF9RbWNmWi13RkVEcnlRdHVkWFV0QmlOSG52Uml6OXRBVElIMlpkelNZc2RiTFhCVld0RU9QZGZFXzBNY2ZVVC1aM0o3eUlMS1lXXzhGb3lzaU16SEw2MnVzZUxlcjFkU3hjcGFIMjFCNFJQSjJ3OWlzcV9KQ1N",
-      "source": "Coinpedia",
-      "time": 1798282811,
-      "asset": "XRP",
-      "tags": []
-    },
-    {
-      "title": "Gold Rate Today in Faizabad (26 Dec 2026) - Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1jRXQtei1xQS0yN2xoUTZHbEhpV3hGVkVTcTFKbE90b0pNRW8xdHJqR09UbGlMQ3FpQUVBc3hWRUtCd0lyUzBtUF9HNDZkSGY4U3loV2RYUlZUT3NoelluN3B6SE1pbWpma2tWR1pJVGtFUQ?oc=5",
-      "source": "Kotak Neo",
-      "time": 1798282655,
-      "asset": "GOLD",
-      "tags": []
-    },
-    {
-      "title": "Gold prices fall by SYP 200 in Syria - \u0633\u0627\u0646\u0627",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5yckxTR1NmM1N2TXpoRTR0aW9vUnZGWVdXYVduUDRBRVpGZDFOTElaNHRzalUyZ1hDRHZYb2Vjbm5BME9uRFh6N090eXE?oc=5",
-      "source": "\u0633\u0627\u0646\u0627",
-      "time": 1798282641,
-      "asset": "GOLD",
-      "tags": []
-    },
-    {
-      "title": "Crypto Market Cap Falls To $1.78trn As BTC, ETH, XRP Pull Back - MarketForces Africa",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTnlnT2xscDcweFJmcUU3ZnJ0VEVRcExrdFpnTEJYRkppdzVSWUhDOVFtVTF2NHI4b1dNVUNmUUNVT00ySlVkdHYwRkFyempWTTkzSUVEWUw0X0lUOEVGTTBkOV9xRFdPMHdzQnRBQlpZa1k2N1hZUVlKMGF0c0dLOGMxYXRqZURBQUE4Q1MzSQ?oc=5",
-      "source": "MarketForces Africa",
-      "time": 1798282614,
-      "asset": "BTC",
-      "tags": []
-    },
-    {
-      "title": "Tangem Completes Ethereum Transaction Under Post-Quantum Security Setup - bloomingbit",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB3UF9Pa2lRMFFlRVlRa1Y4QzNTRDZOaEktenJtN3JrQ2JEYTNlTThYZkxrUWRleDV2UndmRHQzNU1fX0xTM1Vpbkw4RFQ0VWN1Z1RLVw?oc=5",
-      "source": "bloomingbit",
-      "time": 1798282567,
-      "asset": "ETH",
-      "tags": []
-    },
-    {
-      "title": "Silver Rate Today in Chandigarh, 26 Dec 2026 - Live Silver Prices Per 10gm & kg - Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5XU01ja0V1M0NzcmRlQ2JSemdzRWRZbVByRTh1dkdGZnNPTURNRFdDWFE0dlUwUE9ZY3F2UW96cUgxUGZ5N2h2MFY2dk4zakdCNFJHRElqTGpUWHAzQXNJLTRxRldMWllFdHUxSk9hbV9NbHkxQmZiVHZn?oc=5",
-      "source": "Kotak Neo",
-      "time": 1798282097,
-      "asset": "SILVER",
-      "tags": []
-    },
-    {
-      "title": "Diesel-Rich Alberta Synthetic Crude Oil Triples in Four Days - EnergyNow",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMzRpNm5lR2pmMFZUUm5MTUhWRXhjT3NrX05kb2p0U211YXBJbWRxZ0FHd1VfMDFqcVNKTDl6LUFxWlRuZ19xM1QwYW1RQU02SlNQdk9JcWlpZHVZZ3l4V0tkVk5hRnNLa0VRNVk5NDV6WTJ0MWx1UnA0VzEyV29vZVFIaURKLW5ZMlZEeE95c3loNnds?oc=5",
-      "source": "EnergyNow",
-      "time": 1798281988,
-      "asset": "WTI",
-      "tags": []
-    },
-    {
-      "title": "BlackRock controls nearly nine out of every ten dollars traded in Bitcoin ETFs overnight - CryptoSlate",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdGVKMFZ5bVZvLTkxakRkR1haR0NLUEZwQWhCWG9Wc0Y0cEhYcG1acDlLM1FtbnJaZTZlRXlmN2x5LWwwRHh3c0JSR3RqRnUyX25iSmRvaFl3VkRzQWVlWVdiNEpXS0FKb2syNmdyTHNqZVlkMVFYaGpUazREWVlnOGtadEoxc1RVWEQ2X0JBNTBWd0dXZWNLUHYySGRjNS1OVnFZbFlvMjVOVU83OFNORTltcw?oc=5",
-      "source": "CryptoSlate",
-      "time": 1798281938,
-      "asset": "BTC",
-      "tags": [
-        "etf"
-      ]
     }
   ],
   "errors": []
