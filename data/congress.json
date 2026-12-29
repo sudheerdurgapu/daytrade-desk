@@ -1,6 +1,54 @@
 {
-  "generated_at": "2026-12-29T18:16:50Z",
+  "generated_at": "2026-12-29T23:52:30Z",
   "filings": [
+    {
+      "member": "Hon. David J. Taylor",
+      "district": "OH02",
+      "filed": "2026-12-28",
+      "doc_id": "20038113",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038113.pdf",
+      "trades": [
+        {
+          "ticker": "MPC",
+          "asset": "Marathon Petroleum Corporation Common Stock",
+          "type_name": "purchase",
+          "owner_name": "self",
+          "date": "2026-12-21",
+          "amount": "$1,001 - $15,000",
+          "days_to_disclose": 7,
+          "late": false
+        }
+      ]
+    },
+    {
+      "member": "Hon. Suzan K. DelBene",
+      "district": "WA01",
+      "filed": "2026-12-28",
+      "doc_id": "20038077",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038077.pdf",
+      "trades": [
+        {
+          "ticker": null,
+          "asset": "Black Belt Energy Gas Dist Ala Gas 5.00% Due Oct 1, 2033",
+          "type_name": "sale",
+          "owner_name": "joint",
+          "date": "2026-12-14",
+          "amount": "$250,001 - $500,000",
+          "days_to_disclose": 14,
+          "late": false
+        },
+        {
+          "ticker": null,
+          "asset": "Texas Mun Gas Acquisition & Supply 5.00% 01/01/2055 Gas Supply REV BDS Ser. 2024",
+          "type_name": "purchase",
+          "owner_name": "joint",
+          "date": "2026-12-14",
+          "amount": "$250,001 - $500,000",
+          "days_to_disclose": 14,
+          "late": false
+        }
+      ]
+    },
     {
       "member": "Hon. Dwight Evans",
       "district": "PA03",
@@ -31466,68 +31514,7 @@
       "filed": "2026-12-16",
       "doc_id": "20038024",
       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038024.pdf",
-      "trades": [
-        {
-          "ticker": null,
-          "asset": "Fairfield-Suisun CA SCH",
-          "type_name": "sale",
-          "owner_name": "spouse",
-          "date": "2026-11-20",
-          "amount": "$500,001 - $1,000,000",
-          "days_to_disclose": 26,
-          "late": false
-        },
-        {
-          "ticker": null,
-          "asset": "Los Angeles CNTY EXCISE",
-          "type_name": "sale",
-          "owner_name": "spouse",
-          "date": "2026-11-06",
-          "amount": "$500,001 - $1,000,000",
-          "days_to_disclose": 40,
-          "late": false
-        },
-        {
-          "ticker": null,
-          "asset": "Santa Rosa CA Wtr Util",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-11-19",
-          "amount": "$250,001 - $500,000",
-          "days_to_disclose": 27,
-          "late": false
-        },
-        {
-          "ticker": null,
-          "asset": "U.S. Treasury Bill",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-11-23",
-          "amount": "$100,001 - $250,000",
-          "days_to_disclose": 23,
-          "late": false
-        },
-        {
-          "ticker": null,
-          "asset": "U.S. Treasury Bill",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-11-02",
-          "amount": "$50,001 - $100,000",
-          "days_to_disclose": 44,
-          "late": false
-        },
-        {
-          "ticker": null,
-          "asset": "U.S. Treasury Bill",
-          "type_name": "purchase",
-          "owner_name": "spouse",
-          "date": "2026-11-09",
-          "amount": "$100,001 - $250,000",
-          "days_to_disclose": 37,
-          "late": false
-        }
-      ]
+      "trades": []
     },
     {
       "member": "Hon. Mark Messmer",
@@ -31535,18 +31522,7 @@
       "filed": "2026-12-16",
       "doc_id": "20037968",
       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037968.pdf",
-      "trades": [
-        {
-          "ticker": "SVBT",
-          "asset": "SVB&T CORP",
-          "type_name": "sale",
-          "owner_name": "self",
-          "date": "2026-11-20",
-          "amount": "$1,001 - $15,000",
-          "days_to_disclose": 26,
-          "late": false
-        }
-      ]
+      "trades": []
     },
     {
       "member": "Hon. Grace Meng",
@@ -31754,22 +31730,6 @@
       "filed": "2026-12-03",
       "doc_id": "9116422",
       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116422.pdf",
-      "trades": []
-    },
-    {
-      "member": "Hon. Harold Dallas Rogers",
-      "district": "KY05",
-      "filed": "2026-12-03",
-      "doc_id": "9116421",
-      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116421.pdf",
-      "trades": []
-    },
-    {
-      "member": "Hon. Sam T. Liccardo",
-      "district": "CA16",
-      "filed": "2026-12-03",
-      "doc_id": "20037958",
-      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037958.pdf",
       "trades": []
     }
   ],
