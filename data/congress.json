@@ -1,6 +1,25 @@
 {
-  "generated_at": "2026-12-31T16:39:31Z",
+  "generated_at": "2026-12-31T22:30:08Z",
   "filings": [
+    {
+      "member": "Hon. Mark Messmer",
+      "district": "IN08",
+      "filed": "2026-12-30",
+      "doc_id": "20038123",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038123.pdf",
+      "trades": [
+        {
+          "ticker": null,
+          "asset": "2026 Promissory Note",
+          "type_name": "exchange",
+          "owner_name": "self",
+          "date": "2026-12-15",
+          "amount": "$500,001 - $1,000,000",
+          "days_to_disclose": 15,
+          "late": false
+        }
+      ]
+    },
     {
       "member": "Hon. David J. Taylor",
       "district": "OH02",
@@ -31722,14 +31741,6 @@
       "filed": "2026-12-03",
       "doc_id": "9116423",
       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116423.pdf",
-      "trades": []
-    },
-    {
-      "member": "Hon. Harold Dallas Rogers",
-      "district": "KY05",
-      "filed": "2026-12-03",
-      "doc_id": "9116422",
-      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116422.pdf",
       "trades": []
     }
   ],
